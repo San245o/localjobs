@@ -1,14 +1,15 @@
 {
-  "generated_at": "2026-11-28T15:36:32.516131+00:00",
-  "companies_total": 131,
-  "companies_attempted": 131,
-  "companies_reached": 115,
-  "roles_seen": 33,
-  "new_jobs": 4,
+  "generated_at": "2026-11-28T15:42:15.655479+00:00",
+  "companies_total": 148,
+  "companies_attempted": 147,
+  "companies_reached": 126,
+  "roles_seen": 34,
+  "new_jobs": 2,
   "reopened_jobs": 0,
   "errors": [],
   "discovery": {
     "yc": true,
+    "peakxv": true,
     "brave": false
   }
 }

@@ -1,6 +1,389 @@
 {
-  "generated_at": "2026-11-28T15:36:32.516131+00:00",
+  "generated_at": "2026-11-28T15:42:15.655479+00:00",
   "companies": [
+    {
+      "id": "4b886997966ca61290d0",
+      "name": "Awfis",
+      "website": "https://www.awfis.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/awfis",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-28T15:42:15.655479+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:42:15.655479+00:00"
+    },
+    {
+      "id": "d97e15bd0acd938c8209",
+      "name": "BharatPe",
+      "website": "https://www.bharatpe.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/bharatpe",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-28T15:42:15.655479+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:42:15.655479+00:00"
+    },
+    {
+      "id": "e243cb17103354633dab",
+      "name": "BlinkIt",
+      "website": "https://www.blinkit.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/blinkit-formerly-grofers",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-28T15:42:15.655479+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.blinkit.com",
+          "error": "robots.txt unavailable; skipped"
+        },
+        {
+          "url": "https://www.blinkit.com/careers",
+          "error": "robots.txt unavailable; skipped"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "ed143aeeb279e1a1dfd7",
+      "name": "Bluestone",
+      "website": "https://www.bluestone.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/bluestone",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-28T15:42:15.655479+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.bluestone.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.bluestone.com/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:42:15.655479+00:00"
+    },
+    {
+      "id": "2984c5a7dec7945f4455",
+      "name": "CRED",
+      "website": "https://www.cred.club",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/cred",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-28T15:42:15.655479+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
+      "emails": [],
+      "boards": [
+        {
+          "kind": "lever",
+          "slug": "cred",
+          "evidence_url": "https://careers.cred.club/openings",
+          "url": "https://jobs.lever.co/cred"
+        }
+      ],
+      "errors": [
+        {
+          "url": "https://www.cred.club/careers",
+          "error": "404 Client Error: Not Found for url: https://cred.club/404/careers"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 10,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:42:15.655479+00:00"
+    },
+    {
+      "id": "994568ca8babaedf00ab",
+      "name": "Cardekho",
+      "website": "https://www.cardekho.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/cardekho",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-28T15:42:15.655479+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.cardekho.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.cardekho.com/careers"
+        }
+      ],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:42:15.655479+00:00"
+    },
+    {
+      "id": "454cad104fca10b63deb",
+      "name": "Cars24",
+      "website": "https://www.cars24.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/cars24",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-28T15:42:15.655479+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://careers.cars24.com/",
+          "error": "Blocked by robots.txt"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:42:15.655479+00:00"
+    },
+    {
+      "id": "ae0775c79c508c562835",
+      "name": "Chargebee",
+      "website": "https://www.chargebee.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/chargebee",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-28T15:42:15.655479+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 6,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:42:15.655479+00:00"
+    },
+    {
+      "id": "c056cbaf8d7f7775e6ee",
+      "name": "Dailyhunt",
+      "website": "https://www.dailyhunt.in",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/dailyhunt",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-28T15:42:15.655479+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.dailyhunt.in/careers",
+          "error": "404 Client Error: Not Found for url: https://m.dailyhunt.in/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:42:15.655479+00:00"
+    },
+    {
+      "id": "3a022add68c854f2bcae",
+      "name": "Digit Insurance",
+      "website": "https://www.godigit.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/digit-insurance",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-28T15:42:15.655479+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.godigit.com/",
+          "error": "robots.txt unavailable; skipped"
+        },
+        {
+          "url": "https://www.godigit.com/careers",
+          "error": "robots.txt unavailable; skipped"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "3bd2d96f12cf490e7dbe",
+      "name": "Druva",
+      "website": "https://www.druva.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/druva",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-28T15:42:15.655479+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:42:15.655479+00:00"
+    },
+    {
+      "id": "592e8a8fd2f0a9da1eeb",
+      "name": "Eruditus",
+      "website": "https://www.eruditus.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/eruditus",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-28T15:42:15.655479+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.eruditus.com",
+          "error": "HTTPSConnectionPool(host='www.eruditus.com', port=443): Read timed out. (read timeout=15)"
+        },
+        {
+          "url": "https://www.eruditus.com/careers",
+          "error": "HTTPSConnectionPool(host='www.eruditus.com', port=443): Read timed out. (read timeout=15)"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "8307aac9e96ac8d3a957",
+      "name": "Five Star Business Finance",
+      "website": "https://www.fivestargroup.in",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/five-star-business-finance",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-28T15:42:15.655479+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.fivestargroup.in",
+          "error": "HTTPSConnectionPool(host='www.fivestargroup.in', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fivestargroup.in', "
+        },
+        {
+          "url": "https://www.fivestargroup.in/careers",
+          "error": "HTTPSConnectionPool(host='www.fivestargroup.in', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fivestargroup.in', "
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "2ae835063866a2e53eb3",
+      "name": "Freshworks",
+      "website": "https://www.freshworks.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/freshworks",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-28T15:42:15.655479+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.freshworks.com",
+          "error": "403 Client Error: Forbidden for url: https://www.freshworks.com/"
+        },
+        {
+          "url": "https://www.freshworks.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.freshworks.com/careers"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "44569939d12e7ac7d3a1",
+      "name": "Ixigo",
+      "website": "https://www.ixigo.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/ixigo",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-28T15:42:15.655479+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 7,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:42:15.655479+00:00"
+    },
+    {
+      "id": "3a3270a32e919416e66b",
+      "name": "Meesho",
+      "website": "https://www.meesho.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/meesho",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-28T15:42:15.655479+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.meesho.com",
+          "error": "403 Client Error: Forbidden for url: https://www.meesho.com/"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:42:15.655479+00:00"
+    },
+    {
+      "id": "35ff7e9c88f6843f8c6b",
+      "name": "Twin Health",
+      "website": "https://www.twinhealth.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/twin-health",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-28T15:42:15.655479+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:42:15.655479+00:00"
+    },
     {
       "name": "BrixiAI",
       "website": "https://brixi.ai",
@@ -9,14 +392,14 @@
       "discovery_source": "curated",
       "discovery_url": "https://brixi.ai",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [
         {
           "address": "careers@brixi.ai",
           "source_url": "https://brixi.ai/careers/crm-customer-support-intern",
           "evidence": "How to apply Send your application to us. Email the following to careers@brixi.ai . Your resume The job title: CRM & Customer Support Intern A brief introduction about yourself Email your application Role details Location Remote / Bengaluru Type Internship Experience No prior Reports to Customer Success Team",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "last_verified": "2026-11-28T15:42:15.655479+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -25,7 +408,8 @@
       "pages_checked": 7,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Cashflo",
@@ -35,7 +419,7 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.cashflo.io",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -47,7 +431,8 @@
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "CoverSelf",
@@ -57,7 +442,7 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.coverself.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -69,7 +454,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Dynnova",
@@ -79,14 +465,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.dynnova.io",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Fampay",
@@ -96,14 +483,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.famapp.in",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "GoStudio",
@@ -113,14 +501,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.gostudio.ai",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 5,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Greyquill",
@@ -130,14 +519,14 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.greyquill.io",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [
         {
           "address": "careers@greyquill.io",
           "source_url": "https://www.greyquill.io/careers/",
           "evidence": "Nothing here that fits? Write to us anyway. Tell us what you have built and what you want to work on next. We keep what you send and come back to you when a role opens. careers@greyquill.io →",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "last_verified": "2026-11-28T15:42:15.655479+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -146,7 +535,8 @@
       "pages_checked": 5,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Groww",
@@ -156,14 +546,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://groww.in",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 5,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "HackerRank",
@@ -173,14 +564,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.hackerrank.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 4,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "HyperVerge",
@@ -190,14 +582,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://hyperverge.co",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Juspay",
@@ -207,14 +600,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://juspay.io",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Kapture",
@@ -224,14 +618,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.kapture.cx",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 4,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Loop Health",
@@ -241,14 +636,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.loophealth.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Meesho",
@@ -258,14 +654,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.meesho.io",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 6,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Mensa Brands",
@@ -275,13 +672,14 @@
       "discovery_source": "curated",
       "discovery_url": "https://mensabrands.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 0,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "failed",
+      "excluded": false
     },
     {
       "name": "Ninjacart",
@@ -291,7 +689,7 @@
       "discovery_source": "curated",
       "discovery_url": "https://ninjacart.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -303,7 +701,8 @@
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Open",
@@ -313,14 +712,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://open.money",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 4,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Phoenix IT Ventures",
@@ -330,14 +730,14 @@
       "discovery_source": "curated",
       "discovery_url": "https://phoenixitventures.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [
         {
           "address": "hello@phoenixitventures.com",
           "source_url": "https://phoenixitventures.com/careers",
           "evidence": "Don't See Your Role? Send us your resume anyway — we're always looking for great talent. Write to us at hello@phoenixitventures.com Send Your Resume →",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "last_verified": "2026-11-28T15:42:15.655479+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         },
         {
@@ -345,7 +745,7 @@
           "source_url": "https://phoenixitventures.com/internship",
           "evidence": "Email Us internships@phoenixitventures.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "last_verified": "2026-11-28T15:42:15.655479+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -354,7 +754,8 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "PhonePe",
@@ -364,14 +765,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.phonepe.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 7,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Plum",
@@ -381,14 +783,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.plumhq.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Polarisk",
@@ -398,14 +801,14 @@
       "discovery_source": "curated",
       "discovery_url": "https://polarisk.ai",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [
         {
           "address": "careers@polarisk.ai",
           "source_url": "https://polarisk.ai/careers/",
           "evidence": "AI/ML Intern Open 6 months · On-site, Whitefield, Bengaluru · 2 openings Polarisk builds AI for financial crime compliance at banks. Two problems drive the work. Compliance teams spend most of their time reviewing alerts that turn out to be legitimate activity, and improving a risk control takes months of back-and-forth between risk owners, analysts and model teams. What we are building Scenario S",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "last_verified": "2026-11-28T15:42:15.655479+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -414,7 +817,8 @@
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Postman",
@@ -424,14 +828,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.postman.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 5,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Qure.ai",
@@ -441,7 +846,7 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.qure.ai",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -453,7 +858,8 @@
       "pages_checked": 4,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Razorpay",
@@ -463,7 +869,7 @@
       "discovery_source": "curated",
       "discovery_url": "https://razorpay.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [
         {
@@ -477,7 +883,8 @@
       "pages_checked": 7,
       "board_roles": 23,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Sammelan",
@@ -487,14 +894,14 @@
       "discovery_source": "curated",
       "discovery_url": "https://sammelan.co",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [
         {
           "address": "hello@sammelan.co",
           "source_url": "https://sammelan.co/careers/business-development-executive",
           "evidence": "How to apply Email hello@sammelan.co with Application: Business development executive as the subject. We read every application and reply to each one. Include Your CV or LinkedIn profile A few lines on a deal you closed and how When you could start Apply now",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "last_verified": "2026-11-28T15:42:15.655479+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -503,7 +910,8 @@
       "pages_checked": 5,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Sarvam AI",
@@ -513,14 +921,14 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.sarvam.ai",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [
         {
           "address": "careers@sarvam.ai",
           "source_url": "https://jobs.ashbyhq.com/sarvam/9f15eec1-96c9-440f-8baf-dcb8b3d55568",
           "evidence": "careers@sarvam.ai · sarvam.ai",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "last_verified": "2026-11-28T15:42:15.655479+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -536,7 +944,8 @@
       "pages_checked": 7,
       "board_roles": 35,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Scapia",
@@ -546,7 +955,7 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.scapia.cards",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -561,7 +970,8 @@
       ],
       "pages_checked": 0,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "failed",
+      "excluded": false
     },
     {
       "name": "Sprinto",
@@ -571,7 +981,7 @@
       "discovery_source": "curated",
       "discovery_url": "https://sprinto.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -586,7 +996,8 @@
       ],
       "pages_checked": 0,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "failed",
+      "excluded": false
     },
     {
       "name": "SuperKalam",
@@ -596,7 +1007,7 @@
       "discovery_source": "curated",
       "discovery_url": "https://superkalam.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -608,7 +1019,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Tekravio",
@@ -618,14 +1030,14 @@
       "discovery_source": "curated",
       "discovery_url": "https://tekravio.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [
         {
           "address": "careers@tekravio.com",
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "last_verified": "2026-11-28T15:42:15.655479+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -634,7 +1046,8 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Unacademy",
@@ -644,14 +1057,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://unacademy.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Valliio",
@@ -661,14 +1075,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.valliio.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Vobiz",
@@ -678,14 +1093,14 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.vobiz.ai",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [
         {
           "address": "careers@vobiz.ai",
           "source_url": "https://www.vobiz.ai/company/careers/",
           "evidence": "careers@vobiz.ai",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "last_verified": "2026-11-28T15:42:15.655479+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -694,7 +1109,8 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Whatfix",
@@ -704,14 +1120,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://whatfix.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Yubi",
@@ -721,7 +1138,7 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.go-yubi.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -736,7 +1153,8 @@
       ],
       "pages_checked": 0,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "failed",
+      "excluded": false
     },
     {
       "name": "Yureka",
@@ -746,14 +1164,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://yureka.one",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Zerodha",
@@ -763,14 +1182,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://zerodha.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Zeta",
@@ -780,14 +1200,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.zeta.tech",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 7,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "Zethic",
@@ -797,14 +1218,15 @@
       "discovery_source": "curated",
       "discovery_url": "https://zethic.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 7,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "name": "smallcase",
@@ -814,7 +1236,7 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.smallcase.com",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -826,7 +1248,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "5f7a990cc5be4ebcf767",
@@ -837,14 +1260,15 @@
       "description": "Create, Share, and Monetize AI Agents",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "73f7a3d413c718e20e03",
@@ -855,14 +1279,15 @@
       "description": "AI OS transforming courts, accelerating justice",
       "location": "Bengaluru, KA, India; Remote",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 4,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "2e00623c94852a55903c",
@@ -873,7 +1298,7 @@
       "description": "Global platform for employee engagement with rewards&flexible benefits",
       "location": "Gurugram, HR, India; San Francisco, CA, USA; Bengaluru, KA, India; Chicago, IL, USA; Mumbai, MH, India; Manila, NCR, Philippines; Dubai, Dubai, United Arab Emirates; Singapore, Singapore",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -888,7 +1313,8 @@
       ],
       "pages_checked": 0,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "failed",
+      "excluded": false
     },
     {
       "id": "114cd9a84427d0ab82d6",
@@ -899,14 +1325,15 @@
       "description": "Building Job driven Virtual Tech University for India 🇮🇳",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "8797ba8293b07539b8c9",
@@ -917,14 +1344,14 @@
       "description": " Payments & Loyalty Infrastructure ",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [
         {
           "address": "talent@apollofirst.xyz",
           "source_url": "https://www.apollofirst.xyz/careers2",
           "evidence": "We’re currently building our founding team and have roles open for Product Marketing, Sales/BD, and Product Engineering. Visit our Job Board To Apply: Send us an email with your CV at talent@apollofirst.xyz along with a short video [not required, but appreciated!] telling us:",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "last_verified": "2026-11-28T15:42:15.655479+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -933,7 +1360,8 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "0bf745872b016eb2a326",
@@ -944,7 +1372,7 @@
       "description": "Prediction market of India",
       "location": "Bengaluru, KA, India; Gurugram, HR, India; Remote",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -959,7 +1387,8 @@
       ],
       "pages_checked": 0,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "failed",
+      "excluded": false
     },
     {
       "id": "c1b26ed9607a969cdf63",
@@ -970,7 +1399,7 @@
       "description": "India’s first and only marriage super app",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -981,7 +1410,8 @@
       ],
       "pages_checked": 0,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "failed",
+      "excluded": false
     },
     {
       "id": "d85cf31c8e6fed46a7a1",
@@ -992,7 +1422,7 @@
       "description": "Affordable insurance for the next billion Indians",
       "location": "Bengaluru, KA, India; MH, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1004,7 +1434,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "614b08341c94d14c0202",
@@ -1015,14 +1446,15 @@
       "description": "A zero inventory, zero returns factory-to-consumer apparel company",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "0ae9538d59dcd7b8148a",
@@ -1033,7 +1465,7 @@
       "description": "Voice AI to enable India's next billion",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [
         {
@@ -1047,7 +1479,8 @@
       "pages_checked": 1,
       "board_roles": 9,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "dd81d381831c754db411",
@@ -1058,7 +1491,7 @@
       "description": "Automated user acquisition & selling on WhatsApp for businesses",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1070,7 +1503,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "e2488ea62abc5c6ebf50",
@@ -1081,7 +1515,7 @@
       "description": "Your AI butler that understands you really well and proactively acts…",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1093,7 +1527,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "3073879fa5160cc5ba7b",
@@ -1104,7 +1539,7 @@
       "description": "AI video editor (raw footage into finished videos)",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [
         {
@@ -1118,7 +1553,8 @@
       "pages_checked": 7,
       "board_roles": 7,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "3d3aa787d4792d956034",
@@ -1129,14 +1565,14 @@
       "description": "Ramp for Indian Businesses - UPI Wallets for Employee Expenses",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [
         {
           "address": "careers@cashbook.in",
           "source_url": "https://cashbook.in",
           "evidence": "Careers",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "last_verified": "2026-11-28T15:42:15.655479+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -1150,7 +1586,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "e298181e942e171619db",
@@ -1161,7 +1598,7 @@
       "description": "Next-gen digital payments provider for India.",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1173,7 +1610,8 @@
       "pages_checked": 6,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "ad6d34134ecb769449fd",
@@ -1184,7 +1622,7 @@
       "description": "Fintech SaaS platform for invoices, taxes, wealth management & credit.",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1196,7 +1634,8 @@
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "d6c6906d77983d2b4de8",
@@ -1207,7 +1646,7 @@
       "description": "Create beautiful videos & docs for any product or process in minutes",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [
         {
@@ -1221,7 +1660,8 @@
       "pages_checked": 6,
       "board_roles": 3,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "66c166f6f0e09b4bc5ae",
@@ -1232,14 +1672,15 @@
       "description": "Leading online after-school for kids & teens to learn AI & coding",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "bc05afac11ac180335a3",
@@ -1250,7 +1691,7 @@
       "description": "Building a compensation graph to help companies optimise people spend",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1262,7 +1703,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "218c4f8bdf3e4e252853",
@@ -1273,7 +1715,7 @@
       "description": "Battery Observability Platform for Electric Vehicles",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1285,7 +1727,8 @@
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "d1cc175f66770f7f1546",
@@ -1296,7 +1739,7 @@
       "description": "B2B payments network in India",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1311,7 +1754,8 @@
       ],
       "pages_checked": 0,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "failed",
+      "excluded": false
     },
     {
       "id": "c79dc28b4540b8864a2a",
@@ -1322,14 +1766,15 @@
       "description": "API Platform for Banking Integrations (Plaid for India and APAC)",
       "location": "Bengaluru, KA, India; Delhi, DL, India; Singapore, Singapore",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "d20d2ef40865bba695f5",
@@ -1340,14 +1785,15 @@
       "description": "Telehealth provider for India.",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "832fab03854fa41e26d0",
@@ -1358,7 +1804,7 @@
       "description": "On demand ephemeral environments to run manual and automated tests.",
       "location": "Bengaluru, KA, India; Mountain View, CA, USA",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1370,7 +1816,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "a0230ca63310265bab22",
@@ -1381,7 +1828,7 @@
       "description": "Your best friend in production.",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1393,7 +1840,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "b74dd206fa5655e548a0",
@@ -1404,14 +1852,15 @@
       "description": "building principled reinforcement learning environments",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "333b835c3a7558e450ad",
@@ -1422,7 +1871,7 @@
       "description": "The protocol for derivatives on blockchains",
       "location": "Claymont, DE, USA; Bengaluru, KA, India; Mumbai, MH, India; Remote",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1434,7 +1883,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "048eaa4bb641bf0ee70b",
@@ -1445,14 +1895,15 @@
       "description": "Ecosystem Platform for Restaurants in India",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "8930922453c13335020d",
@@ -1463,13 +1914,14 @@
       "description": "India’s first neobank for teenagers",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 0,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "failed",
+      "excluded": false
     },
     {
       "id": "c9c992b2ef8cb3d29d93",
@@ -1480,7 +1932,7 @@
       "description": "AI-Powered Rental Platform for Urban Renters",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1492,7 +1944,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "a042eedaccfc5cca6933",
@@ -1503,7 +1956,7 @@
       "description": "Hire the best AI Sales employees | AI SDR | AI RevOps | AI EA",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1515,7 +1968,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "0fcaf64836789a2c627f",
@@ -1526,14 +1980,14 @@
       "description": "Physical AI for Warehouses and Factories",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [
         {
           "address": "careers@fluxauto.ai",
           "source_url": "https://fluxauto.ai/careers.html",
           "evidence": "Prefer to reach out directly? Email us at careers@fluxauto.ai",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "last_verified": "2026-11-28T15:42:15.655479+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -1542,7 +1996,8 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "b09b4c39f86727473387",
@@ -1553,7 +2008,7 @@
       "description": "Community for 100M Indian Financial Market Traders & Investors",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1565,7 +2020,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "004bc392dbb2e8ce8fc7",
@@ -1576,14 +2032,15 @@
       "description": "GoSats helps you earn free bitcoin when you shop in India.",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "8ff801c57cad9f383398",
@@ -1594,7 +2051,7 @@
       "description": "Gullak automates savings & invests these in gold",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1606,7 +2063,8 @@
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "af70307c0e9c6efa85fd",
@@ -1617,7 +2075,7 @@
       "description": "Operating system for insurance agencies",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1629,7 +2087,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "2bd636453f1a396c13ef",
@@ -1640,7 +2099,7 @@
       "description": "Business banking for cross-border SMBs & Startups",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1652,7 +2111,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "83907cd927ca17339d4a",
@@ -1663,14 +2123,15 @@
       "description": "Enabling better self care with at-home hormone tracking.",
       "location": "Dubai, Dubai, United Arab Emirates; Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "0b754ac3540f6c9c38a9",
@@ -1681,7 +2142,7 @@
       "description": "We make instant offers to buy homes in India",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1693,7 +2154,8 @@
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "e6f0fe1ca1db072f17f6",
@@ -1704,7 +2166,7 @@
       "description": "A factory for small and specialized video reasoning models",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1716,7 +2178,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "d39c1cb0bc288d886021",
@@ -1727,7 +2190,7 @@
       "description": "Corporate Card solution for Indian businesses",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1747,7 +2210,8 @@
       "pages_checked": 4,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "8ea1db660325dfe476ea",
@@ -1758,14 +2222,15 @@
       "description": "Manage your ledgers and avail Financial Services like Lending on your…",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "77e8067877b34b013513",
@@ -1776,7 +2241,7 @@
       "description": "Automating wealth creation for 400M Indian millennials",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1788,7 +2253,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "1ab2b50427eb563c458a",
@@ -1799,7 +2265,7 @@
       "description": "AI FDEs to make your B2B SaaS Go Live in Days, not Months",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1811,7 +2277,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "2d12eaaa12e3b5d98ab1",
@@ -1822,18 +2289,23 @@
       "description": "Local news, information and classifieds for India's small town users",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
         {
+          "url": "https://www.getlokalapp.com",
+          "error": "robots.txt unavailable; skipped"
+        },
+        {
           "url": "https://www.getlokalapp.com/careers",
-          "error": "404 Client Error: Not Found for url: https://www.getlokalapp.com/careers"
+          "error": "robots.txt unavailable; skipped"
         }
       ],
       "pages_checked": 0,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "failed",
+      "excluded": false
     },
     {
       "id": "a468f5faeb99d5c8515b",
@@ -1844,14 +2316,15 @@
       "description": "India's Fastest Growing Home Decor destination for Floor & Wall Decor",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "71c2e717d5abe364307e",
@@ -1862,7 +2335,7 @@
       "description": "Building self-programming machines",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1874,7 +2347,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "2eab83f737ed355a4ee5",
@@ -1885,14 +2359,15 @@
       "description": "Insurance and risk infrastructure for businesses",
       "location": "Bengaluru, KA, India; Remote",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "1f9469962664ce8012bb",
@@ -1903,7 +2378,7 @@
       "description": "Robotic Automation for cancer diagnostics - Robotic Microscopes &…",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1918,7 +2393,8 @@
       ],
       "pages_checked": 0,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "failed",
+      "excluded": false
     },
     {
       "id": "96238ba80f2c908ee6e1",
@@ -1929,14 +2405,15 @@
       "description": "India's largest crypto investing paltform",
       "location": "Bengaluru, KA, India; Remote",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "3a588993e69ba913af00",
@@ -1947,7 +2424,7 @@
       "description": "MySivi - AI English Speaking Practice App",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1962,7 +2439,8 @@
       ],
       "pages_checked": 0,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "failed",
+      "excluded": false
     },
     {
       "id": "9932c50483c9220f6d6b",
@@ -1973,7 +2451,7 @@
       "description": "The SAT of Financial Education in India.",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -1985,7 +2463,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "ba56e50578caf8786190",
@@ -1996,14 +2475,15 @@
       "description": "Simple and secure bookkeeping for Indian businesses.",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "7c8023eb53eb6b1edac1",
@@ -2014,14 +2494,15 @@
       "description": "Shopify for Financial Services",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "879875b0a27dbc9d4f22",
@@ -2032,14 +2513,14 @@
       "description": "India's leading on-demand diagnostics company",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [
         {
           "address": "jobs@orangehealth.in",
           "source_url": "https://www.orangehealth.in/emedic-career",
           "evidence": "Candidates can share their resumes at jobs@Orangehealth.in OR register on the web page with your Name/City/Contact number for our hiring team to connect. OR you can walk in directly for the interview at our training centre.",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "last_verified": "2026-11-28T15:42:15.655479+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -2048,7 +2529,8 @@
       "pages_checked": 4,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "bc4c88321cef4f93e885",
@@ -2059,7 +2541,7 @@
       "description": "Credit Card for college students based on UPI.",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2074,7 +2556,8 @@
       ],
       "pages_checked": 0,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "failed",
+      "excluded": false
     },
     {
       "id": "84a4c5964d343012c025",
@@ -2085,14 +2568,15 @@
       "description": "AI talent platform to hire, manage, and grow your people ",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "2402a469ac44d51d64fa",
@@ -2103,7 +2587,7 @@
       "description": "Infrastructure powering stablecoin and digital finance",
       "location": "Bengaluru, KA, India; Remote",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2115,7 +2599,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "d223b19abf40a78a411e",
@@ -2126,14 +2611,15 @@
       "description": "AI Assistants for Manufacturing Operations",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "8e08d6d89d17a98111aa",
@@ -2144,7 +2630,7 @@
       "description": "Airtable for 400 Million SMBs Globally",
       "location": "Bengaluru, KA, India; Remote",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2156,7 +2642,8 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "457dbc886d1508adc96f",
@@ -2167,14 +2654,15 @@
       "description": "Intelligence that moves the world",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "456bf3396eaace048ba2",
@@ -2185,7 +2673,7 @@
       "description": "Train, eval and build autonomous agents",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2197,7 +2685,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "a1b7194064d84bb72bf2",
@@ -2208,7 +2697,7 @@
       "description": "AI Operating System for Debt Settlement",
       "location": "Bengaluru, KA, India; Remote",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2220,7 +2709,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "b4527d1966a641eb7022",
@@ -2231,14 +2721,15 @@
       "description": "Interactive Product Demos",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "53c82552bd98351ed80d",
@@ -2249,14 +2740,15 @@
       "description": "AI Native Sales Outreach Platform",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "0c6a5782536925d01f76",
@@ -2267,7 +2759,7 @@
       "description": "Marketplace for AI inference: the right model at the best price",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2279,7 +2771,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "43d0a18eb1678a119a1b",
@@ -2290,14 +2783,15 @@
       "description": "Open-source AI coworker with memory ",
       "location": "Bengaluru, KA, India; Remote",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "3b288ceeb9e14756e707",
@@ -2308,14 +2802,14 @@
       "description": "B2B Cross-Border Payment & Compliance Platform",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [
         {
           "address": "careers@salt.pe",
           "source_url": "https://www.salt.pe/careers",
           "evidence": "Ping us at - careers@salt.pe",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "last_verified": "2026-11-28T15:42:15.655479+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -2324,7 +2818,8 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "85c0a29e56bf0b2324c4",
@@ -2335,14 +2830,15 @@
       "description": "Mobile first solution for Payroll, employee & expense management",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "2f1efed401b838cb731d",
@@ -2353,7 +2849,7 @@
       "description": "Phone AI that Captures Every Dealership Revenue Opportunity",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2364,7 +2860,8 @@
       ],
       "pages_checked": 0,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "failed",
+      "excluded": false
     },
     {
       "id": "3e1137401d168628d908",
@@ -2375,7 +2872,7 @@
       "description": "AI for professional PowerPoint presentations, available in PowerPoint",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2387,7 +2884,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "18846d9c2ac6c949d8f8",
@@ -2398,7 +2896,7 @@
       "description": "The most magical personal Voice-Led AI English Learning Buddy for Kids",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2410,7 +2908,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "35ddd370689ec2f99a04",
@@ -2421,7 +2920,7 @@
       "description": "Acorns for India. Every time you swipe you make a digital…",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2436,7 +2935,8 @@
       ],
       "pages_checked": 0,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "failed",
+      "excluded": false
     },
     {
       "id": "4058db1991c611ba7d5f",
@@ -2447,7 +2947,7 @@
       "description": "India's Largest EV charging network",
       "location": "Gurugram, HR, India; Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2459,7 +2959,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "c82625a4c0522f0dbe0f",
@@ -2470,7 +2971,7 @@
       "description": "StayQrious helps kids in India learn through online group classes,…",
       "location": "Bengaluru, KA, India; Remote",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2482,7 +2983,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "7f811a0b037ca5e67b27",
@@ -2493,7 +2995,7 @@
       "description": "Flexible On-Demand Storage Space for Household, SMEs & Travellers.",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2505,7 +3007,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "ed1e294105bbc94d93cc",
@@ -2516,7 +3019,7 @@
       "description": "Programmable API gateway that makes APIs cacheable",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2531,7 +3034,8 @@
       ],
       "pages_checked": 0,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "failed",
+      "excluded": false
     },
     {
       "id": "53dcd5a873ae22992833",
@@ -2542,14 +3046,14 @@
       "description": "Bringing the joy of cycling to millions of Indians",
       "location": "Bengaluru, KA, India; Remote",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [
         {
           "address": "apply@tilt.bike",
           "source_url": "https://www.tilt.bike/careers",
           "evidence": "We're always on the lookout for exceptional people. If you don't see a specific role listed, write to us at apply@tilt.bike with the role you have in mind. We'd love to talk to you.",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "last_verified": "2026-11-28T15:42:15.655479+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -2558,7 +3062,8 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "3288abfd71208a0f0671",
@@ -2569,14 +3074,14 @@
       "description": "AI recruiter for India's massive blue-collar workforce",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [
         {
           "address": "hr@vahan.ai",
           "source_url": "https://www.vahan.ai:443/careers/",
           "evidence": "Don’t See a Role for You? Write to Us Anyway We are always on the lookout for good talent. hr@vahan.ai View Open Roles",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "last_verified": "2026-11-28T15:42:15.655479+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -2585,7 +3090,8 @@
       "pages_checked": 7,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "f178a2b87e8bc84d8e64",
@@ -2596,7 +3102,7 @@
       "description": "Brex for South East Asia - Corporate cards & automated payments.",
       "location": "Bengaluru, KA, India; Singapore, Singapore; Remote",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2608,7 +3114,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "5e877967da33c8bbceec",
@@ -2619,7 +3126,7 @@
       "description": "Making Restaurants more data-driven!",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2631,7 +3138,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "0190032aafa5cbae9feb",
@@ -2642,7 +3150,7 @@
       "description": "Amazon-prime like logistics for eCommerce companies in India",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2654,7 +3162,8 @@
       "pages_checked": 6,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "822d6a26ad9617583630",
@@ -2665,7 +3174,7 @@
       "description": "Agentic procurement & inventory for deep tech teams.",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2677,7 +3186,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "4b0ce204fea889ac3521",
@@ -2698,11 +3208,17 @@
           "url": "https://apply.workable.com/weekday-1"
         }
       ],
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://weekday.works",
+          "error": "Third-party hiring platform excluded to avoid attributing client roles to the platform."
+        }
+      ],
       "pages_checked": 7,
       "board_roles": 1122,
-      "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "crawl_status": "excluded",
+      "last_success": "2026-11-28T15:36:32.516131+00:00",
+      "excluded": true
     },
     {
       "id": "07ce5b2a7935596dba40",
@@ -2713,7 +3229,7 @@
       "description": "Decentralised broadband connectivity.",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2725,7 +3241,8 @@
       "pages_checked": 6,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "ad80d7e8e3309008f5ad",
@@ -2736,7 +3253,7 @@
       "description": "Loans against mutual funds and shares from 9.89% p.a",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2748,7 +3265,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "a760d7279ab85a0f8e42",
@@ -2759,7 +3277,7 @@
       "description": "Better Business on WhatsApp",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2771,7 +3289,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "8fd2d041024e0653141a",
@@ -2782,7 +3301,7 @@
       "description": "Software for remote monitoring of cancer patients",
       "location": "Bengaluru, KA, India; Remote",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2794,7 +3313,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "77a77a4fbadc9531f413",
@@ -2805,7 +3325,7 @@
       "description": "India's first vegetable delivery service to restaurants with a hack",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [
@@ -2817,7 +3337,8 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "441d4ec09a3dad62a07c",
@@ -2828,14 +3349,14 @@
       "description": "Helping Indians make better financial decisions.",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [
         {
           "address": "careers@marketfeed.com",
           "source_url": "https://www.marketfeed.com/careers",
           "evidence": "Drop your CV at careers@marketfeed.com and tell us what you'd build here.",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "last_verified": "2026-11-28T15:42:15.655479+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -2844,7 +3365,8 @@
       "pages_checked": 6,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     },
     {
       "id": "12719c0db9698d30e662",
@@ -2855,14 +3377,15 @@
       "description": "International Billing Ops, Sales Tax and Payments for SaaS businesses",
       "location": "Bengaluru, KA, India",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-11-28T15:36:32.516131+00:00",
+      "last_attempt": "2026-11-28T15:42:15.655479+00:00",
       "emails": [],
       "boards": [],
       "errors": [],
       "pages_checked": 7,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-11-28T15:36:32.516131+00:00"
+      "last_success": "2026-11-28T15:42:15.655479+00:00",
+      "excluded": false
     }
   ]
 }
