@@ -1,7 +1,123 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T15:33:09.584238+00:00",
+  "generated_at": "2026-11-28T15:36:32.516131+00:00",
   "jobs": [
+    {
+      "id": "eacac5140e5590735617",
+      "company_id": "c4d1ea110a2c91286700",
+      "company": "Sammelan",
+      "title": "Software engineering intern",
+      "location": "Bengaluru",
+      "level": "Internship",
+      "url": "https://sammelan.co/careers/software-engineering-intern",
+      "source": "website",
+      "posted_at": null,
+      "employment_type": "",
+      "excerpt": "Careers / Software engineering intern Software engineering intern Internship 6 months Full-time or part-time Bengaluru · Remote-first Work on the platform itself: improve it, test it and fix what breaks. Along the way you get hands-on with cutting-edge language models and AI agents. Apply",
+      "emails": [
+        {
+          "address": "hello@sammelan.co",
+          "source_url": "https://sammelan.co/careers/business-development-executive",
+          "evidence": "How to apply Email hello@sammelan.co with Application: Business development executive as the subject. We read every application and reply to each one. Include Your CV or LinkedIn profile A few lines on a deal you closed and how When you could start Apply now",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "status": "open",
+      "review_required": true,
+      "first_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "d44a0c9f51de0939a739",
+      "company_id": "c4d1ea110a2c91286700",
+      "company": "Sammelan",
+      "title": "Growth marketing intern",
+      "location": "Bengaluru",
+      "level": "Internship",
+      "url": "https://sammelan.co/careers/growth-marketing-intern",
+      "source": "website",
+      "posted_at": null,
+      "employment_type": "",
+      "excerpt": "Careers / Growth marketing intern Growth marketing intern Internship 6 months Full-time or part-time Bengaluru · Remote-first Make the reels, run the account and put the word out. You will build Sammelan’s presence on Instagram. Apply",
+      "emails": [
+        {
+          "address": "hello@sammelan.co",
+          "source_url": "https://sammelan.co/careers/business-development-executive",
+          "evidence": "How to apply Email hello@sammelan.co with Application: Business development executive as the subject. We read every application and reply to each one. Include Your CV or LinkedIn profile A few lines on a deal you closed and how When you could start Apply now",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "status": "open",
+      "review_required": true,
+      "first_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "4d23495240beb0a8ecb8",
+      "company_id": "b040c4a542a46a83dc9a",
+      "company": "Greyquill",
+      "title": "Forward deployed engineer intern",
+      "location": "Bengaluru",
+      "level": "Internship",
+      "url": "https://www.greyquill.io/careers/fde-intern/",
+      "source": "website",
+      "posted_at": null,
+      "employment_type": "",
+      "excerpt": "Forward deployed engineer intern Greyquill Software · Bengaluru, in person · Full time · Internship Apply by email",
+      "emails": [
+        {
+          "address": "careers@greyquill.io",
+          "source_url": "https://www.greyquill.io/careers/",
+          "evidence": "Nothing here that fits? Write to us anyway. Tell us what you have built and what you want to work on next. We keep what you send and come back to you when a role opens. careers@greyquill.io →",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "status": "open",
+      "review_required": true,
+      "first_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "0944e2d820e1004a3e1e",
+      "company_id": "f4b8265f6c3b494d2649",
+      "company": "Polarisk",
+      "title": "AI/ML Intern",
+      "location": "Bengaluru",
+      "level": "Internship",
+      "url": "https://polarisk.ai/careers/",
+      "source": "website",
+      "posted_at": null,
+      "employment_type": "",
+      "excerpt": "AI/ML Intern Open 6 months · On-site, Whitefield, Bengaluru · 2 openings Polarisk builds AI for financial crime compliance at banks. Two problems drive the work. Compliance teams spend most of their time reviewing alerts that turn out to be legitimate activity, and improving a risk control takes months of back-and-forth between risk owners, analysts and model teams. What we are building Scenario Studio — Turns a risk owner's intent into reviewed scenarios and data that teams use to build and evaluate controls. Investigation agents — Multi-agent systems that investigate compliance alerts and produce a complete case file. We are an early-stage team. The founders come from Goldman Sachs (17 years in financial crime and surveillance AI), Intuit, Amazon, Microsoft, Adobe and SAP, and all of us ",
+      "emails": [
+        {
+          "address": "careers@polarisk.ai",
+          "source_url": "https://polarisk.ai/careers/",
+          "evidence": "AI/ML Intern Open 6 months · On-site, Whitefield, Bengaluru · 2 openings Polarisk builds AI for financial crime compliance at banks. Two problems drive the work. Compliance teams spend most of their time reviewing alerts that turn out to be legitimate activity, and improving a risk control takes months of back-and-forth between risk owners, analysts and model teams. What we are building Scenario S",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "status": "open",
+      "review_required": true,
+      "first_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
+      "missing_checks": 0
+    },
     {
       "id": "e8b7c4fb71f0e33d9b93",
       "company_id": "fc7235d26ca4640d5879",
@@ -20,15 +136,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -46,8 +162,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -66,8 +182,8 @@
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -88,14 +204,14 @@
           "source_url": "https://brixi.ai/careers/crm-customer-support-intern",
           "evidence": "How to apply Send your application to us. Email the following to careers@brixi.ai . Your resume The job title: CRM & Customer Support Intern A brief introduction about yourself Email your application Role details Location Remote / Bengaluru Type Internship Experience No prior Reports to Customer Success Team",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -113,8 +229,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -135,15 +251,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -164,15 +280,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -193,7 +309,7 @@
           "source_url": "https://phoenixitventures.com/careers",
           "evidence": "Don't See Your Role? Send us your resume anyway — we're always looking for great talent. Write to us at hello@phoenixitventures.com Send Your Resume →",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         },
         {
@@ -201,15 +317,15 @@
           "source_url": "https://phoenixitventures.com/internship",
           "evidence": "Email Us internships@phoenixitventures.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -228,8 +344,8 @@
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -247,8 +363,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -267,8 +383,8 @@
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -289,14 +405,14 @@
           "source_url": "https://brixi.ai/careers/crm-customer-support-intern",
           "evidence": "How to apply Send your application to us. Email the following to careers@brixi.ai . Your resume The job title: CRM & Customer Support Intern A brief introduction about yourself Email your application Role details Location Remote / Bengaluru Type Internship Experience No prior Reports to Customer Success Team",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -315,8 +431,8 @@
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -335,8 +451,8 @@
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -357,15 +473,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -386,15 +502,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -415,7 +531,7 @@
           "source_url": "https://phoenixitventures.com/careers",
           "evidence": "Don't See Your Role? Send us your resume anyway — we're always looking for great talent. Write to us at hello@phoenixitventures.com Send Your Resume →",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         },
         {
@@ -423,15 +539,15 @@
           "source_url": "https://phoenixitventures.com/internship",
           "evidence": "Email Us internships@phoenixitventures.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -449,8 +565,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -464,13 +580,13 @@
       "source": "website",
       "posted_at": null,
       "employment_type": "",
-      "excerpt": "UI | UX Intern New Smytten 201–500 employees Bangalore Salary not disclosed Smytten Website: smytten.com Click on Apply to know more. 1 day ago Apply ↗",
+      "excerpt": "UI | UX Intern New Smytten 201–500 employees Bangalore Salary not disclosed Smytten Website: smytten.com Click on Apply to know more. 2 days ago Apply ↗",
       "emails": [],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -491,14 +607,14 @@
           "source_url": "https://brixi.ai/careers/crm-customer-support-intern",
           "evidence": "How to apply Send your application to us. Email the following to careers@brixi.ai . Your resume The job title: CRM & Customer Support Intern A brief introduction about yourself Email your application Role details Location Remote / Bengaluru Type Internship Experience No prior Reports to Customer Success Team",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -519,7 +635,7 @@
           "source_url": "https://phoenixitventures.com/careers",
           "evidence": "Don't See Your Role? Send us your resume anyway — we're always looking for great talent. Write to us at hello@phoenixitventures.com Send Your Resume →",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         },
         {
@@ -527,15 +643,15 @@
           "source_url": "https://phoenixitventures.com/internship",
           "evidence": "Email Us internships@phoenixitventures.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -556,15 +672,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -583,8 +699,8 @@
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -605,15 +721,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -634,14 +750,14 @@
           "source_url": "https://jobs.ashbyhq.com/sarvam/9f15eec1-96c9-440f-8baf-dcb8b3d55568",
           "evidence": "careers@sarvam.ai · sarvam.ai",
           "purpose": "applications",
-          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "last_verified": "2026-11-28T15:36:32.516131+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -659,8 +775,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -678,8 +794,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -697,8 +813,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     },
     {
@@ -716,41 +832,16 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_checked": "2026-11-28T15:33:09.584238+00:00",
+      "last_seen": "2026-11-28T15:36:32.516131+00:00",
+      "last_checked": "2026-11-28T15:36:32.516131+00:00",
       "missing_checks": 0
     }
   ],
   "latest_new_ids": [
-    "927537177bc9d6410228",
-    "c39d9104250a99613c79",
-    "43379b5b5a6fa294482a",
-    "7632f169b1190542add4",
-    "3de96e99330f244731de",
-    "c870feaadd7e3f19cf0c",
-    "94d687ee63f25a083fa9",
-    "441338ac0f91642a43ea",
-    "3aef91ad024cfe8df39b",
-    "364a957f25df7f962952",
-    "c10ae6ac25080b1f3267",
-    "54b2d6a73add4daf3f86",
-    "9681e51f623371d24921",
-    "2e0091f2e39a8779dcbc",
-    "556f624b3e1d94caf4b1",
-    "e8b7c4fb71f0e33d9b93",
-    "25ad7551fde3c8f60037",
-    "231f32043e1ccd6c9ea0",
-    "13aec6ef62f842949a8b",
-    "2d39ac00776e8c2b9d3b",
-    "20e52b7ef29604f76384",
-    "ddc5ca9f21750d69340c",
-    "730e7fee3d01d5e05b90",
-    "cb7f263d7f72ab26224b",
-    "655dc0050485646d8bc2",
-    "33f4571fbafe4f520c16",
-    "864e83be26bb6a792fd8",
-    "94cfd73f2bfd5155fcf5",
-    "4029565a2e5ef1665bd8"
+    "4d23495240beb0a8ecb8",
+    "0944e2d820e1004a3e1e",
+    "d44a0c9f51de0939a739",
+    "eacac5140e5590735617"
   ],
   "latest_reopened_ids": []
 }
