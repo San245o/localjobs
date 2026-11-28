@@ -23,6 +23,7 @@ from .core import (domain, same_domain, canonical, uid, plain, board_links, extr
                    structured_jobs, html_jobs, make_job, merge_jobs, CITY, ATS_HOSTS)
 from .portfolio import discover_portfolio
 from .site_discovery import page_links, priority, sitemap_links
+from .browser import BrowserPool, dynamic_candidate
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "docs" / "data"
@@ -79,7 +80,7 @@ class CrawlClient:
         self.robots = {}
         self.last_request = {}
 
-    def get(self, url):
+    def policy(self, url):
         p = urlparse(url)
         origin = f"{p.scheme}://{p.netloc}"
         if origin not in self.robots:
@@ -97,6 +98,10 @@ class CrawlClient:
         if not robot.can_fetch(SETTINGS["user_agent"], url):
             raise ValueError("Blocked by robots.txt")
         delay = max(SETTINGS["request_delay_seconds"], robot.crawl_delay(SETTINGS["user_agent"]) or 0)
+        return origin, delay
+
+    def get(self, url):
+        origin, delay = self.policy(url)
         time.sleep(max(0, delay - (time.monotonic() - self.last_request.get(origin, 0))))
         try:
             return fetch(url)
@@ -114,7 +119,7 @@ def save_json(path, value):
     tmp.replace(path)
 
 
-def discover(old, enabled=True):
+def discover(old, enabled=True, browser=None):
     companies = {c["id"]: c for c in old}
     errors = []
     seeds = read_json(ROOT / "config/companies.json", [])
@@ -147,7 +152,7 @@ def discover(old, enabled=True):
                 state_file = DATA / "discovery.json"
                 candidates, state, portfolio_errors = discover_portfolio(
                     CrawlClient(), read_json(state_file, {}), datetime.now(timezone.utc).isoformat(),
-                    SETTINGS.get("portfolio_pages_per_run", 3), SETTINGS.get("portfolio_profiles_per_run", 30))
+                    SETTINGS.get("portfolio_pages_per_run", 3), SETTINGS.get("portfolio_profiles_per_run", 30), browser=browser)
                 for candidate in candidates:
                     companies.setdefault(candidate["id"], candidate)
                 save_json(state_file, state)
@@ -265,14 +270,16 @@ def ats_jobs(board, company):
     return jobs, descriptions, source, len(rows)
 
 
-def crawl_company(company, now):
+def crawl_company(company, now, browser=None):
     client = CrawlClient()
     c = dict(company)
     c["first_seen"] = c.get("first_seen", now)
     c["last_attempt"] = now
     errors, jobs, contacts, boards = [], [], {}, {}
     seen, successful, complete = set(), [], set()
-    queue = [u for u in [c.get("careers_url"), c["website"]] if u]
+    browser_candidates = []
+    browser_gain = {"pages": 0, "jobs": 0, "contacts": 0, "boards": 0}
+    queue = list(dict.fromkeys(u for u in [c.get("careers_url"), c.get("browser_career_url"), c["website"]] if u))
     # Published links take precedence over conventional fallback paths.
     sitemap_checked = False
     p = urlparse(c["website"])
@@ -312,7 +319,15 @@ def crawl_company(company, now):
             for b in board_links(markup, final):
                 boards[b["kind"] + ":" + b["slug"]] = b
             structured = structured_jobs(markup, final, c)
-            jobs.extend(structured or html_jobs(markup, final, c))
+            page_jobs = structured or html_jobs(markup, final, c)
+            jobs.extend(page_jobs)
+            if browser and dynamic_candidate(markup) and not page_jobs:
+                rank = priority(final)
+                if canonical(final) == canonical(c.get("browser_success_url", "")):
+                    rank += 10
+                if canonical(url) == canonical(c.get("careers_url", "")):
+                    rank += 4
+                browser_candidates.append((rank, final))
             for href in page_links(markup, final, c["website"]):
                 if canonical(href) not in seen and href not in queue:
                     queue.append(href)
@@ -320,6 +335,48 @@ def crawl_company(company, now):
             queue.sort(key=lambda u: (u not in (c.get("careers_url"), c["website"]), -priority(u)))
         except Exception as e:
             errors.append({"url": url, "error": str(e)[:180]})
+    # Only try pages that were successfully accessible with ordinary HTTP.
+    # Rotate unproductive pages instead of spending the whole budget on them daily.
+    last_browser = c.get("browser_last_attempt")
+    retry = not last_browser or c.get("browser_success_url")
+    if last_browser and not retry:
+        try:
+            retry = (datetime.fromisoformat(now) - datetime.fromisoformat(last_browser)).days >= 3
+        except ValueError:
+            retry = True
+    if browser and browser_candidates and retry and ((not jobs and not boards) or not contacts):
+        _, target = max(browser_candidates, key=lambda item: item[0])
+        try:
+            rendered = browser.render(target, c["website"], client)
+            if rendered:
+                c["browser_last_attempt"] = now
+                markup, final, api_leads = rendered
+                browser_gain["pages"] = 1
+                existing_jobs = {j["id"] for j in jobs}
+                existing_contacts = set(contacts)
+                existing_boards = set(boards)
+                found = structured_jobs(markup, final, c) or html_jobs(markup, final, c)
+                jobs.extend(found)
+                for email in extract_emails(markup, final, c["website"]):
+                    contacts[email["address"]] = {**email, "last_verified": now}
+                for b in board_links(markup, final) + [b for lead in api_leads for b in board_links("", lead)]:
+                    boards[b["kind"] + ":" + b["slug"]] = b
+                browser_gain["jobs"] = len({j["id"] for j in found} - existing_jobs)
+                browser_gain["contacts"] = len(set(contacts) - existing_contacts)
+                browser_gain["boards"] = len(set(boards) - existing_boards)
+                if any(browser_gain[k] for k in ("jobs", "contacts", "boards")):
+                    c["browser_success_url"] = final
+                else:
+                    c.pop("browser_success_url", None)
+                # Persist a published career-page lead for the next ordinary crawl.
+                links = page_links(markup, final, c["website"])
+                career_links = [u for u in links if priority(u) >= 2 and canonical(u) not in seen]
+                if career_links:
+                    c["browser_career_url"] = career_links[0]
+        except Exception as e:
+            c["browser_last_attempt"] = now
+            errors.append({"url": target, "error": "Browser fallback: " + (str(e) or type(e).__name__)[:150]})
+    c["browser_gain"] = browser_gain
     board_success = 0
     total_roles = 0
     for b in boards.values():
@@ -359,16 +416,25 @@ def crawl_company(company, now):
     return c, list(unique.values()), complete
 
 
-def run(limit=None, discovery=True):
+def run(limit=None, discovery=True, browser_enabled=False):
+    browser = BrowserPool(SETTINGS, safe_url) if browser_enabled else None
+    try:
+        return _run(limit, discovery, browser)
+    finally:
+        if browser:
+            browser.close()
+
+
+def _run(limit=None, discovery=True, browser=None):
     now = datetime.now(timezone.utc).isoformat()
     DATA.mkdir(parents=True, exist_ok=True)
     previous = read_json(DATA / "jobs.json", {"jobs": []})
-    companies, errors = discover(read_json(DATA / "companies.json", {"companies": []})["companies"], discovery)
+    companies, errors = discover(read_json(DATA / "companies.json", {"companies": []})["companies"], discovery, browser)
     companies.sort(key=lambda c: (c.get("last_attempt", ""), c.get("discovery_source") != "curated", c["name"]))
     selected = [c for c in companies if not c.get("excluded")][:limit or SETTINGS["max_companies_per_run"]]
     found, complete, updated = [], set(), {}
     with ThreadPoolExecutor(max_workers=SETTINGS["workers"]) as pool:
-        futures = {pool.submit(crawl_company, c, now): c for c in selected}
+        futures = {pool.submit(crawl_company, c, now, browser): c for c in selected}
         for f in as_completed(futures):
             c = futures[f]
             try:
@@ -396,6 +462,8 @@ def run(limit=None, discovery=True):
                "companies_reached": successful, "roles_seen": len(found), "new_jobs": len(new_ids),
                "reopened_jobs": len(reopened), "errors": errors,
                "discovery": {"yc": discovery, "peakxv": discovery and SETTINGS.get("peakxv_discovery", True), "brave": bool(os.getenv("BRAVE_SEARCH_API_KEY"))}}
+    summary["browser"] = browser.stats() if browser else {"enabled": False}
+    summary["browser"]["company_gains"] = {k: sum(c.get("browser_gain", {}).get(k, 0) for c in updated.values()) for k in ("pages", "jobs", "contacts", "boards")}
     if not successful:
         # Keep last good jobs snapshot; still expose failure health.
         save_json(DATA / "health.json", summary)
@@ -413,5 +481,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--limit", type=int)
     parser.add_argument("--no-discovery", action="store_true")
+    parser.add_argument("--browser", action="store_true", help="Enable optional Chromium fallback")
     args = parser.parse_args()
-    run(args.limit, not args.no_discovery)
+    run(args.limit, not args.no_discovery, args.browser)
