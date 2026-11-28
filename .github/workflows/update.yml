@@ -38,12 +38,24 @@ jobs:
           node-version: '22'
       - name: Verify tracking and frontend filters
         run: node --test tests/frontend.test.cjs
+      - name: Install optional Playwright and Chromium
+        id: chromium
+        continue-on-error: true
+        run: |
+          pip install -r requirements-browser.txt
+          python -m playwright install --with-deps chromium
       - name: Discover and refresh
         id: crawl
         continue-on-error: true
         env:
           BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
-        run: python -m collector.run
+          BROWSER_READY: ${{ steps.chromium.outcome }}
+        run: |
+          if [ "$BROWSER_READY" = "success" ]; then
+            python -m collector.run --browser
+          else
+            python -m collector.run
+          fi
       - name: Commit listings and source health
         run: |
           git config user.name 'github-actions[bot]'
@@ -64,6 +76,10 @@ jobs:
           h = json.load(open('docs/data/health.json'))
           with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
               f.write(f"## Localjobs refresh\n\n{h['new_jobs']} newly discovered roles. {h['companies_reached']}/{h['companies_attempted']} companies reached.\n\n")
+              b = h.get('browser', {})
+              f.write(f"Browser: {b.get('rendered', 0)}/{b.get('attempted', 0)} rendered; incremental parser gains: {b.get('company_gains', {})}.\n\n")
+              if b.get('start_error'):
+                  f.write(f"Browser startup failed: {b['start_error']}\n\n")
               f.write('Inspect the Sources tab for blocked and partial sources.\n')
           PY
     outputs:

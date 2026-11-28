@@ -28,5 +28,11 @@
     "Bengaluru startup careers \"hiring\" \"email\""
   ],
   "sitemap_documents_per_company": 3,
-  "yc_india_candidates": true
+  "yc_india_candidates": true,
+  "browser_workers": 3,
+  "browser_pages_per_run": 50,
+  "browser_page_seconds": 20,
+  "browser_navigation_ms": 12000,
+  "browser_settle_ms": 1800,
+  "browser_requests_per_page": 80
 }

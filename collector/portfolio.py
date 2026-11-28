@@ -38,7 +38,7 @@ def parse_company(markup, profile_url):
     return None
 
 
-def discover_portfolio(client, state, now, page_budget=3, profile_budget=30):
+def discover_portfolio(client, state, now, page_budget=3, profile_budget=30, browser=None):
     state = dict(state or {})
     profiles = state.get("profiles", {})
     url = state.get("next_page") or ROOT_URL
@@ -50,6 +50,14 @@ def discover_portfolio(client, state, now, page_budget=3, profile_budget=30):
         try:
             markup, final = client.get(url)
             soup = BeautifulSoup(markup, "html.parser")
+            if browser and not any(re.fullmatch(r"/companies/[\w-]+/?", urlparse(urljoin(final, a["href"])).path) for a in soup.select("a[href]")):
+                try:
+                    rendered = browser.render(final, ROOT_URL, client)
+                    if rendered:
+                        markup, final, _ = rendered
+                        soup = BeautifulSoup(markup, "html.parser")
+                except Exception as e:
+                    errors.append({"source": "Peak XV browser fallback", "error": (str(e) or type(e).__name__)[:180]})
             for a in soup.select("a[href]"):
                 target = urljoin(final, a["href"])
                 if same_domain(target, ROOT_URL) and re.fullmatch(r"/companies/[\w-]+/?", urlparse(target).path):

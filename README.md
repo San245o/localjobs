@@ -53,6 +53,22 @@ Tune company/page budgets, worker count, timeouts and delays in `config/settings
 
 `excluded_domains` prevents known hiring aggregators from being treated as the employer. Existing records are retained as excluded archives, preserving application history. Weekday's client job listings are excluded for this reason.
 
+### Optional Chromium fallback
+
+GitHub Actions installs Playwright and Chromium and enables the browser if installation succeeds. The static collector still runs if installation or browser startup fails. Locally, install the optional dependencies and run:
+
+```sh
+pip install -r requirements-browser.txt
+python -m playwright install chromium
+python -m collector.run --browser
+```
+
+One sandboxed Chromium instance serves up to three isolated contexts concurrently. Only successfully reachable public pages are considered; JavaScript-heavy career pages without jobs or contacts get priority. A shared budget permits 50 render attempts per run, 20 seconds per page, and 80 network requests per page. Image/media/font requests, non-GET requests, unknown cross-site endpoints, redirects, service workers, and WebSockets are blocked; a small script/style CDN allowlist is permitted. Robots rules and public-address checks remain in force. These restrictions can break some dynamic pages; those sites are not bypassed. One explicitly labeled load-more jobs/companies button may be clicked.
+
+Known public ATS endpoints observed during rendering are translated to supported board identifiers and reused by the existing collector. Arbitrary JSON APIs are not replayed. Newly discovered career URLs are saved for the next static run. Peak XV directory rendering is attempted if its ordinary HTML has no profile links. Other portfolio sources still need their own adapters.
+
+The Actions summary and health JSON record browser availability, attempts, successful renders, failures and incremental parser gains (not necessarily net-new jobs after global deduplication). Unproductive employer pages are retried after three days. Browser launch requires a working Chromium sandbox; if unavailable, the run stays static and records the reason.
+
 ## Run locally
 
 Python 3.12+ and a modern browser are sufficient. No frontend build step.
