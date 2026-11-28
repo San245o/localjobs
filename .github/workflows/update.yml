@@ -2,8 +2,8 @@ name: Discover jobs and publish
 
 on:
   schedule:
-    # 02:47 UTC = 08:17 Asia/Kolkata. GitHub may delay scheduled runs.
-    - cron: '47 2 * * *'
+    # 08:17, 14:17, 20:17 IST. GitHub may delay scheduled runs.
+    - cron: '47 2,8,14 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -76,6 +76,10 @@ jobs:
           h = json.load(open('docs/data/health.json'))
           with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
               f.write(f"## Localjobs refresh\n\n{h['new_jobs']} newly discovered roles. {h['companies_reached']}/{h['companies_attempted']} companies reached.\n\n")
+              f.write(f"Company registry: {h.get('companies_total', 0)}; never attempted: {h.get('unattempted_companies', 0)}; companies with hiring contacts: {h.get('companies_with_contacts', 0)}.\n\n")
+              for source, counts in h.get('discovery_sources', {}).items():
+                  f.write(f"- {source}: {counts['companies']} candidates, {counts['attempted']} attempted, {counts['with_contacts']} with contacts\n")
+              f.write('\n')
               b = h.get('browser', {})
               f.write(f"Browser: {b.get('rendered', 0)}/{b.get('attempted', 0)} rendered; incremental parser gains: {b.get('company_gains', {})}.\n\n")
               if b.get('start_error'):

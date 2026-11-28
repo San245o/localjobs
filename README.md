@@ -6,7 +6,7 @@ A daily Bengaluru startup job radar, with company-published hiring emails and a 
 
 ## What runs automatically
 
-GitHub Actions runs `python -m collector.run` every day at **08:17 IST** (`47 2 * * *` UTC), commits the updated public dataset, and deploys `docs/` to GitHub Pages in the same workflow. You can also use **Actions → Discover jobs and publish → Run workflow**. GitHub schedules are best effort, not an exact-time guarantee.
+GitHub Actions runs `python -m collector.run` three times daily at **08:17, 14:17 and 20:17 IST** (`47 2,8,14 * * *` UTC), commits the updated public dataset, and deploys `docs/` to GitHub Pages in the same workflow. You can also use **Actions → Discover jobs and publish → Run workflow**. GitHub schedules are best effort, not an exact-time guarantee.
 
 The pipeline:
 
@@ -68,6 +68,14 @@ One sandboxed Chromium instance serves up to three isolated contexts concurrentl
 Known public ATS endpoints observed during rendering are translated to supported board identifiers and reused by the existing collector. Arbitrary JSON APIs are not replayed. Newly discovered career URLs are saved for the next static run. Peak XV directory rendering is attempted if its ordinary HTML has no profile links. Other portfolio sources still need their own adapters.
 
 The Actions summary and health JSON record browser availability, attempts, successful renders, failures and incremental parser gains (not necessarily net-new jobs after global deduplication). Unproductive employer pages are retried after three days. Browser launch requires a working Chromium sandbox; if unavailable, the run stays static and records the reason.
+
+### Bulk startup discovery
+
+The collector queries the public [Startup India 2026 community dataset](https://huggingface.co/datasets/YashJO/startup-india-2026) using Hugging Face's documented filter endpoint, with an offset persisted in docs/data/bulk_discovery.json. The dataset card declares Apache-2.0; upstream third-party data rights remain applicable. Only the startup name, published website and city/state are imported. Karnataka rows are filtered to Bengaluru or technology-related sectors; missing/invalid URLs, social networks, ATS hosts and aggregators are rejected. At most five pages (500 source rows, not 500 usable companies) per run are inspected. After exhaustion the feed is rechecked monthly. No token is required if the public endpoint is available; failures are visible in health.
+
+Additional discovery adapters check Kalaari, Elevation, Together Fund and NSRCEL directories; only explicit website links are accepted, with profile rotation and optional Playwright when static parsing yields no links. Source formats or robots restrictions may limit coverage. Operators can also add config/startup_seeds.csv with columns name,website,location after reviewing company websites.
+
+The registry deduplicates by normalized hostname (www prefix ignored). Existing company records are retained. At least half of available capacity is reserved for unseen companies when enough exist; remaining capacity refreshes overdue existing employers, with unused refresh slots going to unseen companies. Open-role companies are due daily, known contact companies every three days, other companies weekly, and failed companies after fourteen days. Actual refresh intervals depend on queue capacity. Job eligibility and explicit Bengaluru role location remain unchanged. The Actions summary records source-level candidate counts, attempted companies and companies with contacts. No company list is proof that a role is open or that an address is an application contact.
 
 ## Run locally
 
