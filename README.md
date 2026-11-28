@@ -10,7 +10,7 @@ GitHub Actions runs `python -m collector.run` every day at **08:17 IST** (`47 2 
 
 The pipeline:
 
-1. Load curated Indian startup sites and refresh the **YC community directory**, keeping active companies with a Bengaluru/Bangalore location. The YC mirror is a lead source, not evidence of an open role or verified email.
+1. Load curated Indian startup sites and refresh the **YC community directory**, keeping active companies with a Bengaluru/Bangalore location. Also scan **Peak XV's official portfolio**, following published company website links for entries explicitly labelled India. The directories are lead sources, not evidence of an open role or verified email. Portfolio candidates can be elsewhere in India; only explicitly Bengaluru job locations enter the job list.
 2. Visit company homepages, career pages, and linked career/detail pages, observing robots.txt and crawl delays. Discover ATS board identifiers from links the company actually publishes. Never guess email addresses or ATS slugs.
 3. Read public **Greenhouse, Lever, Ashby, Workable, Recruitee, and SmartRecruiters** board endpoints. Read `JobPosting` JSON-LD on custom sites. For simpler HTML pages, extract bounded role blocks with role, location and application cues; these are marked “Confirm on career page.” Individual providers may block access or change their public interfaces.
 4. Keep roles whose job location explicitly mentions Bengaluru/Bangalore. Internships, explicit minimum experience of 0–1 year, and junior/trainee/new-grad titles are included. Senior titles and descriptions requiring more than one year are excluded. Roles with an unclear experience requirement are labelled for review. This is a conservative heuristic, not an eligibility guarantee. A “1–3 years” role is eligible at its stated minimum and still needs your review.
@@ -41,13 +41,17 @@ Edit `config/companies.json`:
 
 The careers URL can be on a company subdomain. Linked supported ATS boards are detected automatically. YC companies are refreshed every run; the registry is cumulative. If it grows beyond the per-run budget, least-recently-attempted companies are processed first, so all candidates rotate through.
 
-Useful additional lead sources are investor portfolio pages, accelerator cohorts, incubator demo days and startup directories. Add the **official company site** after checking the lead. Third-party email lists and social posts are not sufficient email evidence. The project does not yet contain dedicated crawlers for every investor directory or JavaScript-heavy ATS.
+**Automatic expansion without keys:** each daily run refreshes YC and visits up to three Peak XV directory pages plus 30 portfolio profiles. A persisted cursor and profile history rotate through the portfolio rather than starting with the same companies every day. Unseen profiles go first; successfully read profiles are rechecked monthly. Failed profiles become retry-eligible after a day. Published company website links become candidates, and the ordinary collector checks their careers pages. This grows the registry beyond the original seed list.
+
+Other useful lead sources include accelerator cohorts, incubator demo days and additional investor directories. Add the **official company site** after checking the lead. Third-party email lists and social posts are not sufficient email evidence. The project does not contain dedicated crawlers for every investor directory or JavaScript-heavy ATS. Blume was investigated but returned HTTP 403 and is not crawled.
 
 ### Optional wider web discovery
 
 Add a repository Actions secret called `BRAVE_SEARCH_API_KEY` to enable the search queries in `config/settings.json`. The core daily workflow works without it. Search results only contribute candidate company career URLs; actual role/contact evidence must still come from the company site. The Sources tab identifies these unreviewed search candidates. Search API usage may incur charges from your provider; it is disabled without a key.
 
 Tune company/page budgets, worker count, timeouts and delays in `config/settings.json`. Defaults are 180 companies per run, seven company pages each and eight workers. Avoid turning limits up blindly: inspect source health and respect site policies.
+
+`excluded_domains` prevents known hiring aggregators from being treated as the employer. Existing records are retained as excluded archives, preserving application history. Weekday's client job listings are excluded for this reason.
 
 ## Run locally
 
@@ -81,6 +85,7 @@ Public repositories with no activity for a long period may have scheduled workfl
 | `docs/data/companies.json` | Cumulative company registry, discovered boards, hiring contacts and crawl results |
 | `docs/data/health.json` | Latest run summary and discovery failures |
 | `docs/data/history.json` | Last 365 run summaries |
+| `docs/data/discovery.json` | Portfolio pagination cursor and profile discovery history |
 | `config/companies.json` | Curated discovery seeds, not assertions that all are hiring |
 
 Sites can require JavaScript, deny crawling, hide locations, or use unsupported providers such as some Workday/Darwinbox/Zoho configurations. Reaching a homepage does not mean the full job board was parsed. Check supported-board and page counts in Sources. The collector does not bypass CAPTCHAs or authentication. It validates public URLs, bounds downloads and timeouts, and does not access private networks.
@@ -95,6 +100,7 @@ Built independently; no implementation copied from these repositories:
 - [husseinmohab/internship-tracker](https://github.com/husseinmohab/internship-tracker): scheduled collection and a static GitHub Pages dashboard.
 - [hiratinspace/interninbox](https://github.com/hiratinspace/interninbox): public board adapters and JobPosting structured data.
 - [yc-oss/api](https://github.com/yc-oss/api): community-maintained YC company directory used as a discovery feed.
+- [Peak XV portfolio](https://www.peakxv.com/our-companies): official investor directory used for India company discovery; role location is checked independently.
 - [Greenhouse Job Board API](https://developers.greenhouse.io/job-board.html), [Lever Postings API](https://github.com/lever/postings-api), [Ashby public postings](https://developers.ashbyhq.com/docs/public-job-posting-api), [SmartRecruiters Posting API](https://developers.smartrecruiters.com/docs/posting-api).
 - [GitHub Pages custom workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 

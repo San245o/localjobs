@@ -7,6 +7,10 @@
   "request_delay_seconds": 0.6,
   "user_agent": "Localjobs/1.0 (+https://github.com/San245o/localjobs)",
   "yc_directory_url": "https://yc-oss.github.io/api/companies/all.json",
+  "excluded_domains": ["weekday.works"],
+  "peakxv_discovery": true,
+  "portfolio_pages_per_run": 3,
+  "portfolio_profiles_per_run": 30,
   "discovery_queries": [
     "Bengaluru startup careers internship email",
     "Bangalore startup careers fresher apply",

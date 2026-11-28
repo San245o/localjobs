@@ -3,6 +3,7 @@ from unittest.mock import patch
 
 from collector.core import (eligibility, extract_emails, board_links, structured_jobs, html_jobs, make_job, merge_jobs, uid)
 from collector.run import ats_jobs, discover
+from collector.portfolio import parse_company, discover_portfolio
 
 C = {"id": uid("example.com"), "name": "Example", "website": "https://example.com"}
 
@@ -98,6 +99,26 @@ class HistoryTests(unittest.TestCase):
 
 
 class AdapterTests(unittest.TestCase):
+    def test_portfolio_requires_explicit_region_and_company_link(self):
+        markup = '<h1>Example</h1><p>region India</p><a href="https://example.com">https://example.com</a><footer>Offices India</footer>'
+        c = parse_company(markup, 'https://www.peakxv.com/companies/example')
+        self.assertEqual(c['website'], 'https://example.com')
+        self.assertEqual(c['name'], 'Example')
+        self.assertIsNone(parse_company(markup.replace('region India','region USA'), 'https://www.peakxv.com/companies/example'))
+
+    def test_portfolio_rotation_prioritizes_unseen_profiles(self):
+        class Client:
+            def get(self, url):
+                if '/our-companies' in url:
+                    return '<a href="/companies/new">New</a><a href="/companies/old">Old</a>', url
+                return '<h1>New</h1><p>region India</p><a href="https://new.example">https://new.example</a>', url
+        state = {'profiles':{'https://www.peakxv.com/companies/old':{'checked_at':'2026-11-27T00:00:00+00:00'}}}
+        found, saved, errors = discover_portfolio(Client(), state, '2026-11-28T00:00:00+00:00', 1, 1)
+        self.assertEqual(len(found),1)
+        self.assertEqual(found[0]['name'],'New')
+        self.assertEqual(saved['profiles_checked_this_run'],1)
+        self.assertEqual(errors,[])
+
     @patch('collector.run.fetch')
     def test_ashby_secondary_city_and_unlisted(self, fetch):
         fetch.return_value = ({'jobs': [

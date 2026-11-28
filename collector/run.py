@@ -21,6 +21,7 @@ from bs4 import BeautifulSoup
 
 from .core import (domain, same_domain, canonical, uid, plain, board_links, extract_emails,
                    structured_jobs, html_jobs, make_job, merge_jobs, CITY, ATS_HOSTS)
+from .portfolio import discover_portfolio
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "docs" / "data"
@@ -137,6 +138,18 @@ def discover(old, enabled=True):
                                       "description": row.get("one_liner", ""), "location": row["all_locations"]}
         except Exception as e:
             errors.append({"source": "YC discovery", "error": str(e)[:200]})
+        if SETTINGS.get("peakxv_discovery", True):
+            try:
+                state_file = DATA / "discovery.json"
+                candidates, state, portfolio_errors = discover_portfolio(
+                    CrawlClient(), read_json(state_file, {}), datetime.now(timezone.utc).isoformat(),
+                    SETTINGS.get("portfolio_pages_per_run", 3), SETTINGS.get("portfolio_profiles_per_run", 30))
+                for candidate in candidates:
+                    companies.setdefault(candidate["id"], candidate)
+                save_json(state_file, state)
+                errors.extend(portfolio_errors)
+            except Exception as e:
+                errors.append({"source": "Peak XV discovery", "error": str(e)[:200]})
         # Optional paid search expansion. Results are leads, never email/job evidence.
         if os.environ.get("BRAVE_SEARCH_API_KEY"):
             for query in SETTINGS["discovery_queries"]:
@@ -158,6 +171,9 @@ def discover(old, enabled=True):
                 except Exception as e:
                     errors.append({"source": "Brave discovery", "error": type(e).__name__})
                 time.sleep(1)
+    excluded = SETTINGS.get("excluded_domains", [])
+    for c in companies.values():
+        c["excluded"] = any(same_domain(c["website"], "https://" + h) for h in excluded)
     return list(companies.values()), errors
 
 
@@ -323,7 +339,7 @@ def run(limit=None, discovery=True):
     previous = read_json(DATA / "jobs.json", {"jobs": []})
     companies, errors = discover(read_json(DATA / "companies.json", {"companies": []})["companies"], discovery)
     companies.sort(key=lambda c: (c.get("last_attempt", ""), c.get("discovery_source") != "curated", c["name"]))
-    selected = companies[:limit or SETTINGS["max_companies_per_run"]]
+    selected = [c for c in companies if not c.get("excluded")][:limit or SETTINGS["max_companies_per_run"]]
     found, complete, updated = [], set(), {}
     with ThreadPoolExecutor(max_workers=SETTINGS["workers"]) as pool:
         futures = {pool.submit(crawl_company, c, now): c for c in selected}
@@ -339,11 +355,21 @@ def run(limit=None, discovery=True):
                 errors.append({"source": c["name"], "error": str(e)[:200]})
     all_companies = [updated.get(c["id"], c) for c in companies]
     merged, new_ids, reopened = merge_jobs(previous["jobs"], found, complete, now)
+    excluded_ids = {c["id"] for c in companies if c.get("excluded")}
+    for j in merged:
+        if j["company_id"] in excluded_ids:
+            j["status"] = "closed"
+            j["closed_at"] = j.get("closed_at", now)
+            j["exclusion_reason"] = "Third-party hiring platform; direct employer evidence not verified"
+    for c in all_companies:
+        if c.get("excluded"):
+            c["crawl_status"] = "excluded"
+            c["errors"] = [{"url": c["website"], "error": "Third-party hiring platform excluded to avoid attributing client roles to the platform."}]
     successful = sum(c.get("crawl_status") in ("ok", "partial") for c in updated.values())
     summary = {"generated_at": now, "companies_total": len(companies), "companies_attempted": len(selected),
                "companies_reached": successful, "roles_seen": len(found), "new_jobs": len(new_ids),
                "reopened_jobs": len(reopened), "errors": errors,
-               "discovery": {"yc": discovery, "brave": bool(os.getenv("BRAVE_SEARCH_API_KEY"))}}
+               "discovery": {"yc": discovery, "peakxv": discovery and SETTINGS.get("peakxv_discovery", True), "brave": bool(os.getenv("BRAVE_SEARCH_API_KEY"))}}
     if not successful:
         # Keep last good jobs snapshot; still expose failure health.
         save_json(DATA / "health.json", summary)

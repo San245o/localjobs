@@ -33,7 +33,7 @@ function persist(){try{localStorage.setItem(KEY,JSON.stringify(progress));storag
 function updateProgress(id, changes){progress[id]={...(progress[id]||{}),...changes,updatedAt:new Date().toISOString()};persist();render();}
 function download(name, content, type){const url=URL.createObjectURL(new Blob([content],{type}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 function backup(){download(`localjobs-progress-${today()}.json`,JSON.stringify({schema_version:1,exported_at:new Date().toISOString(),progress},null,2),'application/json');toast('Backup exported. Keep this file to restore your progress.');}
-function contactRows(){return companies.flatMap(c=>(c.emails||[]).map(e=>({...e,company:c.name,company_id:c.id,website:c.website})));}
+function contactRows(){return companies.filter(c=>!c.excluded).flatMap(c=>(c.emails||[]).map(e=>({...e,company:c.name,company_id:c.id,website:c.website})));}
 function counts(){
   const newCount=jobs.filter(j=>fresh(j)&&available(j)).length;
   const appliedCount=Object.values(progress).filter(p=>p.applied).length;
@@ -67,7 +67,7 @@ function jobCard(j,index){
   const tags=[`<span class="tag">${esc(j.level)}</span>`];
   if(j.emails?.length) tags.push('<span class="tag email">＠ Hiring email</span>');
   if(j.review_required)tags.push('<span class="tag review">Confirm on career page</span>');
-  if(j.status==='closed')tags.push('<span class="tag closed">Archived</span>');
+  if(j.status==='closed')tags.push(`<span class="tag closed">${j.exclusion_reason?'Source excluded':'Archived'}</span>`);
   else if(stale(j))tags.push('<span class="tag review">Not recently seen</span>');
   const due=p.applied&&p.appliedDate&&!p.followedUp&&age(p.appliedDate+'T00:00:00+05:30')>=7;
   if(due) tags.push('<span class="tag review">Follow-up due</span>');
@@ -90,7 +90,7 @@ function render(){
   }else if(view==='sources'){
     const rows=companies.filter(c=>`${c.name} ${c.website} ${c.crawl_status}`.toLowerCase().includes(query)).sort((a,b)=>a.name.localeCompare(b.name));
     $('#result-count').textContent=`${rows.length} companies in discovery`;
-    $('#list').innerHTML=`<div class="health-summary"><strong>Scheduled for 8:17 AM IST daily.</strong> GitHub may delay a scheduled run.<br>Latest attempt: ${date(health.generated_at)} · ${health.companies_reached||0}/${health.companies_attempted||0} companies reached · ${health.new_jobs||0} newly discovered roles.<br>Discovery: curated company sites + YC community directory${health.discovery?.brave?' + Brave search':''}. <a href="https://github.com/San245o/localjobs/actions" target="_blank" rel="noopener noreferrer">View Actions runs ↗</a>${(health.errors||[]).map(e=>`<p>${esc(e.source)}: ${esc(e.error)}</p>`).join('')}</div>`+rows.map(c=>`<div class="health-row"><div><strong><a ${external(c.website)}>${esc(c.name)}</a></strong><small>${esc(c.discovery_source)} · Last success ${date(c.last_success)}</small></div><span class="health-status ${esc(c.crawl_status||'failed')}">${esc(c.crawl_status||'queued')}</span><div class="health-errors">${c.pages_checked||0} pages · ${(c.boards||[]).length} supported boards · ${(c.emails||[]).length} contacts${(c.errors||[]).slice(0,2).map(e=>`<div>${esc(e.error)}</div>`).join('')}</div></div>`).join('');
+    $('#list').innerHTML=`<div class="health-summary"><strong>Scheduled for 8:17 AM IST daily.</strong> GitHub may delay a scheduled run.<br>Latest attempt: ${date(health.generated_at)} · ${health.companies_reached||0}/${health.companies_attempted||0} companies reached · ${health.new_jobs||0} newly discovered roles.<br>Discovery: curated company sites + YC community directory${health.discovery?.peakxv?' + Peak XV portfolio':''}${health.discovery?.brave?' + Brave search':''}. <a href="https://github.com/San245o/localjobs/actions" target="_blank" rel="noopener noreferrer">View Actions runs ↗</a>${(health.errors||[]).map(e=>`<p>${esc(e.source)}: ${esc(e.error)}</p>`).join('')}</div>`+rows.map(c=>`<div class="health-row"><div><strong><a ${external(c.website)}>${esc(c.name)}</a></strong><small>${esc(c.discovery_source)} · Last success ${date(c.last_success)}</small></div><span class="health-status ${esc(c.crawl_status||'failed')}">${esc(c.crawl_status||'queued')}</span><div class="health-errors">${c.pages_checked||0} pages · ${(c.boards||[]).length} supported boards · ${(c.emails||[]).length} contacts${(c.errors||[]).slice(0,2).map(e=>`<div>${esc(e.error)}</div>`).join('')}</div></div>`).join('');
     filtered=rows;
   }else{
     filtered=filteredJobs();$('#result-count').textContent=`${filtered.length} opportunities`;
