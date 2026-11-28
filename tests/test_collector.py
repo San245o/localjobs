@@ -142,5 +142,42 @@ class AdapterTests(unittest.TestCase):
             ats_jobs({'kind':'ashby','slug':'example'}, C)
 
 
+
+class CoverageTests(unittest.TestCase):
+    def test_rank_links_and_ignore_offsite_and_blog(self):
+        from collector.site_discovery import page_links
+        links = page_links('<a href="/contact">Contact us</a><a href="/work-with-us">Work with us</a><a href="/jobs/ai-intern">AI intern</a><a href="/blog/careers">Blog</a><a href="https://other.example/jobs">Jobs</a>', C["website"], C["website"])
+        self.assertEqual(links, ["https://example.com/jobs/ai-intern", "https://example.com/work-with-us", "https://example.com/contact"])
+
+    def test_sitemap_index_bounded_and_same_domain(self):
+        from collector.site_discovery import sitemap_links
+        class Client:
+            def get(self, url):
+                if url.endswith("sitemap.xml"):
+                    return '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><sitemap><loc>https://example.com/job-sitemap.xml</loc></sitemap><sitemap><loc>https://other.example/jobs.xml</loc></sitemap></sitemapindex>', url
+                return '<urlset><url><loc>https://example.com/jobs/intern</loc></url><url><loc>https://other.example/jobs/intern</loc></url></urlset>', url
+        # Explicit first-document check; then separate direct URL set fixture.
+        class Direct:
+            def get(self, url):
+                return '<urlset><url><loc>https://example.com/jobs/intern</loc></url><url><loc>https://other.example/jobs/intern</loc></url></urlset>', url
+        self.assertEqual(sitemap_links(Client(), C["website"], 1), ([], []))
+        self.assertEqual(sitemap_links(Direct(), C["website"]), (["https://example.com/jobs/intern"], []))
+
+    def test_published_pinpoint_board_and_role(self):
+        boards = board_links('<a href="https://example.pinpointhq.com/en/jobs">Jobs</a>', C["website"])
+        self.assertEqual(boards[0]["kind"], "pinpoint")
+        with patch("collector.run.fetch") as fetch:
+            fetch.return_value = ({"data": [{"id":"42","title":"AI Intern","location":{"name":"Bengaluru"},"url":"https://example.pinpointhq.com/en/postings/42","description":"Apply with CV to jobs@example.com"}]}, "")
+            jobs, emails, source, total = ats_jobs(boards[0], C)
+            self.assertEqual((len(jobs), source, total), (1, "pinpoint:example", 1))
+            self.assertEqual(emails[0]["address"], "jobs@example.com")
+
+    def test_grad_titles_and_contact_evidence(self):
+        self.assertIsNotNone(eligibility("Software Engineer I"))
+        self.assertIsNone(eligibility("Software Engineer I", "3 years of experience"))
+        self.assertEqual(extract_emails('<p>Interested candidates may share your profile with jobs@example.com.</p>', C["website"], C["website"])[0]["address"], "jobs@example.com")
+        self.assertEqual(extract_emails('<p>Recruitment agencies email talent@example.com.</p>', C["website"], C["website"]), [])
+
+
 if __name__ == '__main__':
     unittest.main()
