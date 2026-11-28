@@ -1,5 +1,5 @@
 {
-  "next_page": "https://www.peakxv.com/our-companies?e6a89e8b_page=4",
+  "next_page": "https://www.peakxv.com/our-companies",
   "profiles": {
     "https://www.peakxv.com/companies/supabase": {
       "checked_at": "2026-11-28T15:42:15.826077+00:00",
@@ -121,46 +121,166 @@
       "checked_at": "2026-11-28T15:42:15.826077+00:00",
       "matched": false
     },
-    "https://www.peakxv.com/companies/larenon-healthcare": {},
-    "https://www.peakxv.com/companies/lingoace": {},
-    "https://www.peakxv.com/companies/mamaearth": {},
-    "https://www.peakxv.com/companies/mobikwik": {},
-    "https://www.peakxv.com/companies/mobile-premier-league": {},
-    "https://www.peakxv.com/companies/mosaic-wellness": {},
-    "https://www.peakxv.com/companies/multiplier": {},
-    "https://www.peakxv.com/companies/oneassist": {},
-    "https://www.peakxv.com/companies/onecard": {},
-    "https://www.peakxv.com/companies/oyo-rooms": {},
-    "https://www.peakxv.com/companies/pine-labs": {},
-    "https://www.peakxv.com/companies/purplle": {},
-    "https://www.peakxv.com/companies/qoala": {},
-    "https://www.peakxv.com/companies/rebel-foods": {},
-    "https://www.peakxv.com/companies/shift": {},
-    "https://www.peakxv.com/companies/sirionlabs": {},
-    "https://www.peakxv.com/companies/sunrate": {},
-    "https://www.peakxv.com/companies/timee": {},
-    "https://www.peakxv.com/companies/truecaller": {},
-    "https://www.peakxv.com/companies/turtlemint": {},
-    "https://www.peakxv.com/companies/wakefit": {},
-    "https://www.peakxv.com/companies/zetwerk": {},
-    "https://www.peakxv.com/companies/zomato": {},
-    "https://www.peakxv.com/companies/aptus-housing-finance": {},
-    "https://www.peakxv.com/companies/blackbuck": {},
-    "https://www.peakxv.com/companies/cafe-coffee-day": {},
-    "https://www.peakxv.com/companies/capillary-technologies": {},
-    "https://www.peakxv.com/companies/cloudnine": {},
-    "https://www.peakxv.com/companies/eclerx": {},
-    "https://www.peakxv.com/companies/edelweiss": {},
-    "https://www.peakxv.com/companies/equitas": {},
-    "https://www.peakxv.com/companies/go-colors": {},
-    "https://www.peakxv.com/companies/havells-india": {},
-    "https://www.peakxv.com/companies/healthkart": {},
-    "https://www.peakxv.com/companies/horizon-quantum-computing": {},
-    "https://www.peakxv.com/companies/idea-cellular": {},
-    "https://www.peakxv.com/companies/india-shelter-finance": {},
-    "https://www.peakxv.com/companies/indigo-paints": {},
-    "https://www.peakxv.com/companies/just-dial": {},
-    "https://www.peakxv.com/companies/k12-techno-services": {},
+    "https://www.peakxv.com/companies/larenon-healthcare": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/lingoace": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/mamaearth": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/mobikwik": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/mobile-premier-league": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/mosaic-wellness": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/multiplier": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/oneassist": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/onecard": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/oyo-rooms": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/pine-labs": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/purplle": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/qoala": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/rebel-foods": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/shift": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/sirionlabs": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/sunrate": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/timee": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/truecaller": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/turtlemint": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/wakefit": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/zetwerk": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/zomato": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/aptus-housing-finance": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/blackbuck": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/cafe-coffee-day": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/capillary-technologies": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/cloudnine": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/eclerx": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/edelweiss": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/equitas": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/go-colors": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/havells-india": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/healthkart": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/horizon-quantum-computing": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/idea-cellular": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/india-shelter-finance": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/indigo-paints": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/just-dial": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/k12-techno-services": {
+      "checked_at": "2026-11-28T16:06:19.987612+00:00",
+      "matched": true
+    },
     "https://www.peakxv.com/companies/manappuram": {},
     "https://www.peakxv.com/companies/porter": {},
     "https://www.peakxv.com/companies/prataap-snacks": {},
@@ -524,6 +644,6 @@
     "https://www.peakxv.com/companies/paras": {},
     "https://www.peakxv.com/companies/prizm": {}
   },
-  "last_checked": "2026-11-28T15:42:15.826077+00:00",
-  "profiles_checked_this_run": 30
+  "last_checked": "2026-11-28T16:06:19.987612+00:00",
+  "profiles_checked_this_run": 40
 }
