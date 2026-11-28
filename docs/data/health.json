@@ -1,16 +1,61 @@
 {
-  "generated_at": "2026-11-28T16:34:43.520502+00:00",
-  "companies_total": 273,
+  "generated_at": "2026-11-28T16:42:48.925821+00:00",
+  "companies_total": 521,
   "companies_attempted": 220,
-  "companies_reached": 185,
-  "roles_seen": 43,
-  "new_jobs": 4,
+  "companies_reached": 94,
+  "roles_seen": 3,
+  "new_jobs": 3,
   "reopened_jobs": 0,
-  "errors": [],
+  "errors": [
+    {
+      "source": "NSRCEL",
+      "error": "No explicit company links found; will retry"
+    }
+  ],
   "discovery": {
     "yc": true,
     "peakxv": true,
     "brave": false
+  },
+  "new_company_attempts": 220,
+  "companies_with_contacts": 39,
+  "unattempted_companies": 28,
+  "discovery_sources": {
+    "Peak XV portfolio · India candidate": {
+      "companies": 91,
+      "attempted": 76,
+      "with_contacts": 6
+    },
+    "YC community directory": {
+      "companies": 90,
+      "attempted": 90,
+      "with_contacts": 8
+    },
+    "curated": {
+      "companies": 40,
+      "attempted": 40,
+      "with_contacts": 10
+    },
+    "YC India candidate": {
+      "companies": 69,
+      "attempted": 69,
+      "with_contacts": 4
+    },
+    "Startup India dataset (community)": {
+      "companies": 218,
+      "attempted": 211,
+      "with_contacts": 10
+    },
+    "Kalaari Capital portfolio candidate": {
+      "companies": 6,
+      "attempted": 0,
+      "with_contacts": 0
+    },
+    "Together Fund portfolio candidate": {
+      "companies": 6,
+      "attempted": 6,
+      "with_contacts": 1
+    }
   },
   "browser": {
     "enabled": true,
