@@ -34,5 +34,28 @@
     "roles_seen": 41,
     "new_jobs": 8,
     "reopened_jobs": 0
+  },
+  {
+    "generated_at": "2026-11-28T16:34:43.520502+00:00",
+    "companies_total": 273,
+    "companies_attempted": 220,
+    "companies_reached": 185,
+    "roles_seen": 43,
+    "new_jobs": 4,
+    "reopened_jobs": 0,
+    "browser": {
+      "enabled": true,
+      "available": false,
+      "attempted": 0,
+      "rendered": 0,
+      "failed": 0,
+      "start_error": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\nChromium sandboxing failed!\n================================\nTo avoid the sandboxing issue, do eit",
+      "company_gains": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      }
+    }
   }
 ]

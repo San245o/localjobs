@@ -1,7 +1,123 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T16:06:19.733704+00:00",
+  "generated_at": "2026-11-28T16:34:43.520502+00:00",
   "jobs": [
+    {
+      "id": "f6660d5ac2c7f6b9d4d4",
+      "company_id": "3288abfd71208a0f0671",
+      "company": "Vahan",
+      "title": "Intern - GTM.",
+      "location": "Bengaluru",
+      "level": "Internship",
+      "url": "https://www.vahan.ai:443/careers/intern-gtm/",
+      "source": "website",
+      "posted_at": null,
+      "employment_type": "",
+      "excerpt": "Contact Us Intern - GTM. Customer Success · Bengaluru, Karnataka, India Internship About Us At Vahan, we are building the first AI powered recruitment marketplace for India's 300 million strong blue-collar workforce, opening doors to economic opportunities and brighter futures. Already India's largest recruitment platform, Vahan is supported by marquee investors like Khosla Ventures, Y Combinator, Airtel, Vijay Shekhar Sharma (CEO, Paytm), and leading executives from Google and Facebook. Our customers include names like Swiggy, Zomato, Rapido, Zepto, and many more. We leverage cutting-edge technology and AI to recruit for the workforces of some of the most recognized companies in the country. Our vision is ambitious: to become the go-to platform for blue-collar professionals worldwide, emp",
+      "emails": [
+        {
+          "address": "hr@vahan.ai",
+          "source_url": "https://www.vahan.ai:443/careers/",
+          "evidence": "Don’t See a Role for You? Write to Us Anyway We are always on the lookout for good talent. hr@vahan.ai View Open Roles",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "status": "open",
+      "review_required": true,
+      "first_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "c7c644ddd0a148607516",
+      "company_id": "3288abfd71208a0f0671",
+      "company": "Vahan",
+      "title": "HR Intern.",
+      "location": "Bengaluru",
+      "level": "Internship",
+      "url": "https://www.vahan.ai:443/careers/hr-intern/",
+      "source": "website",
+      "posted_at": null,
+      "employment_type": "",
+      "excerpt": "Contact Us HR Intern. Human Resources · Bengaluru, Karnataka, India Internship About Vahan Vahan is building for Bharat - creating access to earning opportunities for the next 100 million job seekers through the power of AI and technology. As one of the fastest-growing startups in the blue-collar hiring space, we operate at the intersection of operations, product, and people to solve problems at scale. If you’re excited by high ownership, real impact, and learning in chaos, you’ll feel right at home. What you should have Clear and confident communication An assertive, get-things-done attitude An analytical bent of mind Excel skills, with the ability to leverage AI to amplify your output What you will do Implement HR projects with guidance from senior team members Identify gaps in existing ",
+      "emails": [
+        {
+          "address": "hr@vahan.ai",
+          "source_url": "https://www.vahan.ai:443/careers/",
+          "evidence": "Don’t See a Role for You? Write to Us Anyway We are always on the lookout for good talent. hr@vahan.ai View Open Roles",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "status": "open",
+      "review_required": true,
+      "first_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "a709adc61d9cf83bf13d",
+      "company_id": "3288abfd71208a0f0671",
+      "company": "Vahan",
+      "title": "Intern - Channel Development.",
+      "location": "Bengaluru",
+      "level": "Internship",
+      "url": "https://www.vahan.ai:443/careers/intern-channel-development/",
+      "source": "website",
+      "posted_at": null,
+      "employment_type": "",
+      "excerpt": "Contact Us Intern - Channel Development. Sales · Bengaluru, Karnataka, India Internship About Us At Vahan, we are building the first AI powered recruitment marketplace for India’s 300 million strong blue-collar workforce, opening doors to economic opportunities and brighter futures. Already India’s largest recruitment platform, Vahan is supported by marquee investors like Khosla Ventures, Y Combinator, Airtel, Vijay Shekhar Sharma (CEO, Paytm), and leading executives from Google and Facebook. Our customers include names like Swiggy, Zomato, Rapido, Zepto, and many more. We leverage cutting-edge technology and AI to recruit for the workforces of some of the most recognized companies in the country. Our vision is ambitious: to become the go-to platform for blue-collar professionals worldwide",
+      "emails": [
+        {
+          "address": "hr@vahan.ai",
+          "source_url": "https://www.vahan.ai:443/careers/",
+          "evidence": "Don’t See a Role for You? Write to Us Anyway We are always on the lookout for good talent. hr@vahan.ai View Open Roles",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "status": "open",
+      "review_required": true,
+      "first_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "86552e1622748dfc7728",
+      "company_id": "3288abfd71208a0f0671",
+      "company": "Vahan",
+      "title": "AI Engineer Intern.",
+      "location": "Bengaluru",
+      "level": "Internship",
+      "url": "https://www.vahan.ai:443/careers/ai-engineer-intern/",
+      "source": "website",
+      "posted_at": null,
+      "employment_type": "",
+      "excerpt": "Contact Us AI Engineer Intern. Technology · Bengaluru, Karnataka, India Internship About Vahan At Vahan, we’re building the infrastructure for India’s 300M+ blue-collar workforce to access jobs, income stability, and financial tools.We use AI to solve high-scale, real-world problems: matching millions of workers to opportunities, automating operations, and rethinking how hiring works from the ground up. If you’re excited by 0 → 1 problem solving, messy datasets, and shipping things that actually impact lives, this role is for you. What You’ll Work On This is not a “learn and observe” internship. You will own problems end-to-end. Build and ship AI-first features using LLMs (matching, ranking, automation, conversational flows) Design systems that automate recruitment, onboarding, and operati",
+      "emails": [
+        {
+          "address": "hr@vahan.ai",
+          "source_url": "https://www.vahan.ai:443/careers/",
+          "evidence": "Don’t See a Role for You? Write to Us Anyway We are always on the lookout for good talent. hr@vahan.ai View Open Roles",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "status": "open",
+      "review_required": true,
+      "first_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
+      "missing_checks": 0
+    },
     {
       "id": "febb020b2e92d0bc3f0e",
       "company_id": "646ec3ea147f0c2bded6",
@@ -20,14 +136,14 @@
           "source_url": "https://brixi.ai/careers/founders-office-executive",
           "evidence": "How to apply Send your application to us. Email the following to careers@brixi.ai . Your resume The job title: Founder's Office Executive A brief introduction about yourself Email your application Role details Location Remote / Bengaluru Type Full-time Experience 1–5 years Reports to Founder & CEO",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -45,8 +161,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -87,15 +203,15 @@
           "source_url": "https://zethic.com/contact-us/",
           "evidence": "Want to join our growing team? We'd love to meet you careers@zethic.com +91 90369 10024",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T16:06:19.733704+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -136,14 +252,14 @@
           "source_url": "https://brixi.ai/careers/founders-office-executive",
           "evidence": "How to apply Send your application to us. Email the following to careers@brixi.ai . Your resume The job title: Founder's Office Executive A brief introduction about yourself Email your application Role details Location Remote / Bengaluru Type Full-time Experience 1–5 years Reports to Founder & CEO",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -161,8 +277,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -181,8 +297,8 @@
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -200,8 +316,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:42:15.655479+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -219,8 +335,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:42:15.655479+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -241,15 +357,15 @@
           "source_url": "https://sammelan.co/careers/business-development-executive",
           "evidence": "How to apply Email hello@sammelan.co with Application: Business development executive as the subject. We read every application and reply to each one. Include Your CV or LinkedIn profile A few lines on a deal you closed and how When you could start Apply now",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:36:32.516131+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -270,15 +386,15 @@
           "source_url": "https://sammelan.co/careers/business-development-executive",
           "evidence": "How to apply Email hello@sammelan.co with Application: Business development executive as the subject. We read every application and reply to each one. Include Your CV or LinkedIn profile A few lines on a deal you closed and how When you could start Apply now",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:36:32.516131+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -299,15 +415,15 @@
           "source_url": "https://www.greyquill.io/careers/",
           "evidence": "Nothing here that fits? Write to us anyway. Tell us what you have built and what you want to work on next. We keep what you send and come back to you when a role opens. careers@greyquill.io →",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:36:32.516131+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -328,15 +444,15 @@
           "source_url": "https://polarisk.ai/careers/",
           "evidence": "AI/ML Intern Open 6 months · On-site, Whitefield, Bengaluru · 2 openings Polarisk builds AI for financial crime compliance at banks. Two problems drive the work. Compliance teams spend most of their time reviewing alerts that turn out to be legitimate activity, and improving a risk control takes months of back-and-forth between risk owners, analysts and model teams. What we are building Scenario S",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:36:32.516131+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -357,15 +473,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -383,8 +499,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -405,15 +521,15 @@
           "source_url": "https://zethic.com/contact-us/",
           "evidence": "Want to join our growing team? We'd love to meet you careers@zethic.com +91 90369 10024",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T16:06:19.733704+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -434,14 +550,14 @@
           "source_url": "https://brixi.ai/careers/founders-office-executive",
           "evidence": "How to apply Send your application to us. Email the following to careers@brixi.ai . Your resume The job title: Founder's Office Executive A brief introduction about yourself Email your application Role details Location Remote / Bengaluru Type Full-time Experience 1–5 years Reports to Founder & CEO",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -459,8 +575,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -481,15 +597,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -510,15 +626,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -539,7 +655,7 @@
           "source_url": "https://phoenixitventures.com/careers",
           "evidence": "Don't See Your Role? Send us your resume anyway — we're always looking for great talent. Write to us at hello@phoenixitventures.com Send Your Resume →",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         },
         {
@@ -547,15 +663,15 @@
           "source_url": "https://phoenixitventures.com/internship",
           "evidence": "Email Us internships@phoenixitventures.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -593,8 +709,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -615,15 +731,15 @@
           "source_url": "https://zethic.com/contact-us/",
           "evidence": "Want to join our growing team? We'd love to meet you careers@zethic.com +91 90369 10024",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T16:06:19.733704+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -644,14 +760,14 @@
           "source_url": "https://brixi.ai/careers/founders-office-executive",
           "evidence": "How to apply Send your application to us. Email the following to careers@brixi.ai . Your resume The job title: Founder's Office Executive A brief introduction about yourself Email your application Role details Location Remote / Bengaluru Type Full-time Experience 1–5 years Reports to Founder & CEO",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -672,15 +788,15 @@
           "source_url": "https://zethic.com/contact-us/",
           "evidence": "Want to join our growing team? We'd love to meet you careers@zethic.com +91 90369 10024",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T16:06:19.733704+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -701,15 +817,15 @@
           "source_url": "https://zethic.com/contact-us/",
           "evidence": "Want to join our growing team? We'd love to meet you careers@zethic.com +91 90369 10024",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T16:06:19.733704+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -730,15 +846,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -759,15 +875,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -788,7 +904,7 @@
           "source_url": "https://phoenixitventures.com/careers",
           "evidence": "Don't See Your Role? Send us your resume anyway — we're always looking for great talent. Write to us at hello@phoenixitventures.com Send Your Resume →",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         },
         {
@@ -796,15 +912,15 @@
           "source_url": "https://phoenixitventures.com/internship",
           "evidence": "Email Us internships@phoenixitventures.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -822,8 +938,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -866,14 +982,14 @@
           "source_url": "https://brixi.ai/careers/founders-office-executive",
           "evidence": "How to apply Send your application to us. Email the following to careers@brixi.ai . Your resume The job title: Founder's Office Executive A brief introduction about yourself Email your application Role details Location Remote / Bengaluru Type Full-time Experience 1–5 years Reports to Founder & CEO",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -894,7 +1010,7 @@
           "source_url": "https://phoenixitventures.com/careers",
           "evidence": "Don't See Your Role? Send us your resume anyway — we're always looking for great talent. Write to us at hello@phoenixitventures.com Send Your Resume →",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         },
         {
@@ -902,15 +1018,15 @@
           "source_url": "https://phoenixitventures.com/internship",
           "evidence": "Email Us internships@phoenixitventures.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -931,15 +1047,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -960,15 +1076,15 @@
           "source_url": "https://zethic.com/contact-us/",
           "evidence": "Want to join our growing team? We'd love to meet you careers@zethic.com +91 90369 10024",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T16:06:19.733704+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -989,15 +1105,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -1018,14 +1134,14 @@
           "source_url": "https://jobs.ashbyhq.com/sarvam/9f15eec1-96c9-440f-8baf-dcb8b3d55568",
           "evidence": "careers@sarvam.ai · sarvam.ai",
           "purpose": "applications",
-          "last_verified": "2026-11-28T16:06:19.733704+00:00",
+          "last_verified": "2026-11-28T16:34:43.520502+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -1043,8 +1159,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -1062,8 +1178,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -1081,8 +1197,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     },
     {
@@ -1100,20 +1216,16 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_checked": "2026-11-28T16:06:19.733704+00:00",
+      "last_seen": "2026-11-28T16:34:43.520502+00:00",
+      "last_checked": "2026-11-28T16:34:43.520502+00:00",
       "missing_checks": 0
     }
   ],
   "latest_new_ids": [
-    "0d2984d808139ffa1cee",
-    "393c87051cc6525f53de",
-    "ba25e26f4e1762dcd365",
-    "30cbea572971c485729f",
-    "febb020b2e92d0bc3f0e",
-    "ba98f08ba067db41f76e",
-    "102e009ed580cc3d5c3b",
-    "a94b8063700bda26b0bc"
+    "c7c644ddd0a148607516",
+    "f6660d5ac2c7f6b9d4d4",
+    "86552e1622748dfc7728",
+    "a709adc61d9cf83bf13d"
   ],
   "latest_reopened_ids": []
 }
