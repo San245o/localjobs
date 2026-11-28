@@ -58,6 +58,7 @@ python -m venv .venv
 # Activate .venv for your operating system, then:
 pip install -r requirements.txt
 python -m unittest discover -s tests -v
+node --test tests/frontend.test.cjs # optional local frontend contract checks (Node 22+)
 python -m collector.run
 python -m http.server 8765 --directory docs
 ```

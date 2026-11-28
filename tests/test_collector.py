@@ -13,6 +13,7 @@ class ExtractionTests(unittest.TestCase):
         self.assertIsNone(eligibility("Junior Engineer", "3+ years of experience"))
         self.assertEqual(eligibility("Engineer", "0–1 years of experience"), "0–1 year eligible")
         self.assertEqual(eligibility("Design Intern"), "Internship")
+        self.assertEqual(eligibility("AI Intern", "Final-year students, including those with 2–3 years of experience"), "Internship")
         self.assertIsNone(make_job(C, "x", "Intern", "Chennai", "", "https://example.com/job", "website"))
         self.assertIsNone(make_job(C, "x", "Intern", "Remote, India", "Bengaluru headquarters", "https://example.com/job", "website"))
 
@@ -60,6 +61,8 @@ class ExtractionTests(unittest.TestCase):
         self.assertTrue(found[0]["review_required"])
         bad = '<div><h2>Software Intern</h2><p>Mumbai</p></div><div><h2>Design Intern</h2><p>Bengaluru Apply now</p></div>'
         self.assertEqual([j["title"] for j in html_jobs(bad, 'https://example.com/careers', C)], ["Design Intern"])
+        header = '<main><header><h1>Engineering Intern</h1></header><p>Bengaluru. Apply by email.</p></main>'
+        self.assertEqual(len(html_jobs(header, 'https://example.com/careers/intern', C)), 1)
 
 
 class HistoryTests(unittest.TestCase):

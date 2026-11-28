@@ -1,0 +1,50 @@
+// Pure frontend contracts in Node. Live browser checks are separate.
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const vm = require('node:vm');
+const fs = require('node:fs');
+const path = require('node:path');
+function app() {
+  const elements = new Map();
+  const element = s => {
+    if (!elements.has(s)) elements.set(s, {value:'',hidden:false,textContent:'',innerHTML:'',addEventListener(){},classList:{toggle(){}},setAttribute(){}});
+    return elements.get(s);
+  };
+  const storage = new Map();
+  const ctx = vm.createContext({console,URL,Blob,Intl,Date,setTimeout,clearTimeout,
+    document:{querySelector:element,querySelectorAll:()=>[],addEventListener(){}},
+    window:{addEventListener(){}},
+    localStorage:{getItem:k=>storage.get(k),setItem:(k,v)=>storage.set(k,v)},
+  });
+  const source = fs.readFileSync(path.join(__dirname,'../docs/app.js'),'utf8').replace(/init\(\);\s*$/, '');
+  vm.runInContext(source,ctx);
+  return {run:s=>vm.runInContext(s,ctx),element};
+}
+test('renders untrusted strings as text and blocks script URLs',()=>{
+  const a=app();assert.equal(a.run(`esc('<script>')`),'&lt;script&gt;');
+  assert.equal(a.run(`safeURL('javascript:alert(1)')`),'#');
+  assert.equal(a.run(`safeURL('https://example.com/job')`),'https://example.com/job');
+});
+test('discovery date rolls over at India midnight',()=>{
+  const a=app();assert.equal(a.run(`dayOf('2026-11-28T18:29:59Z')`),'2026-11-28');
+  assert.equal(a.run(`dayOf('2026-11-28T18:30:00Z')`),'2026-11-29');
+});
+test('progress survives storage and import rejects foreign keys',()=>{
+  const a=app();a.run(`progress={'12345678901234567890':{saved:true,applied:true,notes:'Resume A',appliedDate:'2026-11-28'}};persist();progress={};readProgress();`);
+  assert.equal(a.run(`progress['12345678901234567890'].notes`),'Resume A');
+  assert.equal(a.run(`Object.keys(validateProgress({'__proto__':{},bad:{applied:true}})).length`),0);
+});
+test('default open excludes closed/stale; applied keeps historical roles',()=>{
+  const a=app();a.run(`jobs=[{id:'1',company:'A',title:'Intern',level:'Internship',status:'closed',last_seen:'2020-01-01',first_seen:'2020-01-01'}];progress={'1':{applied:true}}`);
+  assert.equal(a.run('filteredJobs().length'),0);
+  a.run(`view='applied'`);assert.equal(a.run('filteredJobs().length'),1);
+});
+test('filters compose without duplicating jobs',()=>{
+  const a=app();a.run(`jobs=[{id:'1',company:'A',title:'Software Intern',level:'Internship',status:'open',last_seen:new Date().toISOString(),first_seen:new Date().toISOString(),emails:[{address:'jobs@example.com'}]},{id:'2',company:'B',title:'Marketing Intern',level:'Internship',status:'open',last_seen:new Date().toISOString(),first_seen:new Date().toISOString(),emails:[]}];filters=new Set(['open','tech','email']);`);
+  assert.equal(a.run('filteredJobs().length'),1);
+  a.element('#search').value='no match';assert.equal(a.run('filteredJobs().length'),0);
+});
+test('CSV neutralizes spreadsheet formulas and escapes quoted notes',()=>{
+  const a=app();a.run(`filtered=[{id:'1',company:'=HYPERLINK("bad")',title:'Intern'}];progress={'1':{notes:'a "quote"'}};download=(n,c)=>globalThis.csv=c;exportList();`);
+  const csv=a.run('csv');assert.ok(csv.includes(`"'=HYPERLINK(""bad"")"`));assert.ok(csv.includes('"a ""quote"""'));
+});

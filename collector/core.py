@@ -51,7 +51,8 @@ def eligibility(title, description=""):
     if SENIOR.search(title):
         return None
     experience = list(EXPERIENCE.finditer(description))
-    if any(int(m[1]) > 1 for m in experience):
+    required = [m for m in experience if not re.search(r"(?:including those with|up to|even those with)\s*$", description[max(0, m.start()-35):m.start()], re.I)]
+    if any(int(m[1]) > 1 for m in required):
         return None
     if re.search(r"\bintern(?:ship)?\b", title, re.I):
         return "Internship"
@@ -59,6 +60,8 @@ def eligibility(title, description=""):
         return "0–1 year eligible"
     if JUNIOR.search(title):
         return "Early career · check requirements"
+    if re.search(r"\b(?:freshers? (?:are )?(?:welcome|eligible)|no (?:prior )?(?:work )?experience (?:is )?(?:required|necessary))\b", description, re.I):
+        return "0–1 year eligible"
     return None
 
 
@@ -177,7 +180,7 @@ def html_jobs(markup, url, company):
     These are labelled for review, never treated as a complete board snapshot.
     """
     soup = BeautifulSoup(markup, "html.parser")
-    for x in soup(["script", "style", "nav", "footer", "header"]):
+    for x in soup(["script", "style", "nav", "footer"]):
         x.decompose()
     results = []
     headings = soup.select("h1,h2,h3,h4")

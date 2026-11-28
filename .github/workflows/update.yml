@@ -33,6 +33,11 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Verify extraction and cumulative history
         run: python -m unittest discover -s tests -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify tracking and frontend filters
+        run: node --test tests/frontend.test.cjs
       - name: Discover and refresh
         id: crawl
         continue-on-error: true
