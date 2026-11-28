@@ -13,12 +13,13 @@ JUNIOR = re.compile(r"\b(?:intern(?:ship)?|fresher|graduate trainee|new grad(?:u
 SENIOR = re.compile(r"\b(?:senior|sr\.?|staff|principal|lead|director|head|vice president)\b", re.I)
 EXPERIENCE = re.compile(r"\b(\d{1,2})(?:\s*(?:[-–—]|to)\s*(\d{1,2}))?\s*\+?\s*(?:years?|yrs?)\s*(?:of\s+)?(?:relevant\s+|professional\s+|work\s+)?experience\b", re.I)
 EMAIL = re.compile(r"[A-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Z0-9.-]+\.[A-Z]{2,}", re.I)
-CAREER_LOCAL = re.compile(r"(?:career|hiring|recruit|talent|jobs|internship|hr(?:[._-]|$))", re.I)
+CAREER_LOCAL = re.compile(r"(?:career|hiring|recruit|talent|jobs|internship|hr(?:[._-]|$)|^people(?:[._-]|$))", re.I)
 EXCLUDE_LOCAL = re.compile(r"(?:privacy|support|sales|security|press|legal|noreply|no-reply|accommodation|accessibility|queries)", re.I)
 ATS_HOSTS = {
     "boards.greenhouse.io": "greenhouse", "job-boards.greenhouse.io": "greenhouse",
     "jobs.lever.co": "lever", "jobs.eu.lever.co": "lever_eu", "jobs.ashbyhq.com": "ashby",
     "apply.workable.com": "workable", "careers.smartrecruiters.com": "smartrecruiters",
+    "jobs.smartrecruiters.com": "smartrecruiters",
 }
 
 
@@ -58,7 +59,7 @@ def eligibility(title, description=""):
         return "Internship"
     if experience and any(int(m[1]) <= 1 for m in experience):
         return "0–1 year eligible"
-    if JUNIOR.search(title):
+    if JUNIOR.search(title) or re.search(r"\b(?:associate (?:software|data|machine learning|AI|product|QA|test) engineer|(?:software|data|machine learning|AI|QA|test) engineer (?:I|1)|graduate engineer|apprentice)\b", title, re.I):
         return "Early career · check requirements"
     if re.search(r"\b(?:freshers? (?:are )?(?:welcome|eligible)|no (?:prior )?(?:work )?experience (?:is )?(?:required|necessary))\b", description, re.I):
         return "0–1 year eligible"
@@ -79,7 +80,9 @@ def extract_emails(markup, source_url, website):
             context = parent.parent.get_text(" ", strip=True)
         for match in EMAIL.finditer(str(text_node)):
             contexts.append((match[0], context[:500]))
-    for a in soup.select('a[href^="mailto:"]'):
+    for a in soup.select("a[href]"):
+        if not a.get("href", "").lower().startswith("mailto:"):
+            continue
         parent = a.parent.get_text(" ", strip=True)
         for match in EMAIL.finditer(unquote(a.get("href", "").split("?", 1)[0])):
             contexts.append((match[0], parent[:400]))
@@ -89,8 +92,8 @@ def extract_emails(markup, source_url, website):
         local, host = address.rsplit("@", 1)
         if not same_domain("https://" + host, website) or EXCLUDE_LOCAL.search(local):
             continue
-        explicit = re.search(r"\b(?:apply|application|resume|résumé|cv)\b", context, re.I)
-        if re.search(r"\b(?:referrals?|placement cells?|partnership invitations|suspicious offer|report fraud|accommodation)\b", context, re.I):
+        explicit = re.search(r"\b(?:apply|application|resume|résumé|cv|send (?:us )?your profile|share (?:us )?your profile|interested candidates|job enquiries|job inquiries)\b", context, re.I)
+        if re.search(r"\b(?:referrals?|placement cells?|partnership invitations|suspicious offer|report fraud|accommodation|recruitment agenc(?:y|ies)|staffing services|sales enquiries|customer support)\b", context, re.I):
             continue
         if not CAREER_LOCAL.search(local) and not explicit:
             continue
@@ -116,6 +119,9 @@ def board_links(markup, base):
         if host in ATS_HOSTS and bits[0] and re.fullmatch(r"[\w-]+", bits[0]):
             kind, slug = ATS_HOSTS[host], bits[0]
             boards[kind + ":" + slug] = {"kind": kind, "slug": slug, "evidence_url": base, "url": f"https://{host}/{slug}"}
+        elif re.fullmatch(r"[a-z0-9-]+\.pinpointhq\.com", host):
+            slug = host.split(".")[0]
+            boards["pinpoint:" + slug] = {"kind": "pinpoint", "slug": slug, "evidence_url": base, "url": "https://" + host}
         elif host.endswith(".recruitee.com"):
             slug = host.split(".")[0]
             boards["recruitee:" + slug] = {"kind": "recruitee", "slug": slug, "evidence_url": base, "url": "https://" + host}

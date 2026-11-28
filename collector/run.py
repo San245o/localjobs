@@ -22,6 +22,7 @@ from bs4 import BeautifulSoup
 from .core import (domain, same_domain, canonical, uid, plain, board_links, extract_emails,
                    structured_jobs, html_jobs, make_job, merge_jobs, CITY, ATS_HOSTS)
 from .portfolio import discover_portfolio
+from .site_discovery import page_links, priority, sitemap_links
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "docs" / "data"
@@ -126,7 +127,10 @@ def discover(old, enabled=True):
             if not isinstance(rows, list):
                 raise ValueError("Invalid YC directory payload")
             for row in rows:
-                if not CITY.search(row.get("all_locations", "")) or row.get("status") != "Active" or not row.get("website"):
+                locations = row.get("all_locations") or ""
+                local = bool(CITY.search(locations))
+                india = bool(re.search(r"\bIndia\b", locations, re.I))
+                if not (local or (SETTINGS.get("yc_india_candidates", False) and india)) or row.get("status") != "Active" or not row.get("website"):
                     continue
                 website = row["website"]
                 if not urlparse(website).scheme:
@@ -134,7 +138,7 @@ def discover(old, enabled=True):
                 key = uid(domain(website))
                 if key not in companies:
                     companies[key] = {"id": key, "name": row["name"], "website": website,
-                                      "discovery_source": "YC community directory", "discovery_url": row.get("url"),
+                                      "discovery_source": "YC community directory" if local else "YC India candidate", "discovery_url": row.get("url"),
                                       "description": row.get("one_liner", ""), "location": row["all_locations"]}
         except Exception as e:
             errors.append({"source": "YC discovery", "error": str(e)[:200]})
@@ -181,7 +185,10 @@ def ats_jobs(board, company):
     kind, slug = board["kind"], quote(board["slug"], safe="")
     source = kind + ":" + board["slug"]
     jobs, descriptions = [], []
-    if kind == "greenhouse":
+    if kind == "pinpoint":
+        data, _ = fetch(f"https://{slug}.pinpointhq.com/postings.json", as_json=True)
+        rows = data["data"]
+    elif kind == "greenhouse":
         data, _ = fetch(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true", as_json=True)
         rows = data["jobs"]
     elif kind.startswith("lever"):
@@ -219,7 +226,11 @@ def ats_jobs(board, company):
     if not isinstance(rows, list):
         raise ValueError("Invalid board response")
     for row in rows:
-        if kind == "greenhouse":
+        if kind == "pinpoint":
+            title, loc, url = row["title"], (row.get("location") or {}).get("name", ""), row["url"]
+            desc = " ".join(row.get(field) or "" for field in ("description", "key_responsibilities", "skills_knowledge_expertise"))
+            posted = None
+        elif kind == "greenhouse":
             title, loc, desc, url = row["title"], row.get("location", {}).get("name", ""), row.get("content", ""), row["absolute_url"]
             posted = row.get("first_published") # updated_at is not a publication date.
         elif kind.startswith("lever"):
@@ -243,7 +254,9 @@ def ats_jobs(board, company):
             if CITY.search(loc):
                 detail, _ = fetch(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings/{row['id']}", as_json=True)
                 desc = " ".join(x.get("text", "") for x in detail.get("jobAd", {}).get("sections", {}).values())
-        j = make_job(company, row.get("id") or row.get("shortcode") or canonical(url), title, loc, plain(desc), url, source, posted)
+        j = make_job(company, row.get("id") or row.get("shortcode") or canonical(url), title, loc, plain(desc), url, source, posted,
+                     row.get("employment_type", "") if kind == "pinpoint" else "",
+                     row.get("deadline_at") if kind == "pinpoint" else None)
         if j:
             j["emails"] = extract_emails(desc, url, company["website"])
             jobs.append(j)
@@ -260,11 +273,25 @@ def crawl_company(company, now):
     errors, jobs, contacts, boards = [], [], {}, {}
     seen, successful, complete = set(), [], set()
     queue = [u for u in [c.get("careers_url"), c["website"]] if u]
-    if not c.get("careers_url"):
-        queue.append(c["website"].rstrip("/") + "/careers")
+    # Published links take precedence over conventional fallback paths.
+    sitemap_checked = False
+    p = urlparse(c["website"])
+    origin = f"{p.scheme}://{p.netloc}"
+    fallback = [origin + path for path in ("/careers", "/jobs", "/join-us")]
     for b in c.get("boards", []):
         boards[b["kind"] + ":" + b["slug"]] = b
-    while queue and len(seen) < SETTINGS["max_pages_per_company"]:
+    while len(seen) < SETTINGS["max_pages_per_company"]:
+        if not queue:
+            if not sitemap_checked and successful and (not boards or not contacts):
+                sitemap_checked = True
+                leads, sitemap_errors = sitemap_links(client, c["website"], SETTINGS.get("sitemap_documents_per_company", 3))
+                errors.extend(sitemap_errors)
+                queue.extend(u for u in leads if canonical(u) not in seen)
+            if not queue and successful and not boards and not jobs:
+                queue.extend(u for u in fallback if canonical(u) not in seen)
+                fallback = []
+            if not queue:
+                break
         url = queue.pop(0)
         if canonical(url) in seen:
             continue
@@ -286,12 +313,11 @@ def crawl_company(company, now):
                 boards[b["kind"] + ":" + b["slug"]] = b
             structured = structured_jobs(markup, final, c)
             jobs.extend(structured or html_jobs(markup, final, c))
-            soup = BeautifulSoup(markup, "html.parser")
-            for a in soup.select("a[href]"):
-                href = urljoin(final, a["href"])
-                if same_domain(href, c["website"]) and canonical(href) not in seen and re.search(r"career|/jobs?(?:/|$)|join.us|open.positions|intern", href + " " + a.get_text(" ", strip=True), re.I):
-                    if href not in queue and urlparse(href).scheme in ("http", "https"):
-                        queue.append(href)
+            for href in page_links(markup, final, c["website"]):
+                if canonical(href) not in seen and href not in queue:
+                    queue.append(href)
+            # Keep already queued root/explicit pages first, then career details ahead of contact pages.
+            queue.sort(key=lambda u: (u not in (c.get("careers_url"), c["website"]), -priority(u)))
         except Exception as e:
             errors.append({"url": url, "error": str(e)[:180]})
     board_success = 0

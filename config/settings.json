@@ -1,19 +1,32 @@
 {
-  "city_patterns": ["bengaluru", "bangalore"],
-  "max_companies_per_run": 180,
-  "max_pages_per_company": 7,
+  "city_patterns": [
+    "bengaluru",
+    "bangalore"
+  ],
+  "max_companies_per_run": 220,
+  "max_pages_per_company": 11,
   "workers": 8,
   "timeout_seconds": 15,
   "request_delay_seconds": 0.6,
   "user_agent": "Localjobs/1.0 (+https://github.com/San245o/localjobs)",
   "yc_directory_url": "https://yc-oss.github.io/api/companies/all.json",
-  "excluded_domains": ["weekday.works"],
+  "excluded_domains": [
+    "weekday.works"
+  ],
   "peakxv_discovery": true,
   "portfolio_pages_per_run": 3,
-  "portfolio_profiles_per_run": 30,
+  "portfolio_profiles_per_run": 40,
   "discovery_queries": [
     "Bengaluru startup careers internship email",
     "Bangalore startup careers fresher apply",
-    "Bengaluru careers software intern hiring"
-  ]
+    "Bengaluru careers software intern hiring",
+    "Bengaluru startup careers \"send your resume\"",
+    "Bangalore startup \"send your CV\" careers",
+    "Bengaluru AI startup careers internship",
+    "Bengaluru engineering graduate trainee startup jobs",
+    "Bangalore startup \"join our team\" careers",
+    "Bengaluru startup careers \"hiring\" \"email\""
+  ],
+  "sitemap_documents_per_company": 3,
+  "yc_india_candidates": true
 }
