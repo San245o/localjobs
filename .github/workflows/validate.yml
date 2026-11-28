@@ -3,6 +3,8 @@ on:
   pull_request:
     paths:
       - 'collector/**'
+      - 'docs/app.js'
+      - 'docs/index.html'
       - 'config/**'
       - 'tests/**'
       - 'requirements*.txt'

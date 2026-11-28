@@ -77,6 +77,20 @@ Additional discovery adapters check Kalaari, Elevation, Together Fund and NSRCEL
 
 The registry deduplicates by normalized hostname (www prefix ignored). Existing company records are retained. At least half of available capacity is reserved for unseen companies when enough exist; remaining capacity refreshes overdue existing employers, with unused refresh slots going to unseen companies. Open-role companies are due daily, known contact companies every three days, other companies weekly, and failed companies after fourteen days. Actual refresh intervals depend on queue capacity. Job eligibility and explicit Bengaluru role location remain unchanged. The Actions summary records source-level candidate counts, attempted companies and companies with contacts. No company list is proof that a role is open or that an address is an application contact.
 
+### Open-source contribution radar
+
+The Open source sidebar is a separate discovery feed. Every scheduled workflow runs the read-only GitHub collector before the ordinary company crawl. It searches public organizations whose profiles explicitly mention Bengaluru, Bangalore or India and rotates a curated project list in config/oss_seeds.json. Curated projects with no India location evidence remain labeled as geography unverified. It retains non-fork, unarchived repositories with a recognized open-source SPDX license and a push within 120 days. Public code with unknown/custom licenses is not automatically treated as open source.
+
+The collector checks recent open issues and good-first-issue labels, excludes pull requests, locked/assigned issues and obvious duplicate/invalid/in-progress labels, then displays up to 15 recent leads per repository. It refreshes repositories in rotation; issue snapshots older than 14 days are hidden, and repository snapshots older than 30 days are hidden. This is a bounded sample, not a complete list of all open issues. An unassigned issue is not necessarily available: read the contribution guide and check existing PRs before volunteering. The collector never claims issues, opens PRs or contacts maintainers.
+
+It uses GitHub's workflow token only in the dedicated OSS step (no additional secret necessary) and a bounded API request budget. It preserves prior successful issue snapshots when requests fail. Run locally with the existing Python dependencies:
+
+```sh
+python -m collector.oss
+```
+
+Filter by language, geography and beginner-labeled or recent unassigned issues in the dashboard. Repository/organization discovery does not establish internship or hiring status.
+
 ## Run locally
 
 Python 3.12+ and a modern browser are sufficient. No frontend build step.

@@ -20,6 +20,7 @@
       <button class="nav-item" data-view="saved"><span>◇</span>Saved<b id="nav-saved">0</b></button>
       <button class="nav-item" data-view="applied"><span>☑</span>Applied<b id="nav-applied">0</b></button>
       <button class="nav-item" data-view="contacts"><span>＠</span>Hiring emails</button>
+      <button class="nav-item" data-view="oss"><span>⌘</span>Open source<b id="nav-oss">0</b></button>
       <button class="nav-item" data-view="sources"><span>◎</span>Sources & health</button>
     </nav>
     <div class="sidebar-bottom"><div class="small-radar">◎</div><strong>A little progress, daily.</strong><p>Find your fit. Make your move.<br>Keep track of what comes next.</p><button id="about-button" class="text-button">How localjobs works</button><a href="https://github.com/San245o/localjobs" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></div>
@@ -37,10 +38,10 @@
       <div id="stale-warning" class="notice" hidden></div>
       <section class="board">
         <div class="section-heading"><div><h2 id="view-title">Find your next opportunity</h2><p id="view-subtitle">A growing list. A fresh start every day.</p></div><button id="export-list" class="button secondary">↓ Export list</button></div>
-        <div class="toolbar"><label class="search"><span>⌕</span><input type="search" id="search" placeholder="Search roles, companies, skills…" aria-label="Search roles, companies, skills"></label><select id="level" aria-label="Experience level"><option value="">All early careers</option value="Internship">Internships</option><option value="0–1">0–1 year eligible</option><option value="Early">Check requirements</option></select><select id="sort" aria-label="Sort opportunities"><option value="newest">Newest discovered</option><option value="posted">Employer posting date</option><option value="company">Company A–Z</option></select></div>
+        <div class="toolbar"><label class="search"><span>⌕</span><input type="search" id="search" placeholder="Search roles, companies, skills…" aria-label="Search roles, companies, skills"></label><select id="oss-location" aria-label="Organization location" hidden><option value="">All discovery leads</option><option value="bengaluru">Bengaluru / Karnataka</option><option value="india">India confirmed in profile</option></select><select id="oss-language" aria-label="Repository language" hidden><option value="">All languages</option></select><select id="oss-kind" aria-label="Contribution opportunities" hidden><option value="">All active repositories</option><option value="beginner">Beginner-labeled issues</option><option value="issues">Recent unassigned issues</option></select><select id="level" aria-label="Experience level"><option value="">All early careers</option value="Internship">Internships</option><option value="0–1">0–1 year eligible</option><option value="Early">Check requirements</option></select><select id="sort" aria-label="Sort opportunities"><option value="newest">Newest discovered</option><option value="posted">Employer posting date</option><option value="company">Company A–Z</option></select></div>
         <div class="filter-row"><div class="filter-chips"><button class="chip active" data-filter="open">Open</button><button class="chip" data-filter="week">Added this week</button><button class="chip" data-filter="email">With email</button><button class="chip" data-filter="tech">Tech roles</button><button class="chip" data-filter="archive">Include archive</button></div><span id="result-count" aria-live="polite">Loading…</span></div>
         <div id="list" aria-live="polite"><div class="empty">Gathering opportunities…</div></div>
-        <button id="load-more" class="button secondary load-more" hidden>Load more opportunities</button>
+        <button id="load-more" class="button secondary load-more" hidden>Load more results</button>
       </section>
       <footer><span>Built for your first step, and the next one.</span><span>Progress stays in this browser · <button class="text-button" id="footer-backup">Export a backup</button></span></footer>
     </div>

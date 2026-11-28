@@ -48,3 +48,12 @@ test('CSV neutralizes spreadsheet formulas and escapes quoted notes',()=>{
   const a=app();a.run(`filtered=[{id:'1',company:'=HYPERLINK("bad")',title:'Intern'}];progress={'1':{notes:'a "quote"'}};download=(n,c)=>globalThis.csv=c;exportList();`);
   const csv=a.run('csv');assert.ok(csv.includes(`"'=HYPERLINK(""bad"")"`));assert.ok(csv.includes('"a ""quote"""'));
 });
+
+test('OSS filters show current beginner issue leads only',()=>{
+  const a=app();a.run("oss={repositories:[{full_name:'acme/test',organization:'acme',language:'Python',india_verified:true,bengaluru:true,checked_at:new Date().toISOString(),last_push:new Date().toISOString(),issues_checked_at:new Date().toISOString(),issues:[{beginner:true,title:'Fix docs',labels:[]}]}]}");
+  a.element('#oss-kind').value='beginner';a.element('#oss-location').value='bengaluru';
+  assert.equal(a.run('ossRows().length'),1);
+  a.element('#oss-language').value='Rust';assert.equal(a.run('ossRows().length'),0);
+  a.element('#oss-language').value='';a.run("oss.repositories[0].issues_checked_at='2020-01-01'");
+  assert.equal(a.run('ossRows().length'),0);
+});

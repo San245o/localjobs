@@ -38,6 +38,11 @@ jobs:
           node-version: '22'
       - name: Verify tracking and frontend filters
         run: node --test tests/frontend.test.cjs
+      - name: Discover open-source organizations and contribution leads
+        continue-on-error: true
+        env:
+          OSS_GITHUB_TOKEN: ${{ github.token }}
+        run: python -m collector.oss
       - name: Install optional Playwright and Chromium
         id: chromium
         continue-on-error: true
