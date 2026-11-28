@@ -1,4 +1,2868 @@
 {
-  "generated_at": null,
-  "companies": []
+  "generated_at": "2026-11-28T15:33:09.584238+00:00",
+  "companies": [
+    {
+      "name": "BrixiAI",
+      "website": "https://brixi.ai",
+      "careers_url": "https://brixi.ai/careers/founders-office-intern",
+      "id": "646ec3ea147f0c2bded6",
+      "discovery_source": "curated",
+      "discovery_url": "https://brixi.ai",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [
+        {
+          "address": "careers@brixi.ai",
+          "source_url": "https://brixi.ai/careers/crm-customer-support-intern",
+          "evidence": "How to apply Send your application to us. Email the following to careers@brixi.ai . Your resume The job title: CRM & Customer Support Intern A brief introduction about yourself Email your application Role details Location Remote / Bengaluru Type Internship Experience No prior Reports to Customer Success Team",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 7,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Cashflo",
+      "website": "https://www.cashflo.io",
+      "careers_url": "https://www.cashflo.io/careers",
+      "id": "dc8e972b9e2fa769d995",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.cashflo.io",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.cashflo.io/careers",
+          "error": "404 Client Error: Not Found for url: https://www.cashflo.io/careers"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "CoverSelf",
+      "website": "https://www.coverself.com",
+      "careers_url": "https://www.coverself.com/careers",
+      "id": "4006920b64f3df42e4d0",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.coverself.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.coverself.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.coverself.com/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Dynnova",
+      "website": "https://www.dynnova.io",
+      "careers_url": "https://www.dynnova.io/careers",
+      "id": "7defc93740a7e4f34168",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.dynnova.io",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Fampay",
+      "website": "https://www.famapp.in",
+      "careers_url": "https://www.famapp.in/careers",
+      "id": "105a246e015b431ccec6",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.famapp.in",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "GoStudio",
+      "website": "https://www.gostudio.ai",
+      "careers_url": "https://www.gostudio.ai/careers",
+      "id": "d3ae45e88baeaeab0ba3",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.gostudio.ai",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Greyquill",
+      "website": "https://www.greyquill.io",
+      "careers_url": "https://www.greyquill.io/careers/fde-intern/",
+      "id": "b040c4a542a46a83dc9a",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.greyquill.io",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [
+        {
+          "address": "careers@greyquill.io",
+          "source_url": "https://www.greyquill.io/careers/",
+          "evidence": "Nothing here that fits? Write to us anyway. Tell us what you have built and what you want to work on next. We keep what you send and come back to you when a role opens. careers@greyquill.io →",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Groww",
+      "website": "https://groww.in",
+      "careers_url": "https://groww.in/careers",
+      "id": "c72f539592b0af2f94e8",
+      "discovery_source": "curated",
+      "discovery_url": "https://groww.in",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "HackerRank",
+      "website": "https://www.hackerrank.com",
+      "careers_url": "https://www.hackerrank.com/careers",
+      "id": "d79ea9a4334d809c2ccd",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.hackerrank.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "HyperVerge",
+      "website": "https://hyperverge.co",
+      "careers_url": "https://hyperverge.co/careers/",
+      "id": "ce74b06685da4b69401b",
+      "discovery_source": "curated",
+      "discovery_url": "https://hyperverge.co",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Juspay",
+      "website": "https://juspay.io",
+      "careers_url": "https://juspay.io/careers",
+      "id": "1a06715ba29f6328327a",
+      "discovery_source": "curated",
+      "discovery_url": "https://juspay.io",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Kapture",
+      "website": "https://www.kapture.cx",
+      "careers_url": "https://www.kapture.cx/careers/",
+      "id": "fc2a828d2acd7c32e34a",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.kapture.cx",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Loop Health",
+      "website": "https://www.loophealth.com",
+      "careers_url": "https://www.loophealth.com/careers",
+      "id": "d1595221d3ad2a2f31e2",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.loophealth.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Meesho",
+      "website": "https://www.meesho.io",
+      "careers_url": "https://www.meesho.io/jobs",
+      "id": "f707735c2d7ac549121c",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.meesho.io",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 6,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Mensa Brands",
+      "website": "https://mensabrands.com",
+      "careers_url": "https://mensabrands.com/careers/",
+      "id": "4aa26944b69f3d731761",
+      "discovery_source": "curated",
+      "discovery_url": "https://mensabrands.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "name": "Ninjacart",
+      "website": "https://ninjacart.com",
+      "careers_url": "https://ninjacart.com/careers/",
+      "id": "77e8444cf9ddb1579c0a",
+      "discovery_source": "curated",
+      "discovery_url": "https://ninjacart.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://ninjacart.com/ninja-international/",
+          "error": "500 Server Error: Internal Server Error for url: https://ninjacart.com/ninja-tech-ventures/"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Open",
+      "website": "https://open.money",
+      "careers_url": "https://open.money/careers",
+      "id": "71721fc011963aa3d626",
+      "discovery_source": "curated",
+      "discovery_url": "https://open.money",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Phoenix IT Ventures",
+      "website": "https://phoenixitventures.com",
+      "careers_url": "https://phoenixitventures.com/careers",
+      "id": "9dc08387c47c9cdfba12",
+      "discovery_source": "curated",
+      "discovery_url": "https://phoenixitventures.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [
+        {
+          "address": "hello@phoenixitventures.com",
+          "source_url": "https://phoenixitventures.com/careers",
+          "evidence": "Don't See Your Role? Send us your resume anyway — we're always looking for great talent. Write to us at hello@phoenixitventures.com Send Your Resume →",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        },
+        {
+          "address": "internships@phoenixitventures.com",
+          "source_url": "https://phoenixitventures.com/internship",
+          "evidence": "Email Us internships@phoenixitventures.com",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "PhonePe",
+      "website": "https://www.phonepe.com",
+      "careers_url": "https://www.phonepe.com/careers/",
+      "id": "575febebbaa089094091",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.phonepe.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 7,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Plum",
+      "website": "https://www.plumhq.com",
+      "careers_url": "https://www.plumhq.com/careers",
+      "id": "02bafcd95e5b52e66b9a",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.plumhq.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Polarisk",
+      "website": "https://polarisk.ai",
+      "careers_url": "https://polarisk.ai/careers/",
+      "id": "f4b8265f6c3b494d2649",
+      "discovery_source": "curated",
+      "discovery_url": "https://polarisk.ai",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [
+        {
+          "address": "careers@polarisk.ai",
+          "source_url": "https://polarisk.ai/careers/",
+          "evidence": "AI/ML Intern Open 6 months · On-site, Whitefield, Bengaluru · 2 openings Polarisk builds AI for financial crime compliance at banks. Two problems drive the work. Compliance teams spend most of their time reviewing alerts that turn out to be legitimate activity, and improving a risk control takes months of back-and-forth between risk owners, analysts and model teams. What we are building Scenario S",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Postman",
+      "website": "https://www.postman.com",
+      "careers_url": "https://www.postman.com/company/careers/",
+      "id": "668fe961a8207b26eba6",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.postman.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Qure.ai",
+      "website": "https://www.qure.ai",
+      "careers_url": "https://www.qure.ai/careers",
+      "id": "427fa2e6d7f3de3f5cb1",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.qure.ai",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.qure.ai/careers",
+          "error": "404 Client Error: Not Found for url: https://www.qure.ai/careers"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Razorpay",
+      "website": "https://razorpay.com",
+      "careers_url": "https://razorpay.com/jobs/",
+      "id": "01e9559c4a8f5edaf2ca",
+      "discovery_source": "curated",
+      "discovery_url": "https://razorpay.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [
+        {
+          "kind": "greenhouse",
+          "slug": "razorpaysoftwareprivatelimited",
+          "evidence_url": "https://razorpay.com/careers/",
+          "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited"
+        }
+      ],
+      "errors": [],
+      "pages_checked": 7,
+      "board_roles": 23,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Sammelan",
+      "website": "https://sammelan.co",
+      "careers_url": "https://sammelan.co/careers",
+      "id": "c4d1ea110a2c91286700",
+      "discovery_source": "curated",
+      "discovery_url": "https://sammelan.co",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [
+        {
+          "address": "hello@sammelan.co",
+          "source_url": "https://sammelan.co/careers/business-development-executive",
+          "evidence": "How to apply Email hello@sammelan.co with Application: Business development executive as the subject. We read every application and reply to each one. Include Your CV or LinkedIn profile A few lines on a deal you closed and how When you could start Apply now",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Sarvam AI",
+      "website": "https://www.sarvam.ai",
+      "careers_url": "https://www.sarvam.ai/careers",
+      "id": "d3646f0e25cee1dfbdb9",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.sarvam.ai",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [
+        {
+          "address": "careers@sarvam.ai",
+          "source_url": "https://jobs.ashbyhq.com/sarvam/9f15eec1-96c9-440f-8baf-dcb8b3d55568",
+          "evidence": "careers@sarvam.ai · sarvam.ai",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "boards": [
+        {
+          "kind": "ashby",
+          "slug": "sarvam",
+          "evidence_url": "https://www.sarvam.ai/careers/jobs/e7f783e8-6378-4158-97d5-48a397a91698",
+          "url": "https://jobs.ashbyhq.com/sarvam"
+        }
+      ],
+      "errors": [],
+      "pages_checked": 7,
+      "board_roles": 35,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Scapia",
+      "website": "https://www.scapia.cards",
+      "careers_url": "https://www.scapia.cards/careers",
+      "id": "2e4b313c5b6c8daba566",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.scapia.cards",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.scapia.cards/careers",
+          "error": "robots.txt unavailable; skipped"
+        },
+        {
+          "url": "https://www.scapia.cards",
+          "error": "robots.txt unavailable; skipped"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "name": "Sprinto",
+      "website": "https://sprinto.com",
+      "careers_url": "https://sprinto.com/careers/",
+      "id": "81ad3deb09e614d81d40",
+      "discovery_source": "curated",
+      "discovery_url": "https://sprinto.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://sprinto.com/careers/",
+          "error": "403 Client Error: Forbidden for url: https://sprinto.com/careers/"
+        },
+        {
+          "url": "https://sprinto.com",
+          "error": "403 Client Error: Forbidden for url: https://sprinto.com/"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "name": "SuperKalam",
+      "website": "https://superkalam.com",
+      "careers_url": "https://superkalam.com/careers",
+      "id": "8aa687ccc9d5c8534e5d",
+      "discovery_source": "curated",
+      "discovery_url": "https://superkalam.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://superkalam.com/careers",
+          "error": "404 Client Error: Not Found for url: https://superkalam.com/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Tekravio",
+      "website": "https://tekravio.com",
+      "careers_url": "https://tekravio.com/careers",
+      "id": "fc7235d26ca4640d5879",
+      "discovery_source": "curated",
+      "discovery_url": "https://tekravio.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [
+        {
+          "address": "careers@tekravio.com",
+          "source_url": "https://tekravio.com/careers",
+          "evidence": "Apply directly careers@tekravio.com",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Unacademy",
+      "website": "https://unacademy.com",
+      "careers_url": "https://unacademy.com/careers",
+      "id": "5165f562ae762fb2674e",
+      "discovery_source": "curated",
+      "discovery_url": "https://unacademy.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Valliio",
+      "website": "https://www.valliio.com",
+      "careers_url": "https://www.valliio.com/careers/founder-s-office-intern",
+      "id": "7e4ffbde4b112ba72bce",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.valliio.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Vobiz",
+      "website": "https://www.vobiz.ai",
+      "careers_url": "https://www.vobiz.ai/company/careers/developer-engagement/",
+      "id": "6622d03d36b71f136617",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.vobiz.ai",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [
+        {
+          "address": "careers@vobiz.ai",
+          "source_url": "https://www.vobiz.ai/company/careers/",
+          "evidence": "careers@vobiz.ai",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Whatfix",
+      "website": "https://whatfix.com",
+      "careers_url": "https://whatfix.com/careers/",
+      "id": "1453a71f1eede0b9c1c2",
+      "discovery_source": "curated",
+      "discovery_url": "https://whatfix.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Yubi",
+      "website": "https://www.go-yubi.com",
+      "careers_url": "https://www.go-yubi.com/careers/",
+      "id": "d83584dedc0b8960eae3",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.go-yubi.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.go-yubi.com/careers/",
+          "error": "robots.txt unavailable; skipped"
+        },
+        {
+          "url": "https://www.go-yubi.com",
+          "error": "robots.txt unavailable; skipped"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "name": "Yureka",
+      "website": "https://yureka.one",
+      "careers_url": "https://app.yureka.one/jobs",
+      "id": "f8c988c190fccd988105",
+      "discovery_source": "curated",
+      "discovery_url": "https://yureka.one",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Zerodha",
+      "website": "https://zerodha.com",
+      "careers_url": "https://zerodha.com/careers/",
+      "id": "928eb86ebd396db6c1f3",
+      "discovery_source": "curated",
+      "discovery_url": "https://zerodha.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Zeta",
+      "website": "https://www.zeta.tech",
+      "careers_url": "https://www.zeta.tech/in/careers/",
+      "id": "71f3935ed01599908821",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.zeta.tech",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 7,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "Zethic",
+      "website": "https://zethic.com",
+      "careers_url": "https://zethic.com/careers",
+      "id": "195c6bc1bd22746a73e6",
+      "discovery_source": "curated",
+      "discovery_url": "https://zethic.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 7,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "name": "smallcase",
+      "website": "https://www.smallcase.com",
+      "careers_url": "https://www.smallcase.com/careers/",
+      "id": "f9e367f36b2a9dd83956",
+      "discovery_source": "curated",
+      "discovery_url": "https://www.smallcase.com",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.smallcase.com/careers/",
+          "error": "404 Client Error: Not Found for url: https://www.smallcase.com/404"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "5f7a990cc5be4ebcf767",
+      "name": "100x",
+      "website": "https://100x.bot?utm_source=inbound&utm_medium=bookface&utm_campaign=yc&utm_id=122",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/100x",
+      "description": "Create, Share, and Monetize AI Agents",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "73f7a3d413c718e20e03",
+      "name": "Adalat AI",
+      "website": "https://adalat.ai/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/adalat-ai",
+      "description": "AI OS transforming courts, accelerating justice",
+      "location": "Bengaluru, KA, India; Remote",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "2e00623c94852a55903c",
+      "name": "Advantage Club",
+      "website": "https://www.advantageclub.co",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/advantage-club",
+      "description": "Global platform for employee engagement with rewards&flexible benefits",
+      "location": "Gurugram, HR, India; San Francisco, CA, USA; Bengaluru, KA, India; Chicago, IL, USA; Mumbai, MH, India; Manila, NCR, Philippines; Dubai, Dubai, United Arab Emirates; Singapore, Singapore",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.advantageclub.co",
+          "error": "robots.txt unavailable; skipped"
+        },
+        {
+          "url": "https://www.advantageclub.co/careers",
+          "error": "robots.txt unavailable; skipped"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "114cd9a84427d0ab82d6",
+      "name": "AlgoUniversity",
+      "website": "http://algouniversity.com/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/algouniversity",
+      "description": "Building Job driven Virtual Tech University for India 🇮🇳",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "8797ba8293b07539b8c9",
+      "name": "Apollo",
+      "website": "https://www.apollofirst.xyz/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/apollo-3",
+      "description": " Payments & Loyalty Infrastructure ",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [
+        {
+          "address": "talent@apollofirst.xyz",
+          "source_url": "https://www.apollofirst.xyz/careers2",
+          "evidence": "We’re currently building our founding team and have roles open for Product Marketing, Sales/BD, and Product Engineering. Visit our Job Board To Apply: Send us an email with your CV at talent@apollofirst.xyz along with a short video [not required, but appreciated!] telling us:",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "0bf745872b016eb2a326",
+      "name": "Better Opinions",
+      "website": "https://betteropinions.in/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/better-opinions",
+      "description": "Prediction market of India",
+      "location": "Bengaluru, KA, India; Gurugram, HR, India; Remote",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://betteropinions.in/",
+          "error": "HTTPSConnectionPool(host='betteropinions.in', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED"
+        },
+        {
+          "url": "https://betteropinions.in/careers",
+          "error": "HTTPSConnectionPool(host='betteropinions.in', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "c1b26ed9607a969cdf63",
+      "name": "Betterhalf",
+      "website": "https://betterhalf.ai",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/betterhalf",
+      "description": "India’s first and only marriage super app",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://betterhalf.ai/careers",
+          "error": "410 Client Error: Gone for url: https://www.betterhalf.ai/careers"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "d85cf31c8e6fed46a7a1",
+      "name": "Bimaplan",
+      "website": "https://www.bimaplan.co",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/bimaplan",
+      "description": "Affordable insurance for the next billion Indians",
+      "location": "Bengaluru, KA, India; MH, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.bimaplan.co/careers",
+          "error": "404 Client Error: Not Found for url: https://www.bimaplan.co/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "614b08341c94d14c0202",
+      "name": "Binks",
+      "website": "https://getbinks.com/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/binks",
+      "description": "A zero inventory, zero returns factory-to-consumer apparel company",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "0ae9538d59dcd7b8148a",
+      "name": "Bolna AI",
+      "website": "https://bolna.ai",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/bolna-ai",
+      "description": "Voice AI to enable India's next billion",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [
+        {
+          "kind": "ashby",
+          "slug": "bolna",
+          "evidence_url": "https://jobs.ashbyhq.com/bolna",
+          "url": "https://jobs.ashbyhq.com/bolna"
+        }
+      ],
+      "errors": [],
+      "pages_checked": 1,
+      "board_roles": 9,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "dd81d381831c754db411",
+      "name": "BusinessOnBot",
+      "website": "https://www.businessonbot.com/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/businessonbot",
+      "description": "Automated user acquisition & selling on WhatsApp for businesses",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.businessonbot.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.businessonbot.com/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "e2488ea62abc5c6ebf50",
+      "name": "CORE",
+      "website": "https://getcore.me",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/heysol",
+      "description": "Your AI butler that understands you really well and proactively acts…",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://getcore.me/careers",
+          "error": "404 Client Error: Not Found for url: https://getcore.me/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "3073879fa5160cc5ba7b",
+      "name": "Cardboard",
+      "website": "https://cardboard.ai",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/cardboard",
+      "description": "AI video editor (raw footage into finished videos)",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [
+        {
+          "kind": "ashby",
+          "slug": "cardboard",
+          "evidence_url": "https://www.cardboard.ai/careers/product-engineer-mobile",
+          "url": "https://jobs.ashbyhq.com/cardboard"
+        }
+      ],
+      "errors": [],
+      "pages_checked": 7,
+      "board_roles": 7,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "3d3aa787d4792d956034",
+      "name": "CashBook",
+      "website": "https://cashbook.in",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/cashbook",
+      "description": "Ramp for Indian Businesses - UPI Wallets for Employee Expenses",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [
+        {
+          "address": "careers@cashbook.in",
+          "source_url": "https://cashbook.in",
+          "evidence": "Careers",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://cashbook.in/careers",
+          "error": "404 Client Error: Not Found for url: https://cashbook.in/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "e298181e942e171619db",
+      "name": "Cashfree Payments",
+      "website": "https://www.cashfree.com/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/cashfree-payments",
+      "description": "Next-gen digital payments provider for India.",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.cashfree.com/international-payments/international-wire-transfer/",
+          "error": "403 Client Error: Forbidden for url: https://www.cashfree.com/international-payments/international-wire-transfer/"
+        }
+      ],
+      "pages_checked": 6,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "ad6d34134ecb769449fd",
+      "name": "Clear",
+      "website": "https://clear.in/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/cleartax",
+      "description": "Fintech SaaS platform for invoices, taxes, wealth management & credit.",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://clear.in/careers",
+          "error": "404 Client Error: Not Found for url: https://www.clear.in/careers"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "d6c6906d77983d2b4de8",
+      "name": "Clueso",
+      "website": "https://clueso.io",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/clueso",
+      "description": "Create beautiful videos & docs for any product or process in minutes",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [
+        {
+          "kind": "ashby",
+          "slug": "clueso",
+          "evidence_url": "https://www.clueso.io/careers/founding-ae",
+          "url": "https://jobs.ashbyhq.com/clueso"
+        }
+      ],
+      "errors": [],
+      "pages_checked": 6,
+      "board_roles": 3,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "66c166f6f0e09b4bc5ae",
+      "name": "Codingal",
+      "website": "https://www.codingal.com/?utm_source=yc",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/codingal",
+      "description": "Leading online after-school for kids & teens to learn AI & coding",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "bc05afac11ac180335a3",
+      "name": "CompUp",
+      "website": "https://www.compup.io",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/compup",
+      "description": "Building a compensation graph to help companies optimise people spend",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.compup.io/careers",
+          "error": "404 Client Error: Not Found for url: https://www.compup.io/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "218c4f8bdf3e4e252853",
+      "name": "Coulomb AI",
+      "website": "https://coulomb.ai/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/coulomb-ai",
+      "description": "Battery Observability Platform for Electric Vehicles",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://coulomb.ai/careers",
+          "error": "404 Client Error: Not Found for url: https://coulomb.ai/careers"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "d1cc175f66770f7f1546",
+      "name": "Cradle",
+      "website": "https://www.cradlefinance.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/cradle",
+      "description": "B2B payments network in India",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.cradlefinance.com",
+          "error": "HTTPSConnectionPool(host='www.cradlefinance.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='www.cradlefinance.com',"
+        },
+        {
+          "url": "https://www.cradlefinance.com/careers",
+          "error": "HTTPSConnectionPool(host='www.cradlefinance.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='www.cradlefinance.com',"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "c79dc28b4540b8864a2a",
+      "name": "Decentro",
+      "website": "https://decentro.tech",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/decentro",
+      "description": "API Platform for Banking Integrations (Plaid for India and APAC)",
+      "location": "Bengaluru, KA, India; Delhi, DL, India; Singapore, Singapore",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "d20d2ef40865bba695f5",
+      "name": "DocVita",
+      "website": "https://docvita.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/docvita",
+      "description": "Telehealth provider for India.",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "832fab03854fa41e26d0",
+      "name": "Dockup",
+      "website": "https://getdockup.com/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/dockup",
+      "description": "On demand ephemeral environments to run manual and automated tests.",
+      "location": "Bengaluru, KA, India; Mountain View, CA, USA",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://getdockup.com/careers",
+          "error": "404 Client Error: Not Found for url: https://getdockup.com/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "a0230ca63310265bab22",
+      "name": "DrDroid",
+      "website": "https://drdroid.io/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/drdroid",
+      "description": "Your best friend in production.",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://drdroid.io/careers",
+          "error": "404 Client Error: Not Found for url: https://drdroid.io/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "b74dd206fa5655e548a0",
+      "name": "Efficient Computation Inc.",
+      "website": "https://ecomp.so/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/efficient-computation-inc",
+      "description": "building principled reinforcement learning environments",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "333b835c3a7558e450ad",
+      "name": "EthosX",
+      "website": "https://www.ethosx.finance/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/ethosx",
+      "description": "The protocol for derivatives on blockchains",
+      "location": "Claymont, DE, USA; Bengaluru, KA, India; Mumbai, MH, India; Remote",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.ethosx.finance/careers",
+          "error": "404 Client Error: Not Found for url: https://www.ethosx.finance/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "048eaa4bb641bf0ee70b",
+      "name": "Explorex",
+      "website": "https://explorex.co",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/explorex",
+      "description": "Ecosystem Platform for Restaurants in India",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "8930922453c13335020d",
+      "name": "FamPay",
+      "website": "https://fampay.in",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/fampay",
+      "description": "India’s first neobank for teenagers",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "c9c992b2ef8cb3d29d93",
+      "name": "FlatX",
+      "website": "https://www.flatx.co/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/flatx",
+      "description": "AI-Powered Rental Platform for Urban Renters",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.flatx.co/careers",
+          "error": "404 Client Error: Not Found for url: https://www.flatx.co/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "a042eedaccfc5cca6933",
+      "name": "Floworks",
+      "website": "https://floworks.ai/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/floworks",
+      "description": "Hire the best AI Sales employees | AI SDR | AI RevOps | AI EA",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://floworks.ai/careers",
+          "error": "404 Client Error: Not Found for url: https://www.floworks.ai/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "0fcaf64836789a2c627f",
+      "name": "Flux Auto",
+      "website": "https://fluxauto.ai",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/flux-auto",
+      "description": "Physical AI for Warehouses and Factories",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [
+        {
+          "address": "careers@fluxauto.ai",
+          "source_url": "https://fluxauto.ai/careers.html",
+          "evidence": "Prefer to reach out directly? Email us at careers@fluxauto.ai",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "b09b4c39f86727473387",
+      "name": "FrontPage",
+      "website": "https://front.page",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/frontpage",
+      "description": "Community for 100M Indian Financial Market Traders & Investors",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://front.page/careers",
+          "error": "404 Client Error: Not Found for url: https://front.page/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "004bc392dbb2e8ce8fc7",
+      "name": "GoSats",
+      "website": "https://gosats.io",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/gosats",
+      "description": "GoSats helps you earn free bitcoin when you shop in India.",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "8ff801c57cad9f383398",
+      "name": "Gullak Money",
+      "website": "https://gullak.money",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/gullak-money",
+      "description": "Gullak automates savings & invests these in gold",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://candid.hub.gullak.money/jobs/",
+          "error": "404 Client Error: Not Found for url: https://candid.hub.gullak.money/jobs/"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "af70307c0e9c6efa85fd",
+      "name": "Infer",
+      "website": "https://www.infer.so/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/infer",
+      "description": "Operating system for insurance agencies",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.infer.so/careers",
+          "error": "404 Client Error: Not Found for url: https://www.infer.so/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "2bd636453f1a396c13ef",
+      "name": "Infinity",
+      "website": "https://www.infinityapp.in/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/infinity",
+      "description": "Business banking for cross-border SMBs & Startups",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.infinityapp.in/careers",
+          "error": "404 Client Error: Not Found for url: https://www.infinityapp.in/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "83907cd927ca17339d4a",
+      "name": "Inito",
+      "website": "https://www.inito.com/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/inito",
+      "description": "Enabling better self care with at-home hormone tracking.",
+      "location": "Dubai, Dubai, United Arab Emirates; Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "0b754ac3540f6c9c38a9",
+      "name": "Ivy Homes",
+      "website": "https://ivy.homes",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/ivy-homes",
+      "description": "We make instant offers to buy homes in India",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://ivy.homes/careers",
+          "error": "404 Client Error: Not Found for url: https://ivy.homes/careers"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "e6f0fe1ca1db072f17f6",
+      "name": "Kailash Labs",
+      "website": "https://www.kailashlabs.com/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/kailash-labs",
+      "description": "A factory for small and specialized video reasoning models",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.kailashlabs.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.kailashlabs.com/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "d39c1cb0bc288d886021",
+      "name": "Karbon Card",
+      "website": "https://www.karboncard.com/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/karbon-card",
+      "description": "Corporate Card solution for Indian businesses",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.karboncard.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.karboncard.com/careers"
+        },
+        {
+          "url": "https://www.karboncard.com/karbon-for-d2c-ecommerce",
+          "error": "404 Client Error: Not Found for url: https://www.karboncard.com/karbon-for-d2c-ecommerce"
+        },
+        {
+          "url": "https://www.karboncard.com/accept-international-payments-india",
+          "error": "404 Client Error: Not Found for url: https://www.karboncard.com/accept-international-payments-india"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "8ea1db660325dfe476ea",
+      "name": "Khatabook",
+      "website": "https://khatabook.com/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/khatabook",
+      "description": "Manage your ledgers and avail Financial Services like Lending on your…",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "77e8067877b34b013513",
+      "name": "Koshex",
+      "website": "https://www.koshex.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/koshex",
+      "description": "Automating wealth creation for 400M Indian millennials",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.koshex.com/careers",
+          "error": "404 Client Error: Not Found for url: https://koshex.com/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "1ab2b50427eb563c458a",
+      "name": "Lab0",
+      "website": "https://lab0.ai",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/lab0",
+      "description": "AI FDEs to make your B2B SaaS Go Live in Days, not Months",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://lab0.ai/careers",
+          "error": "404 Client Error: Not Found for url: https://lab0.ai/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "2d12eaaa12e3b5d98ab1",
+      "name": "Lokal",
+      "website": "https://www.getlokalapp.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/lokal",
+      "description": "Local news, information and classifieds for India's small town users",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.getlokalapp.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.getlokalapp.com/careers"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "a468f5faeb99d5c8515b",
+      "name": "Material Depot",
+      "website": "https://materialdepot.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/material-depot",
+      "description": "India's Fastest Growing Home Decor destination for Floor & Wall Decor",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "71c2e717d5abe364307e",
+      "name": "Maya Labs",
+      "website": "https://mayalabs.io",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/maya-labs",
+      "description": "Building self-programming machines",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://mayalabs.io/careers",
+          "error": "404 Client Error: Not Found for url: https://mayalabs.io/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "2eab83f737ed355a4ee5",
+      "name": "MedPiper Technologies, Inc",
+      "website": "https://www.medpiper.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/medpiper-technologies-inc",
+      "description": "Insurance and risk infrastructure for businesses",
+      "location": "Bengaluru, KA, India; Remote",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "1f9469962664ce8012bb",
+      "name": "Morphle Labs",
+      "website": "https://morphlelabs.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/morphle-labs",
+      "description": "Robotic Automation for cancer diagnostics - Robotic Microscopes &…",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://morphlelabs.com",
+          "error": "Blocked by robots.txt"
+        },
+        {
+          "url": "https://morphlelabs.com/careers",
+          "error": "Blocked by robots.txt"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "96238ba80f2c908ee6e1",
+      "name": "Mudrex",
+      "website": "https://mudrex.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/mudrex",
+      "description": "India's largest crypto investing paltform",
+      "location": "Bengaluru, KA, India; Remote",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "3a588993e69ba913af00",
+      "name": "MySivi",
+      "website": "https://www.mysivi.ai/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/mysivi",
+      "description": "MySivi - AI English Speaking Practice App",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.mysivi.ai/",
+          "error": "robots.txt unavailable; skipped"
+        },
+        {
+          "url": "https://www.mysivi.ai/careers",
+          "error": "robots.txt unavailable; skipped"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "9932c50483c9220f6d6b",
+      "name": "National Finance Olympiad",
+      "website": "https://www.nationalfinanceolympiad.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/national-finance-olympiad",
+      "description": "The SAT of Financial Education in India.",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.nationalfinanceolympiad.com/careers",
+          "error": "404 Client Error: Not Found for url: https://nationalfinanceolympiad.com/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "ba56e50578caf8786190",
+      "name": "OkCredit",
+      "website": "https://www.okcredit.in",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/okcredit",
+      "description": "Simple and secure bookkeeping for Indian businesses.",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "7c8023eb53eb6b1edac1",
+      "name": "OneFin",
+      "website": "https://www.onefin.in",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/onefin",
+      "description": "Shopify for Financial Services",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "879875b0a27dbc9d4f22",
+      "name": "Orange Health Labs",
+      "website": "http://www.orangehealth.in",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/orange-health-labs",
+      "description": "India's leading on-demand diagnostics company",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [
+        {
+          "address": "jobs@orangehealth.in",
+          "source_url": "https://www.orangehealth.in/emedic-career",
+          "evidence": "Candidates can share their resumes at jobs@Orangehealth.in OR register on the web page with your Name/City/Contact number for our hiring team to connect. OR you can walk in directly for the interview at our training centre.",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "bc4c88321cef4f93e885",
+      "name": "PayCrunch",
+      "website": "https://paycrunch.in",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/paycrunch",
+      "description": "Credit Card for college students based on UPI.",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://paycrunch.in",
+          "error": "HTTPSConnectionPool(host='paycrunch.in', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert intern"
+        },
+        {
+          "url": "https://paycrunch.in/careers",
+          "error": "HTTPSConnectionPool(host='paycrunch.in', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert intern"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "84a4c5964d343012c025",
+      "name": "Peoplebox.ai",
+      "website": "https://www.peoplebox.ai",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/peoplebox",
+      "description": "AI talent platform to hire, manage, and grow your people ",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "2402a469ac44d51d64fa",
+      "name": "PrimeVault",
+      "website": "https://www.primevault.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/primevault",
+      "description": "Infrastructure powering stablecoin and digital finance",
+      "location": "Bengaluru, KA, India; Remote",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.primevault.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.primevault.com/careers/"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "d223b19abf40a78a411e",
+      "name": "Raven",
+      "website": "https://startraven.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/raven",
+      "description": "AI Assistants for Manufacturing Operations",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "8e08d6d89d17a98111aa",
+      "name": "RecordBook",
+      "website": "https://play.google.com/store/apps/details?id=com.foodmonk.rekordapp",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/recordbook",
+      "description": "Airtable for 400 Million SMBs Globally",
+      "location": "Bengaluru, KA, India; Remote",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.foodmonk.rekordapp/careers",
+          "error": "404 Client Error: Not Found for url: https://play.google.com/store/apps/details?id=com.foodmonk.rekordapp/careers"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "457dbc886d1508adc96f",
+      "name": "Redapto",
+      "website": "https://www.redapto.com/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/redapto",
+      "description": "Intelligence that moves the world",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "456bf3396eaace048ba2",
+      "name": "Ressl AI",
+      "website": "https://ressl.ai",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/ressl-ai",
+      "description": "Train, eval and build autonomous agents",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://ressl.ai/careers",
+          "error": "404 Client Error: Not Found for url: https://ressl.ai/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "a1b7194064d84bb72bf2",
+      "name": "Retape",
+      "website": "https://www.retape.ai/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/retape",
+      "description": "AI Operating System for Debt Settlement",
+      "location": "Bengaluru, KA, India; Remote",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.retape.ai/careers",
+          "error": "404 Client Error: Not Found for url: https://retape.ai/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "b4527d1966a641eb7022",
+      "name": "Rivia.AI",
+      "website": "https://rivia.ai",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/rivia-ai",
+      "description": "Interactive Product Demos",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "53c82552bd98351ed80d",
+      "name": "RocketSDR",
+      "website": "https://rocketsdr.ai",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/rocketsdr",
+      "description": "AI Native Sales Outreach Platform",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "0c6a5782536925d01f76",
+      "name": "RouterPlus",
+      "website": "https://routerplus.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/routerplus",
+      "description": "Marketplace for AI inference: the right model at the best price",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://routerplus.com/careers",
+          "error": "404 Client Error: Not Found for url: https://routerplus.com/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "43d0a18eb1678a119a1b",
+      "name": "Rowboat Labs",
+      "website": "https://www.rowboatlabs.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/rowboat-labs",
+      "description": "Open-source AI coworker with memory ",
+      "location": "Bengaluru, KA, India; Remote",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "3b288ceeb9e14756e707",
+      "name": "SALT",
+      "website": "https://salt.pe",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/salt",
+      "description": "B2B Cross-Border Payment & Compliance Platform",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [
+        {
+          "address": "careers@salt.pe",
+          "source_url": "https://www.salt.pe/careers",
+          "evidence": "Ping us at - careers@salt.pe",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "85c0a29e56bf0b2324c4",
+      "name": "SalaryBook",
+      "website": "https://salarybook.co.in/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/salarybook",
+      "description": "Mobile first solution for Payroll, employee & expense management",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "2f1efed401b838cb731d",
+      "name": "ShortLoop",
+      "website": "https://shortloop.dev/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/shortloop",
+      "description": "Phone AI that Captures Every Dealership Revenue Opportunity",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://shortloop.dev/careers",
+          "error": "404 Client Error: Not Found for url: https://shortloop.ai/careers"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "3e1137401d168628d908",
+      "name": "Slidely AI",
+      "website": "https://slidely.ai/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/slidely-ai",
+      "description": "AI for professional PowerPoint presentations, available in PowerPoint",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://slidely.ai/careers",
+          "error": "404 Client Error: Not Found for url: https://slidely.ai/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "18846d9c2ac6c949d8f8",
+      "name": "Spark Studio",
+      "website": "https://sparkstudio.co",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/spark-studio",
+      "description": "The most magical personal Voice-Led AI English Learning Buddy for Kids",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://sparkstudio.co/careers",
+          "error": "404 Client Error: Not Found for url: https://sparkstudio.co/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "35ddd370689ec2f99a04",
+      "name": "Spenny",
+      "website": "http://spennyapp.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/spenny",
+      "description": "Acorns for India. Every time you swipe you make a digital…",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://spennyapp.com",
+          "error": "Redirect limit"
+        },
+        {
+          "url": "http://spennyapp.com/careers",
+          "error": "Redirect limit"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "4058db1991c611ba7d5f",
+      "name": "Statiq.",
+      "website": "https://statiq.in/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/statiq",
+      "description": "India's Largest EV charging network",
+      "location": "Gurugram, HR, India; Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://statiq.in/careers",
+          "error": "404 Client Error: Not Found for url: https://www.statiq.in/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "c82625a4c0522f0dbe0f",
+      "name": "StayQrious",
+      "website": "https://StayQrious.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/stayqrious",
+      "description": "StayQrious helps kids in India learn through online group classes,…",
+      "location": "Bengaluru, KA, India; Remote",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://StayQrious.com/careers",
+          "error": "404 Client Error: Not Found for url: https://stayqrious.com/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "7f811a0b037ca5e67b27",
+      "name": "Stownest",
+      "website": "https://stownest.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/stownest",
+      "description": "Flexible On-Demand Storage Space for Household, SMEs & Travellers.",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://stownest.com/careers",
+          "error": "404 Client Error: Not Found for url: https://stownest.com/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "ed1e294105bbc94d93cc",
+      "name": "SuperAPI",
+      "website": "https://trysuperapi.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/superapi",
+      "description": "Programmable API gateway that makes APIs cacheable",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://trysuperapi.com",
+          "error": "Blocked by robots.txt"
+        },
+        {
+          "url": "https://trysuperapi.com/careers",
+          "error": "Blocked by robots.txt"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "53dcd5a873ae22992833",
+      "name": "Tilt",
+      "website": "https://tilt.bike/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/tilt-2",
+      "description": "Bringing the joy of cycling to millions of Indians",
+      "location": "Bengaluru, KA, India; Remote",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [
+        {
+          "address": "apply@tilt.bike",
+          "source_url": "https://www.tilt.bike/careers",
+          "evidence": "We're always on the lookout for exceptional people. If you don't see a specific role listed, write to us at apply@tilt.bike with the role you have in mind. We'd love to talk to you.",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "3288abfd71208a0f0671",
+      "name": "Vahan",
+      "website": "https://vahan.ai",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/vahan",
+      "description": "AI recruiter for India's massive blue-collar workforce",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [
+        {
+          "address": "hr@vahan.ai",
+          "source_url": "https://www.vahan.ai:443/careers/",
+          "evidence": "Don’t See a Role for You? Write to Us Anyway We are always on the lookout for good talent. hr@vahan.ai View Open Roles",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 7,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "f178a2b87e8bc84d8e64",
+      "name": "Volopay",
+      "website": "https://www.volopay.com/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/volopay",
+      "description": "Brex for South East Asia - Corporate cards & automated payments.",
+      "location": "Bengaluru, KA, India; Singapore, Singapore; Remote",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.volopay.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.volopay.com/careers/"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "5e877967da33c8bbceec",
+      "name": "Voosh",
+      "website": "https://voosh.ai/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/voosh",
+      "description": "Making Restaurants more data-driven!",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://voosh.ai/careers",
+          "error": "404 Client Error: Not Found for url: https://www.voosh.ai/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "0190032aafa5cbae9feb",
+      "name": "WareIQ",
+      "website": "https://www.wareiq.com/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/wareiq",
+      "description": "Amazon-prime like logistics for eCommerce companies in India",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://wareiq.com/careers/enterprise-sales-manager-warehousing-fulfilment/",
+          "error": "410 Client Error: Gone for url: https://jobs.weekday.works/wareiq-enterprise-sales-manager-%E2%80%93-warehousing-%26-fulfilment?source=jobsPlatform"
+        }
+      ],
+      "pages_checked": 6,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "822d6a26ad9617583630",
+      "name": "Waybill",
+      "website": "https://www.waybill.to/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/waybill",
+      "description": "Agentic procurement & inventory for deep tech teams.",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.waybill.to/careers",
+          "error": "404 Client Error: Not Found for url: https://www.waybill.to/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "4b0ce204fea889ac3521",
+      "name": "Weekday",
+      "website": "https://weekday.works",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/weekday",
+      "description": "AI recruiter that runs outbound sourcing campaigns to find top talent",
+      "location": "Bengaluru, KA, India; Remote",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [
+        {
+          "kind": "workable",
+          "slug": "weekday-1",
+          "evidence_url": "https://www.weekday.works/careers",
+          "url": "https://apply.workable.com/weekday-1"
+        }
+      ],
+      "errors": [],
+      "pages_checked": 7,
+      "board_roles": 1122,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "07ce5b2a7935596dba40",
+      "name": "Wifi Dabba, Inc.",
+      "website": "https://dabba.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/wifi-dabba-inc",
+      "description": "Decentralised broadband connectivity.",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://dabba.com/careers",
+          "error": "404 Client Error: Not Found for url: https://en.dabba.com/careers"
+        }
+      ],
+      "pages_checked": 6,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "ad80d7e8e3309008f5ad",
+      "name": "Yenmo",
+      "website": "https://yenmo.in/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/yenmo",
+      "description": "Loans against mutual funds and shares from 9.89% p.a",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://yenmo.in/careers",
+          "error": "404 Client Error: Not Found for url: https://yenmo.in/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "a760d7279ab85a0f8e42",
+      "name": "ZOKO",
+      "website": "https://www.zoko.io/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/zoko",
+      "description": "Better Business on WhatsApp",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.zoko.io/careers",
+          "error": "404 Client Error: Not Found for url: https://www.zoko.io/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "8fd2d041024e0653141a",
+      "name": "Zealth",
+      "website": "https://zealth-ai.com/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/zealth",
+      "description": "Software for remote monitoring of cancer patients",
+      "location": "Bengaluru, KA, India; Remote",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://zealth-ai.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.zealth-ai.com/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "77a77a4fbadc9531f413",
+      "name": "farmtheory",
+      "website": "http://farmtheory.in/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/farmtheory",
+      "description": "India's first vegetable delivery service to restaurants with a hack",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://farmtheory.in/careers",
+          "error": "404 Client Error: Not Found for url: https://farmtheory.in/careers"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "441d4ec09a3dad62a07c",
+      "name": "marketfeed",
+      "website": "https://marketfeed.com",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/marketfeed",
+      "description": "Helping Indians make better financial decisions.",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [
+        {
+          "address": "careers@marketfeed.com",
+          "source_url": "https://www.marketfeed.com/careers",
+          "evidence": "Drop your CV at careers@marketfeed.com and tell us what you'd build here.",
+          "purpose": "applications",
+          "last_verified": "2026-11-28T15:33:09.584238+00:00",
+          "first_seen": "2026-11-28T15:33:09.584238+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 6,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    },
+    {
+      "id": "12719c0db9698d30e662",
+      "name": "xPay",
+      "website": "https://www.xpaycheckout.com/",
+      "discovery_source": "YC community directory",
+      "discovery_url": "https://www.ycombinator.com/companies/xpay",
+      "description": "International Billing Ops, Sales Tax and Payments for SaaS businesses",
+      "location": "Bengaluru, KA, India",
+      "first_seen": "2026-11-28T15:33:09.584238+00:00",
+      "last_attempt": "2026-11-28T15:33:09.584238+00:00",
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 7,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-28T15:33:09.584238+00:00"
+    }
+  ]
 }
