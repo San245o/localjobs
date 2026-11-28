@@ -1,0 +1,100 @@
+# localjobs
+
+A daily Bengaluru startup job radar, with company-published hiring emails and a private, browser-local application tracker.
+
+**[Open the dashboard](https://san245o.github.io/localjobs/)** · **[Workflow runs](https://github.com/San245o/localjobs/actions/workflows/update.yml)**
+
+## What runs automatically
+
+GitHub Actions runs `python -m collector.run` every day at **08:17 IST** (`47 2 * * *` UTC), commits the updated public dataset, and deploys `docs/` to GitHub Pages in the same workflow. You can also use **Actions → Discover jobs and publish → Run workflow**. GitHub schedules are best effort, not an exact-time guarantee.
+
+The pipeline:
+
+1. Load curated Indian startup sites and refresh the **YC community directory**, keeping active companies with a Bengaluru/Bangalore location. The YC mirror is a lead source, not evidence of an open role or verified email.
+2. Visit company homepages, career pages, and linked career/detail pages, observing robots.txt and crawl delays. Discover ATS board identifiers from links the company actually publishes. Never guess email addresses or ATS slugs.
+3. Read public **Greenhouse, Lever, Ashby, Workable, Recruitee, and SmartRecruiters** board endpoints. Read `JobPosting` JSON-LD on custom sites. For simpler HTML pages, extract bounded role blocks with role, location and application cues; these are marked “Confirm on career page.” Individual providers may block access or change their public interfaces.
+4. Keep roles whose job location explicitly mentions Bengaluru/Bangalore. Internships, explicit minimum experience of 0–1 year, and junior/trainee/new-grad titles are included. Senior titles and descriptions requiring more than one year are excluded. Roles with an unclear experience requirement are labelled for review. This is a conservative heuristic, not an eligibility guarantee. A “1–3 years” role is eligible at its stated minimum and still needs your review.
+5. Extract only company-domain email addresses from visible hiring text or mailto links, with source URL, context, and last verification time. Exclude obvious sales, support, accommodation, fraud-reporting, partnership and referral contexts. Email availability does not imply that a matching role is currently open, and delivery is not tested.
+6. Deduplicate by company + board + requisition identifier. Keep cumulative history. `first_seen` never resets on an ordinary refresh. **New today means discovered today in Asia/Kolkata, not posted today.** Employer posting dates are independent and may be unavailable. Reopened roles preserve their original discovery date.
+7. After two complete successful ATS snapshots omit a role, archive it. Failed requests never close jobs. HTML sources do not provide complete snapshots, so their absence does not automatically close a role. Anything not observed for seven days is marked stale and hidden by the default Open filter.
+
+There is no promise of new jobs every day. Some days should have zero new results. Source health makes gaps and blocked sources visible.
+
+## Track your applications
+
+- Save a role, tick **Applied**, and click its title to add a date, private notes, or a follow-up tick.
+- **Applied** preserves roles even after they are archived. Follow-up reminders appear after seven days unless you mark your one follow-up done.
+- Application progress is saved in `localStorage` on this browser and origin. It is **not synced across devices** or committed to GitHub. Clearing browser data removes it.
+- Use **Back up progress** and the adjacent restore button to move between devices. Restore merges records by last-edit timestamp. Backups contain your notes; keep them private.
+- **Export list** exports the current filtered view as CSV. CSV application exports include private notes; share deliberately.
+- Email links only open your own email application. The collector never sends email or submits applications.
+
+## Increase coverage
+
+### Add companies without any API key
+
+Edit `config/companies.json`:
+
+```json
+{"name":"A startup","website":"https://company.example","careers_url":"https://company.example/careers"}
+```
+
+The careers URL can be on a company subdomain. Linked supported ATS boards are detected automatically. YC companies are refreshed every run; the registry is cumulative. If it grows beyond the per-run budget, least-recently-attempted companies are processed first, so all candidates rotate through.
+
+Useful additional lead sources are investor portfolio pages, accelerator cohorts, incubator demo days and startup directories. Add the **official company site** after checking the lead. Third-party email lists and social posts are not sufficient email evidence. The project does not yet contain dedicated crawlers for every investor directory or JavaScript-heavy ATS.
+
+### Optional wider web discovery
+
+Add a repository Actions secret called `BRAVE_SEARCH_API_KEY` to enable the search queries in `config/settings.json`. The core daily workflow works without it. Search results only contribute candidate company career URLs; actual role/contact evidence must still come from the company site. The Sources tab identifies these unreviewed search candidates. Search API usage may incur charges from your provider; it is disabled without a key.
+
+Tune company/page budgets, worker count, timeouts and delays in `config/settings.json`. Defaults are 180 companies per run, seven company pages each and eight workers. Avoid turning limits up blindly: inspect source health and respect site policies.
+
+## Run locally
+
+Python 3.12+ and a modern browser are sufficient. No frontend build step.
+
+```sh
+python -m venv .venv
+# Activate .venv for your operating system, then:
+pip install -r requirements.txt
+python -m unittest discover -s tests -v
+python -m collector.run
+python -m http.server 8765 --directory docs
+```
+
+Open http://localhost:8765. For a smaller check use `python -m collector.run --limit 10 --no-discovery`. Do not open `index.html` as a file URL: browsers restrict loading its JSON files.
+
+## GitHub deployment
+
+This repository uses Actions-based Pages deployment. **Settings → Pages → Build and deployment → Source: GitHub Actions** must be enabled. The workflow requires `contents: write`, `pages: write`, `id-token: write` and the `github-pages` environment. Branch rules that prevent the bot committing will need an appropriate repository-specific adjustment. The scheduled workflow must be on the default branch.
+
+The collector job tests the parser, refreshes data and commits changes. The deployment job publishes the artifact. It does not depend on bot commits triggering a separate workflow (GitHub normally suppresses that). On a total crawl failure, the last good jobs snapshot is retained, failure health is published when possible, and the workflow ends failed so the problem is visible.
+
+Public repositories with no activity for a long period may have scheduled workflows disabled by GitHub. Check Actions periodically and enable the workflow if GitHub disables it. A daily data commit normally keeps repository activity current.
+
+## Data and limitations
+
+| File | Purpose |
+| --- | --- |
+| `docs/data/jobs.json` | Cumulative job history, source, dates, evidence and availability |
+| `docs/data/companies.json` | Cumulative company registry, discovered boards, hiring contacts and crawl results |
+| `docs/data/health.json` | Latest run summary and discovery failures |
+| `docs/data/history.json` | Last 365 run summaries |
+| `config/companies.json` | Curated discovery seeds, not assertions that all are hiring |
+
+Sites can require JavaScript, deny crawling, hide locations, or use unsupported providers such as some Workday/Darwinbox/Zoho configurations. Reaching a homepage does not mean the full job board was parsed. Check supported-board and page counts in Sources. The collector does not bypass CAPTCHAs or authentication. It validates public URLs, bounds downloads and timeouts, and does not access private networks.
+
+Company headquarters are never used as a substitute for the role's actual location. General “remote India” roles are excluded unless Bengaluru is explicitly listed. Curated seeds include established startup-origin companies; this is not a funding-stage verification service. No emails from the supplied social-media reference were imported without checking a source.
+
+## Research and references
+
+Built independently; no implementation copied from these repositories:
+
+- [ggambhirdev/shelf](https://github.com/ggambhirdev/shelf): layered ATS and portfolio discovery, plus incremental results.
+- [husseinmohab/internship-tracker](https://github.com/husseinmohab/internship-tracker): scheduled collection and a static GitHub Pages dashboard.
+- [hiratinspace/interninbox](https://github.com/hiratinspace/interninbox): public board adapters and JobPosting structured data.
+- [yc-oss/api](https://github.com/yc-oss/api): community-maintained YC company directory used as a discovery feed.
+- [Greenhouse Job Board API](https://developers.greenhouse.io/job-board.html), [Lever Postings API](https://github.com/lever/postings-api), [Ashby public postings](https://developers.ashbyhq.com/docs/public-job-posting-api), [SmartRecruiters Posting API](https://developers.smartrecruiters.com/docs/posting-api).
+- [GitHub Pages custom workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+
+Code is MIT licensed. Company job text, trademarks, email addresses and third-party data remain subject to their respective owners' rights and terms.

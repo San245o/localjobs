@@ -1,0 +1,15 @@
+{
+  "city_patterns": ["bengaluru", "bangalore"],
+  "max_companies_per_run": 180,
+  "max_pages_per_company": 7,
+  "workers": 8,
+  "timeout_seconds": 15,
+  "request_delay_seconds": 0.6,
+  "user_agent": "Localjobs/1.0 (+https://github.com/San245o/localjobs)",
+  "yc_directory_url": "https://yc-oss.github.io/api/companies/all.json",
+  "discovery_queries": [
+    "Bengaluru startup careers internship email",
+    "Bangalore startup careers fresher apply",
+    "Bengaluru careers software intern hiring"
+  ]
+}

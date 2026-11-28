@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#142b24">
+  <meta name="description" content="A daily radar for Bengaluru startup internships and early-career roles. Company sources, published hiring emails, and your personal application tracker.">
+  <title>localjobs — Your next start, closer.</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="./" aria-label="localjobs home"><span class="brand-icon">l<span>j</span></span>localjobs<span class="brand-dot">.</span></a>
+    <div class="workspace"><span class="city-icon">▦</span><div>Bengaluru radar<small>YOUR NEXT CHAPTER</small></div><span class="tag tiny">BLR</span></div>
+    <p class="nav-caption">DISCOVER</p>
+    <nav aria-label="Main navigation">
+      <button class="nav-item active" data-view="all"><span>▤</span>All opportunities<b id="nav-all">0</b></button>
+      <button class="nav-item" data-view="new"><span>✧</span>New today<b id="nav-new">0</b></button>
+      <button class="nav-item" data-view="saved"><span>◇</span>Saved<b id="nav-saved">0</b></button>
+      <button class="nav-item" data-view="applied"><span>☑</span>Applied<b id="nav-applied">0</b></button>
+      <button class="nav-item" data-view="contacts"><span>＠</span>Hiring emails</button>
+      <button class="nav-item" data-view="sources"><span>◎</span>Sources & health</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="small-radar">◎</div><strong>A little progress, daily.</strong><p>Find your fit. Make your move.<br>Keep track of what comes next.</p><button id="about-button" class="text-button">How localjobs works</button><a href="https://github.com/San245o/localjobs" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a></div>
+  </aside>
+  <main>
+    <header class="topbar"><div><span class="breadcrumb">Your workspace</span><span class="slash">/</span><strong id="breadcrumb-view">Opportunities</strong></div><div class="top-actions"><span class="update" id="updated">Loading sources…</span><button id="backup" class="button secondary">Back up progress</button><button id="restore" class="icon-button" aria-label="Restore application progress" title="Restore progress">↥</button><input type="file" id="import-file" accept="application/json,.json" hidden><span class="avatar" aria-label="Personal workspace">YOU</span></div></header>
+    <div class="content">
+      <section class="hero"><div class="hero-copy"><div class="eyebrow"><span></span> BENGALURU · INTERNS & EARLY CAREERS</div><h1>Your next start,<br><em>closer than you think.</em></h1><p>Fresh opportunities from company career pages.<br>Real sources. Published emails. Your progress, in one place.</p><div class="hero-foot"><span class="hero-pill">↻ Daily discovery</span><span>No account needed</span></div></div><div class="radar-art" aria-hidden="true"><div class="orbit outer"></div><div class="orbit middle"></div><div class="orbit inner"></div><div class="axis x"></div><div class="axis y"></div><div class="radar-sweep"></div><div class="radar-center">BLR</div><span class="blip b1"></span><span class="blip b2"></span><span class="blip b3"></span><div class="floating-note"><span>✦</span><div>Your next opportunity<small>Somewhere around here.</small></div></div><span class="coordinates">12.9716° N &nbsp; 77.5946° E</span></div></section>
+      <section class="stats" aria-label="Opportunity statistics">
+        <div><span class="stat-icon green">▤</span><div><span class="stat-label">Open opportunities</span><strong id="stat-open">—</strong></div></div>
+        <div><span class="stat-icon lime">✧</span><div><span class="stat-label">Discovered today</span><strong id="stat-new">—</strong></div></div>
+        <div><span class="stat-icon blue">＠</span><div><span class="stat-label">Published hiring emails</span><strong id="stat-emails">—</strong></div></div>
+        <div><span class="stat-icon purple">☑</span><div><span class="stat-label">Your applications</span><strong id="stat-applied">—</strong></div></div>
+      </section>
+      <div id="stale-warning" class="notice" hidden></div>
+      <section class="board">
+        <div class="section-heading"><div><h2 id="view-title">Find your next opportunity</h2><p id="view-subtitle">A growing list. A fresh start every day.</p></div><button id="export-list" class="button secondary">↓ Export list</button></div>
+        <div class="toolbar"><label class="search"><span>⌕</span><input type="search" id="search" placeholder="Search roles, companies, skills…" aria-label="Search roles, companies, skills"></label><select id="level" aria-label="Experience level"><option value="">All early careers</option value="Internship">Internships</option><option value="0–1">0–1 year eligible</option><option value="Early">Check requirements</option></select><select id="sort" aria-label="Sort opportunities"><option value="newest">Newest discovered</option><option value="posted">Employer posting date</option><option value="company">Company A–Z</option></select></div>
+        <div class="filter-row"><div class="filter-chips"><button class="chip active" data-filter="open">Open</button><button class="chip" data-filter="week">Added this week</button><button class="chip" data-filter="email">With email</button><button class="chip" data-filter="tech">Tech roles</button><button class="chip" data-filter="archive">Include archive</button></div><span id="result-count" aria-live="polite">Loading…</span></div>
+        <div id="list" aria-live="polite"><div class="empty">Gathering opportunities…</div></div>
+        <button id="load-more" class="button secondary load-more" hidden>Load more opportunities</button>
+      </section>
+      <footer><span>Built for your first step, and the next one.</span><span>Progress stays in this browser · <button class="text-button" id="footer-backup">Export a backup</button></span></footer>
+    </div>
+  </main>
+  <dialog id="detail"><button class="dialog-close icon-button" aria-label="Close details">✕</button><div id="detail-body"></div></dialog>
+  <dialog id="about"><button class="dialog-close icon-button" aria-label="Close explanation">✕</button><div class="dialog-content"><div class="eyebrow">THE SHORT VERSION</div><h2>Your daily startup radar.</h2><p>localjobs discovers Bengaluru companies, reads their public career pages and supported hiring boards, then keeps a cumulative history of early-career roles.</p><h3>Fresh means first discovered</h3><p>“New today” uses the first time our collector saw a role, in India time. It does not mean the employer posted it today. Employer posting dates are displayed only when supplied.</p><h3>Emails with evidence</h3><p>Only company-domain addresses published in hiring contexts are kept. Open “Source evidence” to inspect the original page. A published address is not a deliverability check or a promise of a response.</p><h3>A tracker that stays yours</h3><p>Saved roles, applied ticks, dates and notes stay in this browser. They are never committed to the public repository. Back up your progress before switching browsers or clearing site data.</p><h3>Thoughtful outreach</h3><p>Apply through the listed role first when available. Follow the employer’s instructions. If an application email is offered, keep your message specific and brief. This app does not send emails.</p><h3>Coverage is transparent</h3><p>Public sources can block crawlers or change format. HTML matches ask you to confirm the role. Jobs missing from two successful complete board checks are archived; failed checks never close jobs. Sources not seen for 7 days are marked stale.</p><a class="button primary" href="https://github.com/San245o/localjobs" target="_blank" rel="noopener noreferrer">Read the project guide</a></div></dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>
