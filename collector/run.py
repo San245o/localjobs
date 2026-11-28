@@ -22,6 +22,7 @@ from bs4 import BeautifulSoup
 from .core import (domain, same_domain, canonical, uid, plain, board_links, extract_emails,
                    structured_jobs, html_jobs, make_job, merge_jobs, CITY, ATS_HOSTS)
 from .portfolio import discover_portfolio
+from .bulk import discover_dataset, discover_directories, import_csv, select_companies
 from .site_discovery import page_links, priority, sitemap_links
 from .browser import BrowserPool, dynamic_candidate
 
@@ -180,6 +181,28 @@ def discover(old, enabled=True, browser=None):
                 except Exception as e:
                     errors.append({"source": "Brave discovery", "error": type(e).__name__})
                 time.sleep(1)
+        if SETTINGS.get("bulk_discovery", True):
+            state_file = DATA / "bulk_discovery.json"
+            state = read_json(state_file, {})
+            for source, loader in (
+                ("dataset", lambda: discover_dataset(fetch, state.get("dataset", {}), SETTINGS.get("dataset_pages_per_run", 5))),
+                ("directories", lambda: discover_directories(CrawlClient, state.get("directories", {}), datetime.now(timezone.utc).isoformat(), browser, SETTINGS.get("directory_profiles_per_run", 24))),
+            ):
+                try:
+                    candidates, next_state, source_errors = loader()
+                    errors.extend(source_errors)
+                    added = 0
+                    for c in candidates:
+                        if c["id"] not in companies:
+                            companies[c["id"]] = c
+                            added += 1
+                    state[source] = next_state
+                    state.setdefault("latest", {})[source] = {"candidates": len(candidates), "new_companies": added}
+                except Exception as e:
+                    errors.append({"source": source, "error": str(e)[:180]})
+            save_json(state_file, state)
+    for c in import_csv(ROOT / "config/startup_seeds.csv"):
+        companies.setdefault(c["id"], c)
     excluded = SETTINGS.get("excluded_domains", [])
     for c in companies.values():
         c["excluded"] = any(same_domain(c["website"], "https://" + h) for h in excluded)
@@ -430,9 +453,9 @@ def _run(limit=None, discovery=True, browser=None):
     DATA.mkdir(parents=True, exist_ok=True)
     previous = read_json(DATA / "jobs.json", {"jobs": []})
     companies, errors = discover(read_json(DATA / "companies.json", {"companies": []})["companies"], discovery, browser)
-    companies.sort(key=lambda c: (c.get("last_attempt", ""), c.get("discovery_source") != "curated", c["name"]))
-    selected = [c for c in companies if not c.get("excluded")][:limit or SETTINGS["max_companies_per_run"]]
+    selected = select_companies(companies, previous["jobs"], now, limit if limit is not None else SETTINGS["max_companies_per_run"], SETTINGS.get("new_company_fraction", .5))
     found, complete, updated = [], set(), {}
+    new_company_attempts = sum(not c.get("last_attempt") for c in selected)
     with ThreadPoolExecutor(max_workers=SETTINGS["workers"]) as pool:
         futures = {pool.submit(crawl_company, c, now, browser): c for c in selected}
         for f in as_completed(futures):
@@ -462,8 +485,24 @@ def _run(limit=None, discovery=True, browser=None):
                "companies_reached": successful, "roles_seen": len(found), "new_jobs": len(new_ids),
                "reopened_jobs": len(reopened), "errors": errors,
                "discovery": {"yc": discovery, "peakxv": discovery and SETTINGS.get("peakxv_discovery", True), "brave": bool(os.getenv("BRAVE_SEARCH_API_KEY"))}}
+    summary["new_company_attempts"] = new_company_attempts
+    summary["companies_with_contacts"] = sum(bool(c.get("emails")) for c in all_companies if not c.get("excluded"))
+    summary["unattempted_companies"] = sum(not c.get("last_attempt") for c in all_companies if not c.get("excluded"))
+    summary["discovery_sources"] = {}
+    for c in all_companies:
+        if c.get("excluded"):
+            continue
+        counts = summary["discovery_sources"].setdefault(c.get("discovery_source", "unknown"), {"companies": 0, "attempted": 0, "with_contacts": 0})
+        counts["companies"] += 1
+        counts["attempted"] += int(bool(c.get("last_attempt")))
+        counts["with_contacts"] += int(bool(c.get("emails")))
     summary["browser"] = browser.stats() if browser else {"enabled": False}
     summary["browser"]["company_gains"] = {k: sum(c.get("browser_gain", {}).get(k, 0) for c in updated.values()) for k in ("pages", "jobs", "contacts", "boards")}
+    if not selected:
+        save_json(DATA / "companies.json", {"generated_at": now, "companies": all_companies})
+        save_json(DATA / "health.json", summary)
+        print("No companies due for refresh; previous jobs retained.", flush=True)
+        return
     if not successful:
         # Keep last good jobs snapshot; still expose failure health.
         save_json(DATA / "health.json", summary)
