@@ -65,9 +65,10 @@ jobs:
         run: python -m collector.oss
       - name: Commit listings and source health
         run: |
+          python -m collector.assets
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add docs/data
+          git add docs/data docs/index.html
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh public jobs and discovery history'
             git push
