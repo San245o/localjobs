@@ -4,12 +4,12 @@
   },
   "latest": {
     "dataset": {
-      "candidates": 165,
-      "new_companies": 164
+      "candidates": 0,
+      "new_companies": 0
     },
     "directories": {
-      "candidates": 12,
-      "new_companies": 12
+      "candidates": 9,
+      "new_companies": 9
     }
   },
   "directories": {
@@ -159,12 +159,30 @@
           "checked_at": "2026-11-29T06:13:46.041543+00:00",
           "matched": true
         },
-        "https://kalaari.com/portfolio/lxme": {},
-        "https://kalaari.com/portfolio/magzter": {},
-        "https://kalaari.com/portfolio/matters-ai": {},
-        "https://kalaari.com/portfolio/maximize-money": {},
-        "https://kalaari.com/portfolio/medplus": {},
-        "https://kalaari.com/portfolio/mesh-defend": {},
+        "https://kalaari.com/portfolio/lxme": {
+          "checked_at": "2026-11-29T10:59:55.806755+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/magzter": {
+          "checked_at": "2026-11-29T10:59:55.806755+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/matters-ai": {
+          "checked_at": "2026-11-29T10:59:55.806755+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/maximize-money": {
+          "checked_at": "2026-11-29T10:59:55.806755+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/medplus": {
+          "checked_at": "2026-11-29T10:59:55.806755+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/mesh-defend": {
+          "checked_at": "2026-11-29T10:59:55.806755+00:00",
+          "matched": true
+        },
         "https://kalaari.com/portfolio/mettl": {},
         "https://kalaari.com/portfolio/milkbasket": {},
         "https://kalaari.com/portfolio/modulus-housing": {},
@@ -343,12 +361,30 @@
           "checked_at": "2026-11-29T06:13:46.041543+00:00",
           "matched": false
         },
-        "https://www.elevationcapital.com/portfolio/goodera": {},
-        "https://www.elevationcapital.com/portfolio/greylabs-ai": {},
-        "https://www.elevationcapital.com/portfolio/haber-water": {},
-        "https://www.elevationcapital.com/portfolio/high-street-essentials": {},
-        "https://www.elevationcapital.com/portfolio/industrybuying": {},
-        "https://www.elevationcapital.com/portfolio/infinyte-club": {},
+        "https://www.elevationcapital.com/portfolio/goodera": {
+          "checked_at": "2026-11-29T10:59:55.806755+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/greylabs-ai": {
+          "checked_at": "2026-11-29T10:59:55.806755+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/haber-water": {
+          "checked_at": "2026-11-29T10:59:55.806755+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/high-street-essentials": {
+          "checked_at": "2026-11-29T10:59:55.806755+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/industrybuying": {
+          "checked_at": "2026-11-29T10:59:55.806755+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/infinyte-club": {
+          "checked_at": "2026-11-29T10:59:55.806755+00:00",
+          "matched": false
+        },
         "https://www.elevationcapital.com/portfolio/ixigo": {},
         "https://www.elevationcapital.com/portfolio/jeh-aerospace": {},
         "https://www.elevationcapital.com/portfolio/jodo": {},
@@ -569,10 +605,22 @@
           "checked_at": "2026-11-29T06:13:46.041543+00:00",
           "matched": true
         },
-        "https://www.together.fund/portfolio/ui-flow": {},
-        "https://www.together.fund/portfolio/wispr-flow": {},
-        "https://www.together.fund/portfolio/zipstack": {},
-        "https://www.together.fund/portfolio/zipy": {}
+        "https://www.together.fund/portfolio/ui-flow": {
+          "checked_at": "2026-11-29T10:59:55.806755+00:00",
+          "matched": false
+        },
+        "https://www.together.fund/portfolio/wispr-flow": {
+          "checked_at": "2026-11-29T10:59:55.806755+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/zipstack": {
+          "checked_at": "2026-11-29T10:59:55.806755+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/zipy": {
+          "checked_at": "2026-11-29T10:59:55.806755+00:00",
+          "matched": true
+        }
       },
       "index_checked": "2026-11-28T16:43:17.004285+00:00"
     },

@@ -1,12 +1,16 @@
 {
-  "generated_at": "2026-11-29T06:13:16.580680+00:00",
-  "companies_total": 1140,
-  "companies_attempted": 196,
-  "companies_reached": 108,
-  "roles_seen": 22,
-  "new_jobs": 6,
+  "generated_at": "2026-11-29T10:59:14.468311+00:00",
+  "companies_total": 1176,
+  "companies_attempted": 36,
+  "companies_reached": 32,
+  "roles_seen": 17,
+  "new_jobs": 1,
   "reopened_jobs": 0,
   "errors": [
+    {
+      "source": "Startup India dataset",
+      "error": "HTTPSConnectionPool(host='datasets-server.huggingface.co', port=443): Read timed out. (read timeout=15)"
+    },
     {
       "source": "NSRCEL",
       "error": "No explicit company links found; will retry"
@@ -17,9 +21,9 @@
     "peakxv": true,
     "brave": false
   },
-  "new_company_attempts": 196,
+  "new_company_attempts": 36,
   "shared_sources": {
-    "checked_at": "2026-11-29T06:13:16.580680+00:00",
+    "checked_at": "2026-11-29T10:59:14.468311+00:00",
     "sources": [
       {
         "name": "ConorsCode/open-jobs-data",
@@ -37,19 +41,19 @@
         "url": "https://github.com/elliottdehn/open-jobs",
         "license": "CC0-1.0",
         "status": "ok",
-        "new_board_leads": 1,
+        "new_board_leads": 6,
         "note": "Historical registry; each candidate board is checked live. No frozen jobs imported."
       }
     ],
     "errors": []
   },
-  "companies_with_contacts": 90,
+  "companies_with_contacts": 98,
   "unattempted_companies": 0,
   "discovery_sources": {
     "Peak XV portfolio · India candidate": {
-      "companies": 191,
-      "attempted": 191,
-      "with_contacts": 20
+      "companies": 218,
+      "attempted": 218,
+      "with_contacts": 26
     },
     "YC community directory": {
       "companies": 90,
@@ -72,14 +76,14 @@
       "with_contacts": 36
     },
     "Kalaari Capital portfolio candidate": {
-      "companies": 33,
-      "attempted": 33,
-      "with_contacts": 3
+      "companies": 39,
+      "attempted": 39,
+      "with_contacts": 4
     },
     "Together Fund portfolio candidate": {
-      "companies": 36,
-      "attempted": 36,
-      "with_contacts": 9
+      "companies": 39,
+      "attempted": 39,
+      "with_contacts": 10
     },
     "ConorsCode shared feed · employer site unresolved": {
       "companies": 4,
@@ -90,15 +94,15 @@
   "browser": {
     "enabled": true,
     "available": true,
-    "attempted": 50,
-    "rendered": 45,
+    "attempted": 38,
+    "rendered": 33,
     "failed": 5,
     "start_error": null,
     "channel": "chrome",
     "company_gains": {
-      "pages": 38,
+      "pages": 25,
       "jobs": 0,
-      "contacts": 1,
+      "contacts": 0,
       "boards": 0
     }
   }

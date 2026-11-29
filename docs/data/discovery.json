@@ -1,5 +1,5 @@
 {
-  "next_page": "https://www.peakxv.com/our-companies?e6a89e8b_page=4",
+  "next_page": "https://www.peakxv.com/our-companies",
   "profiles": {
     "https://www.peakxv.com/companies/supabase": {
       "checked_at": "2026-11-28T15:42:15.826077+00:00",
@@ -1401,46 +1401,166 @@
       "checked_at": "2026-11-29T06:13:16.857784+00:00",
       "matched": false
     },
-    "https://www.peakxv.com/companies/wildcraft": {},
-    "https://www.peakxv.com/companies/zenyum": {},
-    "https://www.peakxv.com/companies/polygon": {},
-    "https://www.peakxv.com/companies/ethereal-machines": {},
-    "https://www.peakxv.com/companies/lightmetrics": {},
-    "https://www.peakxv.com/companies/log9-materials": {},
-    "https://www.peakxv.com/companies/metastable": {},
-    "https://www.peakxv.com/companies/mindgrove": {},
-    "https://www.peakxv.com/companies/neurowyzr": {},
-    "https://www.peakxv.com/companies/newtrace": {},
-    "https://www.peakxv.com/companies/qbeast": {},
-    "https://www.peakxv.com/companies/squarex": {},
-    "https://www.peakxv.com/companies/privado": {},
-    "https://www.peakxv.com/companies/animall": {},
-    "https://www.peakxv.com/companies/atlan": {},
-    "https://www.peakxv.com/companies/auquan": {},
-    "https://www.peakxv.com/companies/bamboobox": {},
-    "https://www.peakxv.com/companies/calyx-global": {},
-    "https://www.peakxv.com/companies/clarisights": {},
-    "https://www.peakxv.com/companies/clevertap": {},
-    "https://www.peakxv.com/companies/darwinbox": {},
-    "https://www.peakxv.com/companies/enterpret": {},
-    "https://www.peakxv.com/companies/global-logic": {},
-    "https://www.peakxv.com/companies/gokwik": {},
-    "https://www.peakxv.com/companies/hevo-data": {},
-    "https://www.peakxv.com/companies/hyperbound": {},
-    "https://www.peakxv.com/companies/invideo": {},
-    "https://www.peakxv.com/companies/knowlarity": {},
-    "https://www.peakxv.com/companies/kula-ai": {},
-    "https://www.peakxv.com/companies/lambdatest": {},
-    "https://www.peakxv.com/companies/mu-sigma": {},
-    "https://www.peakxv.com/companies/pagarbook": {},
-    "https://www.peakxv.com/companies/prismforce": {},
-    "https://www.peakxv.com/companies/saas-labs": {},
-    "https://www.peakxv.com/companies/sigmoid": {},
-    "https://www.peakxv.com/companies/wati": {},
-    "https://www.peakxv.com/companies/whatfix": {},
-    "https://www.peakxv.com/companies/wobot": {},
-    "https://www.peakxv.com/companies/zuper": {},
-    "https://www.peakxv.com/companies/aspire": {},
+    "https://www.peakxv.com/companies/wildcraft": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/zenyum": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/polygon": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/ethereal-machines": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/lightmetrics": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/log9-materials": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/metastable": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/mindgrove": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/neurowyzr": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/newtrace": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/qbeast": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/squarex": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/privado": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/animall": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/atlan": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/auquan": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/bamboobox": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/calyx-global": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/clarisights": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/clevertap": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/darwinbox": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/enterpret": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/global-logic": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/gokwik": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/hevo-data": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/hyperbound": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/invideo": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/knowlarity": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/kula-ai": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/lambdatest": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/mu-sigma": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/pagarbook": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/prismforce": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/saas-labs": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/sigmoid": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/wati": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/whatfix": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/wobot": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/zuper": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/aspire": {
+      "checked_at": "2026-11-29T10:59:14.918103+00:00",
+      "matched": false
+    },
     "https://www.peakxv.com/companies/bankbazaar": {},
     "https://www.peakxv.com/companies/beam-check-out": {},
     "https://www.peakxv.com/companies/bibit": {},
@@ -1484,6 +1604,6 @@
     "https://www.peakxv.com/companies/paras": {},
     "https://www.peakxv.com/companies/prizm": {}
   },
-  "last_checked": "2026-11-29T06:13:16.857784+00:00",
+  "last_checked": "2026-11-29T10:59:14.918103+00:00",
   "profiles_checked_this_run": 40
 }

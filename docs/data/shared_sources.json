@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T06:13:16.580680+00:00",
+  "checked_at": "2026-11-29T10:59:14.468311+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
@@ -17,7 +17,7 @@
       "url": "https://github.com/elliottdehn/open-jobs",
       "license": "CC0-1.0",
       "status": "ok",
-      "new_board_leads": 1,
+      "new_board_leads": 6,
       "note": "Historical registry; each candidate board is checked live. No frozen jobs imported."
     }
   ],

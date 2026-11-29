@@ -1,9 +1,5 @@
 {
   "pending": [
-    "Spatics",
-    "The-Detail-Department",
-    "RankerStory",
-    "kodense-ai",
     "regalium-os",
     "Trustopay-Innovations-Private-Limited",
     "WyroBase",
@@ -111,7 +107,13 @@
     "tunerlabs": "2026-11-29T06:17:13.105873+00:00",
     "flybi-technologies": "2026-11-29T06:17:13.105873+00:00",
     "networth-corp": "2026-11-29T06:17:13.105873+00:00",
-    "astrallithos": "2026-11-29T06:17:13.105873+00:00"
+    "astrallithos": "2026-11-29T06:17:13.105873+00:00",
+    "zipstack": "2026-11-29T11:02:33.650806+00:00",
+    "0xpolygon": "2026-11-29T11:02:33.650806+00:00",
+    "spatics": "2026-11-29T11:02:33.650806+00:00",
+    "the-detail-department": "2026-11-29T11:02:33.650806+00:00",
+    "rankerstory": "2026-11-29T11:02:33.650806+00:00",
+    "kodense-ai": "2026-11-29T11:02:33.650806+00:00"
   },
   "finished": {},
   "query_index": 1,
@@ -165,6 +167,20 @@
       "last_seen": "2026-11-29T06:13:16.580680+00:00",
       "company": "Thesys",
       "website": "https://www.thesys.dev"
+    },
+    "0xpolygon": {
+      "login": "0xpolygon",
+      "evidence_url": "https://polygon.technology/get-access",
+      "last_seen": "2026-11-29T10:59:14.468311+00:00",
+      "company": "Polygon Labs",
+      "website": "https://www.polygon.technology"
+    },
+    "zipstack": {
+      "login": "Zipstack",
+      "evidence_url": "https://unstract.com/contact/",
+      "last_seen": "2026-11-29T10:59:14.468311+00:00",
+      "company": "Zipstack",
+      "website": "https://unstract.com"
     }
   }
 }
