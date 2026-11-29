@@ -1,5 +1,5 @@
 {
-  "next_page": "https://www.peakxv.com/our-companies",
+  "next_page": "https://www.peakxv.com/our-companies?e6a89e8b_page=4",
   "profiles": {
     "https://www.peakxv.com/companies/supabase": {
       "checked_at": "2026-11-28T15:42:15.826077+00:00",
@@ -601,46 +601,166 @@
       "checked_at": "2026-11-28T16:42:49.220822+00:00",
       "matched": false
     },
-    "https://www.peakxv.com/companies/reinforce-labs": {},
-    "https://www.peakxv.com/companies/revenuehero": {},
-    "https://www.peakxv.com/companies/riffle": {},
-    "https://www.peakxv.com/companies/rilo": {},
-    "https://www.peakxv.com/companies/ringg-ai": {},
-    "https://www.peakxv.com/companies/rork": {},
-    "https://www.peakxv.com/companies/rosella": {},
-    "https://www.peakxv.com/companies/rove-miles": {},
-    "https://www.peakxv.com/companies/salaryse": {},
-    "https://www.peakxv.com/companies/seekho": {},
-    "https://www.peakxv.com/companies/sixsense": {},
-    "https://www.peakxv.com/companies/sks-microfinance": {},
-    "https://www.peakxv.com/companies/stealth-31a49": {},
-    "https://www.peakxv.com/companies/stealth": {},
-    "https://www.peakxv.com/companies/stealth-67c15": {},
-    "https://www.peakxv.com/companies/stealth-837df": {},
-    "https://www.peakxv.com/companies/stealth-75612": {},
-    "https://www.peakxv.com/companies/stealth-102b1": {},
-    "https://www.peakxv.com/companies/suburban-diagnostics": {},
-    "https://www.peakxv.com/companies/supanote": {},
-    "https://www.peakxv.com/companies/superleap": {},
-    "https://www.peakxv.com/companies/synthiolabs": {},
-    "https://www.peakxv.com/companies/thanks-co": {},
-    "https://www.peakxv.com/companies/tpc": {},
-    "https://www.peakxv.com/companies/theta-software": {},
-    "https://www.peakxv.com/companies/tonbo": {},
-    "https://www.peakxv.com/companies/tourhero": {},
-    "https://www.peakxv.com/companies/tracxn": {},
-    "https://www.peakxv.com/companies/tribe-money": {},
-    "https://www.peakxv.com/companies/truefoundry-fka-deepl": {},
-    "https://www.peakxv.com/companies/truemeds": {},
-    "https://www.peakxv.com/companies/twid-pay": {},
-    "https://www.peakxv.com/companies/ulook": {},
-    "https://www.peakxv.com/companies/unitedlex": {},
-    "https://www.peakxv.com/companies/urban-ladder": {},
-    "https://www.peakxv.com/companies/variational": {},
-    "https://www.peakxv.com/companies/vault-wealth": {},
-    "https://www.peakxv.com/companies/via": {},
-    "https://www.peakxv.com/companies/voidzero": {},
-    "https://www.peakxv.com/companies/von": {},
+    "https://www.peakxv.com/companies/reinforce-labs": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/revenuehero": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/riffle": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/rilo": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/ringg-ai": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/rork": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/rosella": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/rove-miles": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/salaryse": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/seekho": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/sixsense": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/sks-microfinance": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/stealth-31a49": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/stealth": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/stealth-67c15": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/stealth-837df": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/stealth-75612": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/stealth-102b1": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/suburban-diagnostics": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/supanote": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/superleap": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/synthiolabs": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/thanks-co": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/tpc": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/theta-software": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/tonbo": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/tourhero": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/tracxn": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/tribe-money": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/truefoundry-fka-deepl": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/truemeds": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/twid-pay": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/ulook": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/unitedlex": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/urban-ladder": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/variational": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/vault-wealth": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/via": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/voidzero": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/von": {
+      "checked_at": "2026-11-29T05:05:55.409083+00:00",
+      "matched": false
+    },
     "https://www.peakxv.com/companies/wingit": {},
     "https://www.peakxv.com/companies/wispr-flow": {},
     "https://www.peakxv.com/companies/wizcommerce": {},
@@ -884,6 +1004,6 @@
     "https://www.peakxv.com/companies/paras": {},
     "https://www.peakxv.com/companies/prizm": {}
   },
-  "last_checked": "2026-11-28T16:42:49.220822+00:00",
+  "last_checked": "2026-11-29T05:05:55.409083+00:00",
   "profiles_checked_this_run": 40
 }

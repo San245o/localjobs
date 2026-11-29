@@ -1,15 +1,15 @@
 {
   "dataset": {
-    "offset": 500
+    "offset": 1000
   },
   "latest": {
     "dataset": {
-      "candidates": 221,
-      "new_companies": 218
+      "candidates": 201,
+      "new_companies": 196
     },
     "directories": {
       "candidates": 12,
-      "new_companies": 12
+      "new_companies": 11
     }
   },
   "directories": {
@@ -39,12 +39,30 @@
           "checked_at": "2026-11-28T16:43:17.004285+00:00",
           "matched": true
         },
-        "https://kalaari.com/portfolio/baaz-bikes": {},
-        "https://kalaari.com/portfolio/bluestone": {},
-        "https://kalaari.com/portfolio/bombay-play": {},
-        "https://kalaari.com/portfolio/bytexl": {},
-        "https://kalaari.com/portfolio/cashkaro": {},
-        "https://kalaari.com/portfolio/chara-motors": {},
+        "https://kalaari.com/portfolio/baaz-bikes": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/bluestone": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/bombay-play": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/bytexl": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/cashkaro": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/chara-motors": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": true
+        },
         "https://kalaari.com/portfolio/clean-electric": {},
         "https://kalaari.com/portfolio/convin": {},
         "https://kalaari.com/portfolio/creative-galileo": {},
@@ -133,12 +151,30 @@
           "checked_at": "2026-11-28T16:43:17.004285+00:00",
           "matched": false
         },
-        "https://www.elevationcapital.com/portfolio/aye-finance": {},
-        "https://www.elevationcapital.com/portfolio/belong": {},
-        "https://www.elevationcapital.com/portfolio/bliss-club": {},
-        "https://www.elevationcapital.com/portfolio/bookmyshow": {},
-        "https://www.elevationcapital.com/portfolio/brite": {},
-        "https://www.elevationcapital.com/portfolio/california-burrito": {},
+        "https://www.elevationcapital.com/portfolio/aye-finance": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/belong": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/bliss-club": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/bookmyshow": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/brite": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/california-burrito": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": false
+        },
         "https://www.elevationcapital.com/portfolio/cashflo": {},
         "https://www.elevationcapital.com/portfolio/chaayos": {},
         "https://www.elevationcapital.com/portfolio/citymall": {},
@@ -269,12 +305,30 @@
           "checked_at": "2026-11-28T16:43:17.004285+00:00",
           "matched": true
         },
-        "https://www.together.fund/portfolio/chaotix-ai": {},
-        "https://www.together.fund/portfolio/composio": {},
-        "https://www.together.fund/portfolio/confido": {},
-        "https://www.together.fund/portfolio/coreworks": {},
-        "https://www.together.fund/portfolio/dreamteam": {},
-        "https://www.together.fund/portfolio/emergent": {},
+        "https://www.together.fund/portfolio/chaotix-ai": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/composio": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/confido": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/coreworks": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/dreamteam": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/emergent": {
+          "checked_at": "2026-11-29T05:06:25.836406+00:00",
+          "matched": true
+        },
         "https://www.together.fund/portfolio/ergodex-labs": {},
         "https://www.together.fund/portfolio/gibran": {},
         "https://www.together.fund/portfolio/hivel": {},

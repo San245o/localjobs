@@ -120,5 +120,68 @@
         "boards": 0
       }
     }
+  },
+  {
+    "generated_at": "2026-11-29T05:05:55.129792+00:00",
+    "companies_total": 738,
+    "companies_attempted": 220,
+    "companies_reached": 113,
+    "roles_seen": 4,
+    "new_jobs": 4,
+    "reopened_jobs": 0,
+    "new_company_attempts": 220,
+    "companies_with_contacts": 53,
+    "unattempted_companies": 25,
+    "discovery_sources": {
+      "Peak XV portfolio · India candidate": {
+        "companies": 101,
+        "attempted": 92,
+        "with_contacts": 7
+      },
+      "YC community directory": {
+        "companies": 90,
+        "attempted": 90,
+        "with_contacts": 8
+      },
+      "curated": {
+        "companies": 40,
+        "attempted": 40,
+        "with_contacts": 10
+      },
+      "YC India candidate": {
+        "companies": 69,
+        "attempted": 69,
+        "with_contacts": 4
+      },
+      "Startup India dataset (community)": {
+        "companies": 414,
+        "attempted": 409,
+        "with_contacts": 22
+      },
+      "Kalaari Capital portfolio candidate": {
+        "companies": 11,
+        "attempted": 0,
+        "with_contacts": 0
+      },
+      "Together Fund portfolio candidate": {
+        "companies": 12,
+        "attempted": 12,
+        "with_contacts": 2
+      }
+    },
+    "browser": {
+      "enabled": true,
+      "available": false,
+      "attempted": 0,
+      "rendered": 0,
+      "failed": 0,
+      "start_error": "BrowserType.launch: Target page, context or browser has been closed\nBrowser logs:\nChromium sandboxing failed!\n================================\nTo avoid the sandboxing issue, do eit",
+      "company_gains": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      }
+    }
   }
 ]

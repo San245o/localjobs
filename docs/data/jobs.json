@@ -1,7 +1,113 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T16:42:48.925821+00:00",
+  "generated_at": "2026-11-29T05:05:55.129792+00:00",
   "jobs": [
+    {
+      "id": "a5536c7bba3b87237ba8",
+      "company_id": "ab4a0b88ab20cb86e8cc",
+      "company": "VARISTOR TECHNOLOGIES PRIVATE LIMITED",
+      "title": "Digital Marketing Intern",
+      "location": "Bengaluru",
+      "level": "Internship",
+      "url": "https://www.varistor.in/jobs/digital-marketing-intern/",
+      "source": "website",
+      "posted_at": null,
+      "employment_type": "",
+      "excerpt": "Digital Marketing Intern Kickstart Your Career in Bangalore Apply Now",
+      "emails": [
+        {
+          "address": "hr@varistor.in",
+          "source_url": "https://www.varistor.in/jobs/digital-marketing-intern/",
+          "evidence": "Apply Now by sending your resume and a brief cover letter to hr@varistor.in with the subject line: “Application for Digital Marketing Intern – Varistor Technologies”.",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:05:55.129792+00:00",
+          "first_seen": "2026-11-29T05:05:55.129792+00:00"
+        }
+      ],
+      "status": "open",
+      "review_required": true,
+      "first_seen": "2026-11-29T05:05:55.129792+00:00",
+      "last_seen": "2026-11-29T05:05:55.129792+00:00",
+      "last_checked": "2026-11-29T05:05:55.129792+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "9cf5ee6a91e2629f8715",
+      "company_id": "5b4870137a2551a267cf",
+      "company": "QUTRIX SOLUTION PRIVATE LIMITED",
+      "title": "Internship & Career Launchpad",
+      "location": "Bengaluru",
+      "level": "Internship",
+      "url": "https://qutrix.io/internship-career-launchpad/",
+      "source": "website",
+      "posted_at": null,
+      "employment_type": "",
+      "excerpt": "Why Qutrix? Platforms OpsMetry: Smarter Engineering Ops StaffAtom: Transform Workforce Ops TAOPS: Comprehensive TA Solution Expertise Industry Expertise Programming Expertise UI/UX Designing Studio Content Management Portfolio Hosting & Domain Services Global Capability Centers Talent Engagement No-Profit Services Insights Articles Newsroom Knowledge Base Social Media Company Postings Founder Postings Company Case Studies Explore Career Partner Program Contact Us Site Login Academia Online Compiler Career Launchpad Validate Certificates Pricing Why Qutrix? Platforms OpsMetry: Smarter Engineering Ops StaffAtom: Transform Workforce Ops TAOPS: Comprehensive TA Solution Expertise Industry Expertise Programming Expertise UI/UX Designing Studio Content Management Portfolio Hosting & Domain Servi",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "first_seen": "2026-11-29T05:05:55.129792+00:00",
+      "last_seen": "2026-11-29T05:05:55.129792+00:00",
+      "last_checked": "2026-11-29T05:05:55.129792+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "95faf566b8349e336205",
+      "company_id": "ab4a0b88ab20cb86e8cc",
+      "company": "VARISTOR TECHNOLOGIES PRIVATE LIMITED",
+      "title": "Internship Details:",
+      "location": "Bengaluru",
+      "level": "Internship",
+      "url": "https://www.varistor.in/jobs/digital-marketing-intern/",
+      "source": "website",
+      "posted_at": null,
+      "employment_type": "",
+      "excerpt": "Join Our Team as a Digital Marketing Intern Are you a creative and ambitious individual looking to kickstart your career in digital marketing? At Varistor Technologies Pvt Ltd , we offer you the perfect opportunity to grow and learn in a dynamic, fast-paced environment. About Us Varistor Technologies Pvt Ltd is an Indian conglomerate headquartered in Bangalore, Karnataka, specializing in e-commerce, retail, manufacturing, education, and technology . Since our inception in 2016, under the visionary leadership of Mr. Subham Charan , we have been committed to delivering value to society through innovative products and services. Our mission is to provide a stress-free buying experience with superior services and products , all while catering to the unique needs of our customers. Backed by a co",
+      "emails": [
+        {
+          "address": "hr@varistor.in",
+          "source_url": "https://www.varistor.in/jobs/digital-marketing-intern/",
+          "evidence": "Apply Now by sending your resume and a brief cover letter to hr@varistor.in with the subject line: “Application for Digital Marketing Intern – Varistor Technologies”.",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:05:55.129792+00:00",
+          "first_seen": "2026-11-29T05:05:55.129792+00:00"
+        }
+      ],
+      "status": "open",
+      "review_required": true,
+      "first_seen": "2026-11-29T05:05:55.129792+00:00",
+      "last_seen": "2026-11-29T05:05:55.129792+00:00",
+      "last_checked": "2026-11-29T05:05:55.129792+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "63f809458c10476716d7",
+      "company_id": "c3b22b51ed2ea655e088",
+      "company": "Composio",
+      "title": "Product  Ops Intern",
+      "location": "Bangalore; ",
+      "level": "Internship",
+      "url": "https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff",
+      "source": "ashby:composio",
+      "posted_at": "2026-10-30T10:20:45.898+00:00",
+      "employment_type": "",
+      "excerpt": "Who are we? At Composio, we are building infrastructure that allows agents to communicate with the tools you use for work including Github, Gmail, Notion, Salesforce, etc. We are a small team of engineers wrangling problems from context to search, that help us provide the most capable bridge between your agents and your tools. We raised a $25M Series A from Lightspeed with some incredible angels like Guillermo Rauch (CEO of Vercel), Dharmesh Shah (CTO of Hubspot), Gokul Rajaram. Beginning of this year we 3x our ARR, our customer range from your friends in the YC batch to Wabi, Glean, Zoom and many more. What will you do? Building Agents Write down the manual playbook as you run it, then work out what a person should never have to touch again Build AI agents that watch inboxes, send the fol",
+      "emails": [
+        {
+          "address": "hiring@composio.dev",
+          "source_url": "https://jobs.ashbyhq.com/composio/2c05146b-f700-4e08-ab32-82289c09fa21",
+          "evidence": "Email hiring@composio.dev with your resume and a short note on a product decision you owned that a customer disagreed with.",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:05:55.129792+00:00",
+          "first_seen": "2026-11-29T05:05:55.129792+00:00"
+        }
+      ],
+      "status": "open",
+      "first_seen": "2026-11-29T05:05:55.129792+00:00",
+      "last_seen": "2026-11-29T05:05:55.129792+00:00",
+      "last_checked": "2026-11-29T05:05:55.129792+00:00",
+      "missing_checks": 0
+    },
     {
       "id": "b6d0d7460dbc2f840150",
       "company_id": "7ab45caec47e0d50c626",
@@ -1282,9 +1388,10 @@
     }
   ],
   "latest_new_ids": [
-    "1537830d368fde3eb0ef",
-    "848a6d86cce18e3243e5",
-    "b6d0d7460dbc2f840150"
+    "9cf5ee6a91e2629f8715",
+    "a5536c7bba3b87237ba8",
+    "95faf566b8349e336205",
+    "63f809458c10476716d7"
   ],
   "latest_reopened_ids": []
 }
