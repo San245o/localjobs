@@ -1,11 +1,11 @@
 {
   "dataset": {
-    "offset": 1500
+    "offset": 2000
   },
   "latest": {
     "dataset": {
-      "candidates": 0,
-      "new_companies": 0
+      "candidates": 165,
+      "new_companies": 164
     },
     "directories": {
       "candidates": 12,
@@ -135,12 +135,30 @@
           "checked_at": "2026-11-29T06:05:33.655564+00:00",
           "matched": true
         },
-        "https://kalaari.com/portfolio/hiver": {},
-        "https://kalaari.com/portfolio/hyperbots": {},
-        "https://kalaari.com/portfolio/industrybuying": {},
-        "https://kalaari.com/portfolio/jb-air": {},
-        "https://kalaari.com/portfolio/jumbotail": {},
-        "https://kalaari.com/portfolio/kindlife": {},
+        "https://kalaari.com/portfolio/hiver": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/hyperbots": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/industrybuying": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/jb-air": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/jumbotail": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/kindlife": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": true
+        },
         "https://kalaari.com/portfolio/lxme": {},
         "https://kalaari.com/portfolio/magzter": {},
         "https://kalaari.com/portfolio/matters-ai": {},
@@ -301,12 +319,30 @@
           "checked_at": "2026-11-29T06:05:33.655564+00:00",
           "matched": false
         },
-        "https://www.elevationcapital.com/portfolio/flecks-labs": {},
-        "https://www.elevationcapital.com/portfolio/flobiz": {},
-        "https://www.elevationcapital.com/portfolio/freeup": {},
-        "https://www.elevationcapital.com/portfolio/frnd": {},
-        "https://www.elevationcapital.com/portfolio/gale": {},
-        "https://www.elevationcapital.com/portfolio/general-autonomy": {},
+        "https://www.elevationcapital.com/portfolio/flecks-labs": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/flobiz": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/freeup": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/frnd": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/gale": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/general-autonomy": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": false
+        },
         "https://www.elevationcapital.com/portfolio/goodera": {},
         "https://www.elevationcapital.com/portfolio/greylabs-ai": {},
         "https://www.elevationcapital.com/portfolio/haber-water": {},
@@ -509,12 +545,30 @@
           "checked_at": "2026-11-29T06:05:33.655564+00:00",
           "matched": true
         },
-        "https://www.together.fund/portfolio/securden": {},
-        "https://www.together.fund/portfolio/sentra": {},
-        "https://www.together.fund/portfolio/spendflo": {},
-        "https://www.together.fund/portfolio/spry-therapeutics": {},
-        "https://www.together.fund/portfolio/thesys": {},
-        "https://www.together.fund/portfolio/togai": {},
+        "https://www.together.fund/portfolio/securden": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/sentra": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/spendflo": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/spry-therapeutics": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/thesys": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/togai": {
+          "checked_at": "2026-11-29T06:13:46.041543+00:00",
+          "matched": true
+        },
         "https://www.together.fund/portfolio/ui-flow": {},
         "https://www.together.fund/portfolio/wispr-flow": {},
         "https://www.together.fund/portfolio/zipstack": {},

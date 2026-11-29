@@ -1,8 +1,5 @@
 {
   "pending": [
-    "flybi-technologies",
-    "Networth-Corp",
-    "AstralLithos",
     "Spatics",
     "The-Detail-Department",
     "RankerStory",
@@ -108,7 +105,13 @@
     "practo": "2026-11-29T06:09:30.846594+00:00",
     "parseablehq": "2026-11-29T06:09:30.846594+00:00",
     "goodmorrowtech": "2026-11-29T06:09:30.846594+00:00",
-    "app-flybi-space": "2026-11-29T06:09:30.846594+00:00"
+    "app-flybi-space": "2026-11-29T06:09:30.846594+00:00",
+    "thesysdev": "2026-11-29T06:17:13.105873+00:00",
+    "dynamis-labs": "2026-11-29T06:17:13.105873+00:00",
+    "tunerlabs": "2026-11-29T06:17:13.105873+00:00",
+    "flybi-technologies": "2026-11-29T06:17:13.105873+00:00",
+    "networth-corp": "2026-11-29T06:17:13.105873+00:00",
+    "astrallithos": "2026-11-29T06:17:13.105873+00:00"
   },
   "finished": {},
   "query_index": 1,
@@ -141,6 +144,27 @@
       "last_seen": "2026-11-29T06:04:50.454363+00:00",
       "company": "Scalekit",
       "website": "https://www.scalekit.com"
+    },
+    "tunerlabs": {
+      "login": "tunerlabs",
+      "evidence_url": "https://www.tunerlabs.com/contact-us",
+      "last_seen": "2026-11-29T06:13:16.580680+00:00",
+      "company": "TUNERLABS CONSULTING PRIVATE LIMITED",
+      "website": "https://www.tunerlabs.com"
+    },
+    "dynamis-labs": {
+      "login": "Dynamis-Labs",
+      "evidence_url": "https://www.sentra.app/tour?via=home-b-window",
+      "last_seen": "2026-11-29T06:13:16.580680+00:00",
+      "company": "Sentra",
+      "website": "https://www.sentra.app"
+    },
+    "thesysdev": {
+      "login": "thesysdev",
+      "evidence_url": "https://www.thesys.dev",
+      "last_seen": "2026-11-29T06:13:16.580680+00:00",
+      "company": "Thesys",
+      "website": "https://www.thesys.dev"
     }
   }
 }

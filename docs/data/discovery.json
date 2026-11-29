@@ -1,5 +1,5 @@
 {
-  "next_page": "https://www.peakxv.com/our-companies",
+  "next_page": "https://www.peakxv.com/our-companies?e6a89e8b_page=4",
   "profiles": {
     "https://www.peakxv.com/companies/supabase": {
       "checked_at": "2026-11-28T15:42:15.826077+00:00",
@@ -1241,46 +1241,166 @@
       "checked_at": "2026-11-29T06:04:50.707064+00:00",
       "matched": false
     },
-    "https://www.peakxv.com/companies/tinvio": {},
-    "https://www.peakxv.com/companies/unravel-carbon": {},
-    "https://www.peakxv.com/companies/ai-rudder": {},
-    "https://www.peakxv.com/companies/attentive-ai": {},
-    "https://www.peakxv.com/companies/marqvision": {},
-    "https://www.peakxv.com/companies/1mg": {},
-    "https://www.peakxv.com/companies/absolute-foods": {},
-    "https://www.peakxv.com/companies/adplist": {},
-    "https://www.peakxv.com/companies/aukera": {},
-    "https://www.peakxv.com/companies/beautyhaul": {},
-    "https://www.peakxv.com/companies/bobobox": {},
-    "https://www.peakxv.com/companies/colearn": {},
-    "https://www.peakxv.com/companies/diri-care": {},
-    "https://www.peakxv.com/companies/drinkprime": {},
-    "https://www.peakxv.com/companies/elivaas": {},
-    "https://www.peakxv.com/companies/fittr": {},
-    "https://www.peakxv.com/companies/hector-beverages": {},
-    "https://www.peakxv.com/companies/homelane": {},
-    "https://www.peakxv.com/companies/kast": {},
-    "https://www.peakxv.com/companies/lemonilo": {},
-    "https://www.peakxv.com/companies/masterchow": {},
-    "https://www.peakxv.com/companies/meragi": {},
-    "https://www.peakxv.com/companies/mokobara": {},
-    "https://www.peakxv.com/companies/nathabit": {},
-    "https://www.peakxv.com/companies/olacabs": {},
-    "https://www.peakxv.com/companies/park": {},
-    "https://www.peakxv.com/companies/hyuga-life": {},
-    "https://www.peakxv.com/companies/rukita": {},
-    "https://www.peakxv.com/companies/scaler-academy": {},
-    "https://www.peakxv.com/companies/shajgoj": {},
-    "https://www.peakxv.com/companies/sigiq": {},
-    "https://www.peakxv.com/companies/sri-mandir-appsforbharat": {},
-    "https://www.peakxv.com/companies/stanza-living": {},
-    "https://www.peakxv.com/companies/sweet-karam-coffee": {},
-    "https://www.peakxv.com/companies/tentang-anak": {},
-    "https://www.peakxv.com/companies/the-whole-truth": {},
-    "https://www.peakxv.com/companies/unacademy": {},
-    "https://www.peakxv.com/companies/vaaree": {},
-    "https://www.peakxv.com/companies/veera-health": {},
-    "https://www.peakxv.com/companies/virtual-internships": {},
+    "https://www.peakxv.com/companies/tinvio": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/unravel-carbon": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/ai-rudder": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/attentive-ai": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/marqvision": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/1mg": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/absolute-foods": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/adplist": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/aukera": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/beautyhaul": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/bobobox": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/colearn": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/diri-care": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/drinkprime": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/elivaas": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/fittr": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/hector-beverages": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/homelane": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/kast": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/lemonilo": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/masterchow": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/meragi": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/mokobara": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/nathabit": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/olacabs": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/park": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/hyuga-life": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/rukita": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/scaler-academy": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/shajgoj": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/sigiq": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/sri-mandir-appsforbharat": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/stanza-living": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/sweet-karam-coffee": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/tentang-anak": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/the-whole-truth": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/unacademy": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/vaaree": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/veera-health": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/virtual-internships": {
+      "checked_at": "2026-11-29T06:13:16.857784+00:00",
+      "matched": false
+    },
     "https://www.peakxv.com/companies/wildcraft": {},
     "https://www.peakxv.com/companies/zenyum": {},
     "https://www.peakxv.com/companies/polygon": {},
@@ -1364,6 +1484,6 @@
     "https://www.peakxv.com/companies/paras": {},
     "https://www.peakxv.com/companies/prizm": {}
   },
-  "last_checked": "2026-11-29T06:04:50.707064+00:00",
+  "last_checked": "2026-11-29T06:13:16.857784+00:00",
   "profiles_checked_this_run": 40
 }

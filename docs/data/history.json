@@ -435,5 +435,99 @@
         "boards": 0
       }
     }
+  },
+  {
+    "generated_at": "2026-11-29T06:13:16.580680+00:00",
+    "companies_total": 1140,
+    "companies_attempted": 196,
+    "companies_reached": 108,
+    "roles_seen": 22,
+    "new_jobs": 6,
+    "reopened_jobs": 0,
+    "new_company_attempts": 196,
+    "shared_sources": {
+      "checked_at": "2026-11-29T06:13:16.580680+00:00",
+      "sources": [
+        {
+          "name": "ConorsCode/open-jobs-data",
+          "url": "https://github.com/ConorsCode/open-jobs-data",
+          "license": "MIT",
+          "status": "ok",
+          "snapshot_at": "2026-11-28T14:50:28.364Z",
+          "rows_scanned": 37654,
+          "accepted": 16,
+          "stale_local_rows": 0,
+          "malformed_local_rows": 0
+        },
+        {
+          "name": "elliottdehn/open-jobs board registry",
+          "url": "https://github.com/elliottdehn/open-jobs",
+          "license": "CC0-1.0",
+          "status": "ok",
+          "new_board_leads": 1,
+          "note": "Historical registry; each candidate board is checked live. No frozen jobs imported."
+        }
+      ],
+      "errors": []
+    },
+    "companies_with_contacts": 90,
+    "unattempted_companies": 0,
+    "discovery_sources": {
+      "Peak XV portfolio · India candidate": {
+        "companies": 191,
+        "attempted": 191,
+        "with_contacts": 20
+      },
+      "YC community directory": {
+        "companies": 90,
+        "attempted": 90,
+        "with_contacts": 8
+      },
+      "curated": {
+        "companies": 40,
+        "attempted": 40,
+        "with_contacts": 10
+      },
+      "YC India candidate": {
+        "companies": 69,
+        "attempted": 69,
+        "with_contacts": 4
+      },
+      "Startup India dataset (community)": {
+        "companies": 676,
+        "attempted": 676,
+        "with_contacts": 36
+      },
+      "Kalaari Capital portfolio candidate": {
+        "companies": 33,
+        "attempted": 33,
+        "with_contacts": 3
+      },
+      "Together Fund portfolio candidate": {
+        "companies": 36,
+        "attempted": 36,
+        "with_contacts": 9
+      },
+      "ConorsCode shared feed · employer site unresolved": {
+        "companies": 4,
+        "attempted": 0,
+        "with_contacts": 0
+      }
+    },
+    "browser": {
+      "enabled": true,
+      "available": true,
+      "attempted": 50,
+      "rendered": 45,
+      "failed": 5,
+      "start_error": null,
+      "channel": "chrome",
+      "company_gains": {
+        "pages": 38,
+        "jobs": 0,
+        "contacts": 1,
+        "boards": 0
+      }
+    }
   }
 ]
