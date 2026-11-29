@@ -2,7 +2,7 @@
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const KEY = 'localjobs.progress.v1';
-let jobs = [], companies = [], health = {}, progress = {}, view = 'all', filters = new Set(['open']), limit = 30;
+let jobs = [], companies = [], health = {}, progress = {}, view = 'all', filters = new Set(['open','recent']), limit = 30;
 let filtered = [], storageOK = true;
 let oss = {repositories:[],errors:[]};
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -12,8 +12,9 @@ const today = () => new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Kolkata',ye
 const dayOf = value => value ? new Intl.DateTimeFormat('en-CA', {timeZone:'Asia/Kolkata',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(value)) : '';
 const date = value => {if(!value || !Number.isFinite(Date.parse(value))) return 'Not supplied';return new Intl.DateTimeFormat('en-IN',{day:'numeric',month:'short',year:'numeric',timeZone:'Asia/Kolkata'}).format(new Date(value));};
 const age = value => value ? (Date.now()-Date.parse(value))/86400000 : Infinity;
-const fresh = j => dayOf(j.first_seen) === today();
-const stale = j => age(j.last_seen)>7;
+const recentPosting = j => Number.isFinite(Date.parse(j.posted_at)) && age(j.posted_at)>=0 && age(j.posted_at)<=7;
+const fresh = j => recentPosting(j) && dayOf(j.posted_at) === today();
+const stale = j => j.verification==='community snapshot' ? age(j.upstream_source?.observed_at)>3 : age(j.last_seen)>7;
 const available = j => j.status === 'open' && !stale(j);
 const validEmail = s => /^[A-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i.test(s);
 const emailLink = (email, title='') => validEmail(email) ? `mailto:${encodeURIComponent(email)}?subject=${encodeURIComponent(title ? title + ' — application' : 'Job application')}` : '#';
@@ -38,7 +39,7 @@ function contactRows(){return companies.filter(c=>!c.excluded).flatMap(c=>(c.ema
 function counts(){
   const newCount=jobs.filter(j=>fresh(j)&&available(j)).length;
   const appliedCount=Object.values(progress).filter(p=>p.applied).length;
-  $('#stat-open').textContent=jobs.filter(available).length;
+  $('#stat-open').textContent=jobs.filter(j=>available(j)&&recentPosting(j)).length;
   $('#stat-new').textContent=newCount;
   $('#stat-emails').textContent=new Set(contactRows().map(e=>e.address)).size;
   $('#stat-applied').textContent=appliedCount;
@@ -56,6 +57,7 @@ function filteredJobs(){
     if(view==='saved'&&!p.saved)return false;
     if(view==='applied'&&!p.applied)return false;
     if(filters.has('open')&&!filters.has('archive')&&!['applied','saved'].includes(view)&&!available(j))return false;
+    if(filters.has('recent')&&!['applied','saved'].includes(view)&&!recentPosting(j))return false;
     if(filters.has('week')&&age(j.first_seen)>7)return false;
     if(filters.has('email')&&!(j.emails||[]).length)return false;
     if(filters.has('tech')&&!/engineer|developer|software|data|machine learning|ai\b|qa\b|design|product|security|devops|research/i.test(j.title))return false;
@@ -67,13 +69,14 @@ function filteredJobs(){
 function jobCard(j,index){
   const p=progress[j.id]||{}, palette=colors[j.company.charCodeAt(0)%colors.length];
   const tags=[`<span class="tag">${esc(j.level)}</span>`];
+  if(j.upstream_source)tags.push(`<span class="tag review">${j.verification==='community snapshot'?'Community feed · check requirements':j.verification==='community board lead'?'Registry board · check employer':'Community discovery'}</span>`);
   if(j.emails?.length) tags.push('<span class="tag email">＠ Hiring email</span>');
   if(j.review_required)tags.push('<span class="tag review">Confirm on career page</span>');
   if(j.status==='closed')tags.push(`<span class="tag closed">${j.exclusion_reason?'Source excluded':'Archived'}</span>`);
   else if(stale(j))tags.push('<span class="tag review">Not recently seen</span>');
   const due=p.applied&&p.appliedDate&&!p.followedUp&&age(p.appliedDate+'T00:00:00+05:30')>=7;
   if(due) tags.push('<span class="tag review">Follow-up due</span>');
-  return `<article class="job"><div class="company-mark" style="background:${palette[0]};color:${palette[1]}">${esc(initials(j.company))}</div><div class="job-main"><h3 class="job-title"><button class="title-button" data-detail="${j.id}">${esc(j.title)}</button>${fresh(j)?'<span class="tag fresh">NEW TODAY</span>':''}</h3><div class="job-meta"><span class="company-name">${esc(j.company)}</span><span class="separator">·</span><span>${esc(j.location.length>90?'Bengaluru · see details':j.location)}</span><span class="separator">·</span><span>${j.source==='website'?'Company careers':esc(j.source.split(':')[0])}</span></div><div class="tags">${tags.join('')}</div><div class="job-date">Found ${date(j.first_seen)}${j.posted_at?' · Posted '+date(j.posted_at):''} · Last seen ${date(j.last_seen)}</div></div><div class="job-actions"><button class="icon-button save ${p.saved?'is-saved':''}" data-save="${j.id}" aria-label="${p.saved?'Unsave':'Save'} ${esc(j.title)}" aria-pressed="${!!p.saved}">${p.saved?'◆':'◇'}</button><div><a class="button secondary" ${external(j.url)}>View role ↗</a><label class="applied-control"><input type="checkbox" data-applied="${j.id}" ${p.applied?'checked':''}>Applied</label></div></div></article>`;
+  return `<article class="job"><div class="company-mark" style="background:${palette[0]};color:${palette[1]}">${esc(initials(j.company))}</div><div class="job-main"><h3 class="job-title"><button class="title-button" data-detail="${j.id}">${esc(j.title)}</button>${fresh(j)?'<span class="tag fresh">POSTED TODAY</span>':''}</h3><div class="job-meta"><span class="company-name">${esc(j.company)}</span><span class="separator">·</span><span>${esc(j.location.length>90?'Bengaluru · see details':j.location)}</span><span class="separator">·</span><span>${j.source==='website'?'Company careers':esc(j.source.split(':')[0])}</span></div><div class="tags">${tags.join('')}</div><div class="job-date">Found ${date(j.first_seen)}${j.posted_at?' · Posted '+date(j.posted_at):''}${j.verification==='community snapshot'?' · Source checked '+date(j.upstream_source?.observed_at):''} · Last seen ${date(j.last_seen)}</div></div><div class="job-actions"><button class="icon-button save ${p.saved?'is-saved':''}" data-save="${j.id}" aria-label="${p.saved?'Unsave':'Save'} ${esc(j.title)}" aria-pressed="${!!p.saved}">${p.saved?'◆':'◇'}</button><div><a class="button secondary" ${external(j.url)}>View role ↗</a><label class="applied-control"><input type="checkbox" data-applied="${j.id}" ${p.applied?'checked':''}>Applied</label></div></div></article>`;
 }
 function ossRows(){
   const query=$('#search').value.toLowerCase().trim().split(/\s+/).filter(Boolean), language=$('#oss-language').value, kind=$('#oss-kind').value, location=$('#oss-location').value;
@@ -107,7 +110,7 @@ function renderOSS(){
 
 function render(){
   counts();
-  const titles={all:['Find your next opportunity','A growing list. A fresh start every day.'],new:['A fresh set of possibilities','First discovered today, in India time. Posting dates may be earlier.'],saved:['Worth a closer look','Your shortlist, ready when you are.'],applied:['Every application is a step forward','Your application history, including archived opportunities.'],contacts:['A more direct connection','Company-published hiring contacts. Check evidence and follow the employer’s instructions.'],oss:['Build in the open','Discover active engineering organizations, licensed repositories and unassigned contribution leads.'],sources:['Know where it comes from','Discovery coverage, successful checks, and sources that need attention.']};
+  const titles={all:['Find your next opportunity','Defaults to employer-posted in the last 7 days. Turn off that filter to browse older or undated roles.'],new:['Posted by employers today','Employer posting date is today in India time. Discovery date is shown separately.'],saved:['Worth a closer look','Your shortlist, ready when you are.'],applied:['Every application is a step forward','Your application history, including archived opportunities.'],contacts:['A more direct connection','Company-published hiring contacts. Check evidence and follow the employer’s instructions.'],oss:['Build in the open','Discover active engineering organizations, licensed repositories and unassigned contribution leads.'],sources:['Know where it comes from','Discovery coverage, successful checks, and sources that need attention.']};
   $('#view-title').textContent=titles[view][0];$('#view-subtitle').textContent=titles[view][1];$('#breadcrumb-view').textContent=view==='all'?'Opportunities':view[0].toUpperCase()+view.slice(1);
   $$('.nav-item').forEach(b=>{b.classList.toggle('active',b.dataset.view===view);b.setAttribute('aria-current',b.dataset.view===view?'page':'false');});
   $$('.chip').forEach(b=>{b.classList.toggle('active',filters.has(b.dataset.filter));b.setAttribute('aria-pressed',filters.has(b.dataset.filter));});
@@ -124,17 +127,21 @@ function render(){
     const rows=companies.filter(c=>`${c.name} ${c.website} ${c.crawl_status}`.toLowerCase().includes(query)).sort((a,b)=>a.name.localeCompare(b.name));
     $('#result-count').textContent=`${rows.length} companies in discovery`;
     $('#list').innerHTML=`<div class="health-summary"><strong>Scheduled for 8:17 AM, 2:17 PM and 8:17 PM IST.</strong> GitHub may delay a scheduled run.<br>Latest attempt: ${date(health.generated_at)} · ${health.companies_reached||0}/${health.companies_attempted||0} companies reached · ${health.new_jobs||0} newly discovered roles.<br>Discovery: curated company sites + YC community directory${health.discovery?.peakxv?' + Peak XV portfolio':''}${health.discovery?.brave?' + Brave search':''}. <a href="https://github.com/San245o/localjobs/actions" target="_blank" rel="noopener noreferrer">View Actions runs ↗</a>${(health.errors||[]).map(e=>`<p>${esc(e.source)}: ${esc(e.error)}</p>`).join('')}</div>`+rows.map(c=>`<div class="health-row"><div><strong><a ${external(c.website)}>${esc(c.name)}</a></strong><small>${esc(c.discovery_source)} · Last success ${date(c.last_success)}</small></div><span class="health-status ${esc(c.crawl_status||'failed')}">${esc(c.crawl_status||'queued')}</span><div class="health-errors">${c.pages_checked||0} pages · ${(c.boards||[]).length} supported boards · ${(c.emails||[]).length} contacts${(c.errors||[]).slice(0,2).map(e=>`<div>${esc(e.error)}</div>`).join('')}</div></div>`).join('');
+    if(health.shared_sources){
+      const shared=health.shared_sources;
+      $('#list').insertAdjacentHTML('afterbegin','<div class="health-summary"><strong>Shared open-data sources</strong><br>'+(shared.sources||[]).map(s=>'<a '+external(s.url)+'>'+esc(s.name)+'</a> · '+esc(s.license)+' · '+esc(s.status)+(s.snapshot_at?' · Snapshot '+date(s.snapshot_at):'')+(s.accepted!==undefined?' · '+Number(s.accepted)+' matching roles':'')+(s.new_board_leads!==undefined?' · '+Number(s.new_board_leads)+' new board leads':'')+(s.note?'<br>'+esc(s.note):'')).join('<br>')+'</div>');
+    }
     filtered=rows;
   }else{
     filtered=filteredJobs();$('#result-count').textContent=`${filtered.length} opportunities`;
-    $('#list').innerHTML=filtered.length?filtered.slice(0,limit).map(jobCard).join(''):`<div class="empty"><strong>${view==='new'?'Nothing newly discovered today.':view==='applied'?'Your first step starts here.':'No matches just yet.'}</strong>${view==='applied'?'Tick “Applied” on a role to track it here.':'Try fewer filters or return after the next refresh.'}</div>`;
+    $('#list').innerHTML=filtered.length?filtered.slice(0,limit).map(jobCard).join(''):`<div class="empty"><strong>${view==='new'?'No employer-dated openings posted today yet.':view==='applied'?'Your first step starts here.':'No matches just yet.'}</strong>${view==='applied'?'Tick “Applied” on a role to track it here.':'Try fewer filters or return after the next refresh.'}</div>`;
     $('#load-more').hidden=filtered.length<=limit;
   }
 }
 function detail(id){
   const j=jobs.find(j=>j.id===id);if(!j)return;
   const p=progress[id]||{};
-  $('#detail-body').innerHTML=`<div class="dialog-content"><div class="eyebrow">${esc(j.company)} · ${esc(j.level)}</div><h2>${esc(j.title)}</h2><p>${esc(j.location)}<br>Discovered ${date(j.first_seen)} · Employer posted ${date(j.posted_at)}</p>${j.review_required?'<div class="notice">Matched on a company career page. Confirm the requirements and availability before applying.</div>':''}<div class="excerpt">${esc(j.excerpt||'Read the full role on the company’s hiring page.')}</div><div class="detail-actions"><a class="button primary" ${external(j.url)}>Open application page ↗</a><button class="button secondary" data-save="${id}">${p.saved?'Unsave role':'Save role'}</button></div><h3>Company-published contacts</h3>${j.emails?.length?j.emails.map(e=>`<div class="evidence"><strong>${esc(e.address)}</strong><p>${esc(e.evidence)}</p><a ${external(e.source_url)}>Source evidence ↗</a> · <a href="${esc(emailLink(e.address,j.title))}">Draft an email</a><p>Last verified ${date(e.last_verified)}. This may be a company-wide contact; follow the role’s instructions.</p></div>`).join(''):'<p>No application email verified. Use the official application page.</p>'}<h3>Your application</h3><label class="applied-control" style="justify-content:flex-start"><input id="detail-applied" type="checkbox" ${p.applied?'checked':''}> I’ve applied for this role</label><label class="field">Application date<input id="application-date" type="date" value="${esc(p.appliedDate||'')}" max="${today()}"></label><label class="field">Private notes<textarea id="notes" placeholder="Resume version, who you spoke to, next steps…">${esc(p.notes||'')}</textarea></label><label class="applied-control" style="justify-content:flex-start"><input id="followed-up" type="checkbox" ${p.followedUp?'checked':''}> I’ve sent my one follow-up</label><p class="followup">If appropriate, follow up once after a week. Your notes and application status stay in this browser.</p><button id="save-progress" class="button primary">Save progress</button></div>`;
+  $('#detail-body').innerHTML=`<div class="dialog-content"><div class="eyebrow">${esc(j.company)} · ${esc(j.level)}</div><h2>${esc(j.title)}</h2><p>${esc(j.location)}<br>Discovered ${date(j.first_seen)} · Employer posted ${date(j.posted_at)}</p>${j.review_required?'<div class="notice">Matched on a company career page. Confirm the requirements and availability before applying.</div>':''}<div class="excerpt">${esc(j.excerpt||'Read the full role on the company’s hiring page.')}</div><div class="detail-actions"><a class="button primary" ${external(j.url)}>Open application page ↗</a><button class="button secondary" data-save="${id}">${p.saved?'Unsave role':'Save role'}</button></div>${j.upstream_source?`<div class="evidence"><strong>Discovered through ${esc(j.upstream_source.name)}</strong><p>${j.verification==='community snapshot'?'Community snapshot; requirements and current availability need employer confirmation. Source observation: '+date(j.upstream_source.observed_at):esc(j.upstream_source.note||'Original discovery attribution retained; see current source label.')}</p><a ${external(j.upstream_source.url)}>Dataset source and attribution ↗</a> · ${esc(j.upstream_source.license)}</div>`:''}<h3>Company-published contacts</h3>${j.emails?.length?j.emails.map(e=>`<div class="evidence"><strong>${esc(e.address)}</strong><p>${esc(e.evidence)}</p><a ${external(e.source_url)}>Source evidence ↗</a> · <a href="${esc(emailLink(e.address,j.title))}">Draft an email</a><p>Last verified ${date(e.last_verified)}. This may be a company-wide contact; follow the role’s instructions.</p></div>`).join(''):'<p>No application email verified. Use the official application page.</p>'}<h3>Your application</h3><label class="applied-control" style="justify-content:flex-start"><input id="detail-applied" type="checkbox" ${p.applied?'checked':''}> I’ve applied for this role</label><label class="field">Application date<input id="application-date" type="date" value="${esc(p.appliedDate||'')}" max="${today()}"></label><label class="field">Private notes<textarea id="notes" placeholder="Resume version, who you spoke to, next steps…">${esc(p.notes||'')}</textarea></label><label class="applied-control" style="justify-content:flex-start"><input id="followed-up" type="checkbox" ${p.followedUp?'checked':''}> I’ve sent my one follow-up</label><p class="followup">If appropriate, follow up once after a week. Your notes and application status stay in this browser.</p><button id="save-progress" class="button primary">Save progress</button></div>`;
   $('#save-progress').onclick=()=>{const applied=$('#detail-applied').checked;updateProgress(id,{applied,appliedDate:applied?($('#application-date').value||today()):'',notes:$('#notes').value,followedUp:$('#followed-up').checked});$('#detail').close();toast('Your progress is saved.');};
   $('#detail').showModal();
 }

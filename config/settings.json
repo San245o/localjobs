@@ -4,6 +4,8 @@
     "bangalore"
   ],
   "max_companies_per_run": 220,
+  "shared_sources": true,
+  "shared_feed_max_age_hours": 72,
   "max_pages_per_company": 11,
   "workers": 8,
   "timeout_seconds": 15,

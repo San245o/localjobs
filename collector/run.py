@@ -25,6 +25,7 @@ from .portfolio import discover_portfolio
 from .bulk import discover_dataset, discover_directories, import_csv, select_companies
 from .site_discovery import page_links, priority, sitemap_links
 from .browser import BrowserPool, dynamic_candidate
+from .shared_sources import collect as collect_shared
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "docs" / "data"
@@ -287,6 +288,11 @@ def ats_jobs(board, company):
                      row.get("deadline_at") if kind == "pinpoint" else None)
         if j:
             j["emails"] = extract_emails(desc, url, company["website"])
+            j["review_required"] = bool(board.get("registry_lead"))
+            j["verification"] = "community board lead" if board.get("registry_lead") else "company source"
+            if board.get("registry_lead"):
+                j["upstream_source"] = {"name": "open-jobs board registry", "url": "https://github.com/elliottdehn/open-jobs",
+                                        "license": "CC0-1.0", "note": "Board association matched by name and website brand; confirm employer identity."}
             jobs.append(j)
         # Hiring contact may be published in a non-junior role, still a valid company contact.
         descriptions.extend(extract_emails(desc, url, company["website"]))
@@ -400,6 +406,7 @@ def crawl_company(company, now, browser=None):
             c["browser_last_attempt"] = now
             errors.append({"url": target, "error": "Browser fallback: " + (str(e) or type(e).__name__)[:150]})
     c["browser_gain"] = browser_gain
+    c.pop("registry_board_pending", None)
     board_success = 0
     total_roles = 0
     for b in boards.values():
@@ -453,8 +460,21 @@ def _run(limit=None, discovery=True, browser=None):
     DATA.mkdir(parents=True, exist_ok=True)
     previous = read_json(DATA / "jobs.json", {"jobs": []})
     companies, errors = discover(read_json(DATA / "companies.json", {"companies": []})["companies"], discovery, browser)
+    shared_jobs, shared_report = [], {}
+    complete_shared = set()
+    if SETTINGS.get("shared_sources", True) and discovery:
+        previous_report = read_json(DATA / "shared_sources.json", {})
+        shared_jobs, shared_report = collect_shared(fetch, companies, now, SETTINGS)
+        errors.extend(shared_report.get("errors", []))
+        old_snapshots = {s["name"]: s.get("snapshot_at") for s in previous_report.get("sources", [])}
+        for source in shared_report.get("sources", []):
+            if source.get("status") != "ok" and old_snapshots.get(source["name"]):
+                source["snapshot_at"] = old_snapshots[source["name"]]
+            if source.get("status") == "ok" and source.get("snapshot_at") and source["snapshot_at"] != old_snapshots.get(source["name"]):
+                complete_shared |= {(j["company_id"], "community:conors") for j in previous["jobs"] if j["source"] == "community:conors"}
+        save_json(DATA / "shared_sources.json", shared_report)
     selected = select_companies(companies, previous["jobs"], now, limit if limit is not None else SETTINGS["max_companies_per_run"], SETTINGS.get("new_company_fraction", .5))
-    found, complete, updated = [], set(), {}
+    found, complete, updated = list(shared_jobs), complete_shared, {}
     new_company_attempts = sum(not c.get("last_attempt") for c in selected)
     with ThreadPoolExecutor(max_workers=SETTINGS["workers"]) as pool:
         futures = {pool.submit(crawl_company, c, now, browser): c for c in selected}
@@ -487,8 +507,9 @@ def _run(limit=None, discovery=True, browser=None):
                "reopened_jobs": len(reopened), "errors": errors,
                "discovery": {"yc": discovery, "peakxv": discovery and SETTINGS.get("peakxv_discovery", True), "brave": bool(os.getenv("BRAVE_SEARCH_API_KEY"))}}
     summary["new_company_attempts"] = new_company_attempts
+    summary["shared_sources"] = shared_report
     summary["companies_with_contacts"] = sum(bool(c.get("emails")) for c in all_companies if not c.get("excluded"))
-    summary["unattempted_companies"] = sum(not c.get("last_attempt") for c in all_companies if not c.get("excluded"))
+    summary["unattempted_companies"] = sum(not c.get("last_attempt") for c in all_companies if not c.get("excluded") and not c.get("feed_only"))
     summary["discovery_sources"] = {}
     for c in all_companies:
         if c.get("excluded"):
@@ -501,13 +522,13 @@ def _run(limit=None, discovery=True, browser=None):
     summary["browser"]["company_gains"] = {k: sum(c.get("browser_gain", {}).get(k, 0) for c in updated.values()) for k in ("pages", "jobs", "contacts", "boards")}
     if not selected:
         save_json(DATA / "companies.json", {"generated_at": now, "companies": all_companies})
-        save_json(DATA / "jobs.json", {**previous, "jobs": merged})
+        save_json(DATA / "jobs.json", {**previous, "generated_at": now if shared_jobs else previous.get("generated_at"), "jobs": merged, "latest_new_ids": new_ids, "latest_reopened_ids": reopened})
         save_json(DATA / "health.json", summary)
         print("No companies due for refresh; previous jobs retained.", flush=True)
         if browser and not browser.available:
             raise RuntimeError("Browser unavailable: " + str(browser.start_error))
         return
-    if not successful:
+    if not successful and not shared_jobs:
         # Keep last good jobs snapshot; still expose failure health.
         save_json(DATA / "health.json", summary)
         raise RuntimeError("No company source reachable; previous listings preserved")

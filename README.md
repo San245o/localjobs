@@ -1,5 +1,46 @@
 # localjobs
 
+## Freshness and community source integrations
+
+The dashboard now defaults to **employer-posted within the last seven days**.
+"Posted today" uses the employer's posting date in Asia/Kolkata. A role first
+discovered today can still be old, so `first_seen` never qualifies it for these
+views. Undated and older roles remain in the cumulative list: turn off the
+"Posted last 7 days" filter to browse them. Applied and Saved history ignores
+that freshness filter.
+
+Two licensed sources supplement direct collection on every scheduled run:
+
+- **[ConorsCode/open-jobs-data](https://github.com/ConorsCode/open-jobs-data)**:
+  consume the maintained CSV snapshot across nine ATS providers, keeping only
+  Bengaluru early-career title matches. Both the global snapshot and each row's
+  observation must be at most 72 hours old. The feed omits full descriptions,
+  so imported roles require checking the employer's eligibility requirements.
+  Preserve the employer posting date separately from source observation and
+  our first discovery. Fetch failures retain prior history without resetting
+  its freshness. Empty or changed schemas are treated as failures.
+- **[elliottdehn/open-jobs](https://github.com/elliottdehn/open-jobs)**:
+  the project stopped collecting jobs in October 2026. Use its CC0 board
+  identifier registry only as leads for existing employers, with exact name
+  and website-brand agreement. Candidate boards are checked live using our ATS
+  adapters. Their employer association stays labelled for review until an
+  official company link confirms it. No frozen job snapshot is imported.
+
+Shared-feed records are deduplicated against direct records using posting
+identities, keeping the existing tracker ID and first discovery date. Direct
+records win when both sources return the same posting. Each role retains
+upstream attribution. `docs/data/shared_sources.json` reports source freshness,
+accepted rows, new board leads and failures. New feed-only employers without
+an independently resolved company website are not crawled for email addresses.
+Company-stage verification is unavailable: these feeds include established
+employers as well as startups.
+
+Source reuse notices are published at [THIRD_PARTY_NOTICES.txt](docs/THIRD_PARTY_NOTICES.txt).
+Smeerdev/Job-finder-agent and FresherFlow/India-Jobs-Internships were reviewed
+as references but not bulk imported because no explicit repository license was
+found. trylynceus/jobs has CC-BY-4.0 compilation terms, but its checked snapshot
+was from October and is not included as a live feed.
+
 The hosted collector uses the runner's installed **Google Chrome** (`browser_channel: chrome`) with Chromium sandboxing enabled. Both PR validation and publishing run `python -m collector.browser_smoke`, which launches the real browser and extracts a JavaScript-rendered test job. A failed browser check publishes static results when possible and marks the workflow failed. This catches browser startup failures that mocked parser tests cannot detect. Local browser mode requires Chrome installed, or remove `browser_channel` to use a locally installed Playwright Chromium.
 
 HTML job matching rejects advice questions, generic internship/job lists, course signup destinations and recruitment-agency marketing pages. Previously collected matches rejected by these rules are archived with their stable IDs and history retained. This reduces known false positives; HTML matches still require checking the employer's page.

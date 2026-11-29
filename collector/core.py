@@ -38,6 +38,26 @@ def canonical(url):
     return urlunparse((p.scheme, p.netloc.lower(), p.path.rstrip("/"), "", p.query, ""))
 
 
+def job_identity(job):
+    """Cross-source identity without collapsing multiple roles on one careers page."""
+    p = urlparse(job["url"])
+    host = (p.hostname or "").lower().removeprefix("www.")
+    path = re.sub(r"/(?:application|apply)/?$", "", p.path).rstrip("/")
+    query = parse_qs(p.query)
+    company = re.sub(r"\W+", "", job["company"]).casefold()
+    greenhouse_id = (query.get("gh_jid") or [None])[0]
+    if host in ("boards.greenhouse.io", "job-boards.greenhouse.io"):
+        match = re.search(r"/jobs/(\d+)", path)
+        greenhouse_id = match[1] if match else greenhouse_id
+    if greenhouse_id:
+        return (company, "greenhouse", greenhouse_id)
+    if host in ("jobs.lever.co", "jobs.eu.lever.co", "jobs.ashbyhq.com"):
+        return (company, host, path)
+    # Preserve meaningful query IDs on custom job pages, discard tracking only.
+    stable_query = "&".join(f"{k}={v}" for k, vs in sorted(query.items()) if not k.lower().startswith("utm_") and k.lower() not in ("source", "ref", "referrer") for v in vs)
+    return (company, host, path, stable_query, re.sub(r"\W+", "", job["title"]).casefold())
+
+
 def uid(*parts):
     return hashlib.sha256("|".join(map(str, parts)).encode()).hexdigest()[:20]
 
@@ -242,9 +262,19 @@ def html_jobs(markup, url, company):
 def merge_jobs(previous, incoming, complete_sources, now):
     """Close after two successful missing snapshots, never on a failed crawl."""
     merged = {j["id"]: dict(j) for j in previous}
+    identities = {}
+    for old in sorted(previous, key=lambda j: j.get("first_seen", now)):
+        identities.setdefault(job_identity(old), old["id"])
+    # Direct employer observations take precedence over community snapshots.
+    unique_incoming = {}
+    for j in sorted(incoming, key=lambda j: j["source"].startswith("community:"), reverse=True):
+        identity = job_identity(j)
+        row = dict(j)
+        row["id"] = identities.setdefault(identity, j["id"])
+        unique_incoming[identity] = row
     seen = set()
     new_ids, reopened = [], []
-    for j in incoming:
+    for j in unique_incoming.values():
         key = j["id"]
         seen.add(key)
         old = merged.get(key)

@@ -49,6 +49,24 @@ test('CSV neutralizes spreadsheet formulas and escapes quoted notes',()=>{
   const csv=a.run('csv');assert.ok(csv.includes(`"'=HYPERLINK(""bad"")"`));assert.ok(csv.includes('"a ""quote"""'));
 });
 
+test('default freshness requires a recent employer date, not a recent discovery date',()=>{
+  const a=app();a.run(`jobs=[
+    {id:'old',company:'A',title:'Intern',level:'Internship',status:'open',last_seen:new Date().toISOString(),first_seen:new Date().toISOString(),posted_at:'2020-01-01'},
+    {id:'unknown',company:'B',title:'Intern',level:'Internship',status:'open',last_seen:new Date().toISOString(),first_seen:new Date().toISOString(),posted_at:null},
+    {id:'recent',company:'C',title:'Intern',level:'Internship',status:'open',last_seen:new Date().toISOString(),first_seen:'2020-01-01',posted_at:new Date().toISOString()}
+  ]`);
+  assert.equal(a.run('filteredJobs().length'),1);
+  assert.equal(a.run('filteredJobs()[0].id'),'recent');
+  assert.equal(a.run('fresh(jobs[0])'),false);
+  assert.equal(a.run('fresh(jobs[1])'),false);
+  a.run(`filters.delete('recent')`);assert.equal(a.run('filteredJobs().length'),3);
+});
+
+test('stale community snapshot does not become fresh through local rediscovery',()=>{
+  const a=app();
+  assert.equal(a.run(`stale({verification:'community snapshot',last_seen:new Date().toISOString(),upstream_source:{observed_at:'2020-01-01'}})`),true);
+});
+
 test('OSS filters show current beginner issue leads only',()=>{
   const a=app();a.run("oss={repositories:[{full_name:'acme/test',organization:'acme',language:'Python',india_verified:true,bengaluru:true,checked_at:new Date().toISOString(),last_push:new Date().toISOString(),issues_checked_at:new Date().toISOString(),issues:[{beginner:true,title:'Fix docs',labels:[]}]}]}");
   a.element('#oss-kind').value='beginner';a.element('#oss-location').value='bengaluru';

@@ -235,7 +235,10 @@ def select_companies(companies, jobs, now, budget, new_fraction=.5):
     active = {j["company_id"] for j in jobs if j.get("status") == "open"}
     unseen, due = [], []
     for c in companies:
-        if c.get("excluded"):
+        if c.get("excluded") or c.get("feed_only"):
+            continue
+        if c.get("registry_board_pending"):
+            due.append((1000, c))
             continue
         last = c.get("last_attempt")
         if not last:
