@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T05:05:55.129792+00:00",
+  "generated_at": "2026-11-29T05:10:37.493784+00:00",
   "companies": [
     {
       "id": "c7aa29c0742b2ca42b0d",
@@ -10294,7 +10294,26 @@
       "discovery_source": "Startup India dataset (community)",
       "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
       "location": "Mysuru, Karnataka",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://myapp.online",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
     },
     {
       "id": "3af98561c16cefe81c8e",
@@ -10784,7 +10803,35 @@
       "discovery_source": "Startup India dataset (community)",
       "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
       "location": "Udupi, Karnataka",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.yuvapay.com/careers",
+          "error": "404 Client Error: Not Found for url: https://yuvapay.com/careers"
+        },
+        {
+          "url": "https://www.yuvapay.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://yuvapay.com/jobs"
+        },
+        {
+          "url": "https://www.yuvapay.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://yuvapay.com/join-us"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
     },
     {
       "id": "204dc5ba86797f3f7a31",
@@ -13165,7 +13212,26 @@
       "discovery_source": "Startup India dataset (community)",
       "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
       "location": "Mysuru, Karnataka",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.s2ncircuits.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
     },
     {
       "id": "3ee39d229dcfe09ee774",
@@ -14035,7 +14101,26 @@
       "discovery_source": "Startup India dataset (community)",
       "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
       "location": "Karnataka",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.yletlabs.com",
+          "error": "403 Client Error: Forbidden for url: https://www.yletlabs.com/"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
     },
     {
       "id": "41f0c4d939d7315a70a3",
@@ -15768,7 +15853,26 @@
       "discovery_source": "Startup India dataset (community)",
       "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
       "location": "Tumakuru, Karnataka",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://shikshitha.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
     },
     {
       "id": "e87364139358548aeb36",
@@ -16025,7 +16129,31 @@
       "discovery_source": "Kalaari Capital portfolio candidate",
       "discovery_url": "https://kalaari.com/portfolio/activeai",
       "location": "",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.gupshup.ai/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.gupshup.ai/jobs"
+        },
+        {
+          "url": "https://www.gupshup.ai/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.gupshup.ai/join-us"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
     },
     {
       "id": "e1ad27caac69228ba52c",
@@ -16034,7 +16162,27 @@
       "discovery_source": "Kalaari Capital portfolio candidate",
       "discovery_url": "https://kalaari.com/portfolio/aeria",
       "location": "",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.aeria.world/careers",
+          "error": "404 Client Error: Not Found for url: https://www.aeria.world/careers"
+        }
+      ],
+      "pages_checked": 10,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
     },
     {
       "id": "278951f411c1b3574db4",
@@ -16043,7 +16191,35 @@
       "discovery_source": "Kalaari Capital portfolio candidate",
       "discovery_url": "https://kalaari.com/portfolio/agnext",
       "location": "",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://agnext.com/careers",
+          "error": "404 Client Error: Not Found for url: https://agnext.com/careers"
+        },
+        {
+          "url": "https://agnext.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://agnext.com/jobs"
+        },
+        {
+          "url": "https://agnext.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://agnext.com/join-us"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
     },
     {
       "id": "6f639b1d23fb71618c1f",
@@ -16052,7 +16228,35 @@
       "discovery_source": "Kalaari Capital portfolio candidate",
       "discovery_url": "https://kalaari.com/portfolio/agrim",
       "location": "",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://agrim.app/careers",
+          "error": "404 Client Error: Not Found for url: https://agrim.app/careers"
+        },
+        {
+          "url": "https://agrim.app/jobs",
+          "error": "404 Client Error: Not Found for url: https://agrim.app/jobs"
+        },
+        {
+          "url": "https://agrim.app/join-us",
+          "error": "404 Client Error: Not Found for url: https://agrim.app/join-us"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
     },
     {
       "id": "6e49dc6c84a3494a1074",
@@ -16061,7 +16265,31 @@
       "discovery_source": "Kalaari Capital portfolio candidate",
       "discovery_url": "https://kalaari.com/portfolio/articulus",
       "location": "",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.articulussurgical.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://articulussurgical.com/jobs"
+        },
+        {
+          "url": "https://www.articulussurgical.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://articulussurgical.com/join-us"
+        }
+      ],
+      "pages_checked": 8,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
     },
     {
       "id": "85993ff14e9d542f7031",
@@ -16070,7 +16298,31 @@
       "discovery_source": "Kalaari Capital portfolio candidate",
       "discovery_url": "https://kalaari.com/portfolio/attero",
       "location": "",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.attero.in/careers",
+          "error": "404 Client Error: Not Found for url: https://www.attero.in/careers"
+        },
+        {
+          "url": "https://www.attero.in/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.attero.in/join-us"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
     },
     {
       "id": "5397550282a65f1d7479",
@@ -16332,7 +16584,35 @@
       "discovery_source": "Peak XV portfolio · India candidate",
       "discovery_url": "https://www.peakxv.com/companies/salaryse",
       "location": "India · role location checked separately",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://salaryse.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.salaryse.com/careers"
+        },
+        {
+          "url": "https://salaryse.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.salaryse.com/jobs"
+        },
+        {
+          "url": "https://salaryse.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.salaryse.com/join-us"
+        }
+      ],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
     },
     {
       "id": "dffe2eececd1e5ae4ff0",
@@ -16341,7 +16621,26 @@
       "discovery_source": "Peak XV portfolio · India candidate",
       "discovery_url": "https://www.peakxv.com/companies/sks-microfinance",
       "location": "India · role location checked separately",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.bfil.co.in/",
+          "error": "robots.txt unavailable; skipped"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
     },
     {
       "id": "7a3180931883a0293dc6",
@@ -16350,7 +16649,35 @@
       "discovery_source": "Peak XV portfolio · India candidate",
       "discovery_url": "https://www.peakxv.com/companies/suburban-diagnostics",
       "location": "India · role location checked separately",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.suburbandiagnostics.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.suburbandiagnostics.com/careers"
+        },
+        {
+          "url": "https://www.suburbandiagnostics.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.suburbandiagnostics.com/jobs"
+        },
+        {
+          "url": "https://www.suburbandiagnostics.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.suburbandiagnostics.com/join-us"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
     },
     {
       "id": "5a967626d7eb6bd05dd4",
@@ -16359,7 +16686,26 @@
       "discovery_source": "Peak XV portfolio · India candidate",
       "discovery_url": "https://www.peakxv.com/companies/tracxn",
       "location": "India · role location checked separately",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://www.tracxn.com",
+          "error": "Blocked by robots.txt"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
     },
     {
       "id": "24bea03681c8b152d6e2",
@@ -16368,7 +16714,26 @@
       "discovery_source": "Peak XV portfolio · India candidate",
       "discovery_url": "https://www.peakxv.com/companies/truemeds",
       "location": "India · role location checked separately",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.truemeds.in",
+          "error": "robots.txt unavailable; skipped"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
     },
     {
       "id": "00e5593aae3aba0ee96b",
@@ -16377,7 +16742,31 @@
       "discovery_source": "Peak XV portfolio · India candidate",
       "discovery_url": "https://www.peakxv.com/companies/twid-pay",
       "location": "India · role location checked separately",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "careers@twidpay.com",
+          "source_url": "https://twidpay.com/careers-details/manager%E2%80%93issuer-success",
+          "evidence": "Apply",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:10:37.493784+00:00",
+          "first_seen": "2026-11-29T05:10:37.493784+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
     },
     {
       "id": "438e2376ec60f906f807",
@@ -16386,7 +16775,22 @@
       "discovery_source": "Peak XV portfolio · India candidate",
       "discovery_url": "https://www.peakxv.com/companies/unitedlex",
       "location": "India · role location checked separately",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
     },
     {
       "id": "0bd3546ef8222f2fd1bb",
@@ -16395,7 +16799,31 @@
       "discovery_source": "Peak XV portfolio · India candidate",
       "discovery_url": "https://www.peakxv.com/companies/urban-ladder",
       "location": "India · role location checked separately",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.urbanladder.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.urbanladder.com/jobs"
+        },
+        {
+          "url": "https://www.urbanladder.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.urbanladder.com/join-us"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
     },
     {
       "id": "7f24636595089225350c",
@@ -16404,7 +16832,27 @@
       "discovery_source": "Peak XV portfolio · India candidate",
       "discovery_url": "https://www.peakxv.com/companies/via",
       "location": "India · role location checked separately",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.viaworld.in/sitemap.xml",
+          "error": "no element found: line 1, column 0"
+        }
+      ],
+      "pages_checked": 6,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
     },
     {
       "id": "a16c79bdb7758f269372",
@@ -22736,7 +23184,21 @@
       "discovery_source": "Kalaari Capital portfolio candidate",
       "discovery_url": "https://kalaari.com/portfolio/baaz-bikes",
       "location": "",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
     },
     {
       "id": "ec22ad78b8b680f55f1a",
@@ -22745,7 +23207,27 @@
       "discovery_source": "Kalaari Capital portfolio candidate",
       "discovery_url": "https://kalaari.com/portfolio/bombay-play",
       "location": "",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.bombayplay.com/sitemap.xml",
+          "error": "DTD/entity declaration not allowed"
+        }
+      ],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
     },
     {
       "id": "24d0383547ca76e9a048",
@@ -22754,7 +23236,21 @@
       "discovery_source": "Kalaari Capital portfolio candidate",
       "discovery_url": "https://kalaari.com/portfolio/bytexl",
       "location": "",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
     },
     {
       "id": "5f430509054dc0191302",
@@ -22763,7 +23259,35 @@
       "discovery_source": "Kalaari Capital portfolio candidate",
       "discovery_url": "https://kalaari.com/portfolio/cashkaro",
       "location": "",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://cashkaro.com/careers",
+          "error": "404 Client Error: Not Found for url: https://cashkaro.com/careers"
+        },
+        {
+          "url": "https://cashkaro.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://cashkaro.com/jobs"
+        },
+        {
+          "url": "https://cashkaro.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://cashkaro.com/join-us"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
     },
     {
       "id": "9ff4584aeaede56e56d8",
@@ -22772,7 +23296,35 @@
       "discovery_source": "Kalaari Capital portfolio candidate",
       "discovery_url": "https://kalaari.com/portfolio/chara-motors",
       "location": "",
-      "excluded": false
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.chara.co.in/sitemap.xml",
+          "error": "404 Client Error: Not Found for url: https://www.chara.co.in/sitemap.xml"
+        },
+        {
+          "url": "https://www.chara.co.in/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.chara.co.in/jobs"
+        },
+        {
+          "url": "https://www.chara.co.in/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.chara.co.in/join-us"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
     },
     {
       "id": "b739e781e736592ecb7b",
@@ -22940,6 +23492,4339 @@
       "board_roles": 0,
       "crawl_status": "ok",
       "last_success": "2026-11-29T05:05:55.129792+00:00"
+    },
+    {
+      "id": "89fe3c5469efecaf2fbd",
+      "name": "Wizcommerce",
+      "website": "https://www.wizcommerce.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/wizcommerce",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "5d43b716fb5af03756ca",
+      "name": "Zanskar",
+      "website": "https://zanskar.xyz/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/zanskar",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://zanskar.xyz/jobs",
+          "error": "404 Client Error: Not Found for url: https://zanskar.xyz/jobs"
+        },
+        {
+          "url": "https://zanskar.xyz/join-us",
+          "error": "404 Client Error: Not Found for url: https://zanskar.xyz/join-us"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "6dcf922754146541d407",
+      "name": "Zet",
+      "website": "https://zetapp.in/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/onecode",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://zetapp.in/careers",
+          "error": "404 Client Error: Not Found for url: https://zetapp.in/careers"
+        },
+        {
+          "url": "https://zetapp.in/jobs",
+          "error": "404 Client Error: Not Found for url: https://zetapp.in/jobs"
+        },
+        {
+          "url": "https://zetapp.in/join-us",
+          "error": "404 Client Error: Not Found for url: https://zetapp.in/join-us"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "ac21fd829764cd2568f3",
+      "name": "Zilo",
+      "website": "https://zilo.one/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/zilo",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://zilo.one/sitemap.xml",
+          "error": "no element found: line 1, column 0"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "2b5063cbd10c9ad943c3",
+      "name": "Zoop",
+      "website": "https://www.zooplive.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/zoop",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.zooplive.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.zooplive.com/jobs"
+        }
+      ],
+      "pages_checked": 10,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "716cb84443f2a4e55681",
+      "name": "Agrani Labs",
+      "website": "https://www.agranilabs.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/agrani",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.agranilabs.com/sitemap.xml",
+          "error": "404 Client Error: Not Found for url: https://www.agranilabs.com/sitemap.xml"
+        },
+        {
+          "url": "https://www.agranilabs.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.agranilabs.com/careers"
+        },
+        {
+          "url": "https://www.agranilabs.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.agranilabs.com/jobs"
+        },
+        {
+          "url": "https://www.agranilabs.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.agranilabs.com/join-us"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "892ae47a585bf6f50746",
+      "name": "Amara Raja Group",
+      "website": "https://www.amararaja.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/amara-raja",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.amararaja.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.amararaja.com/jobs"
+        },
+        {
+          "url": "https://www.amararaja.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.amararaja.com/join-us"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "0867431e23962e56aacb",
+      "name": "Ambak",
+      "website": "https://ambak.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/ambak",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://ambak.com/careers",
+          "error": "404 Client Error: Not Found for url: https://ambak.com/careers"
+        },
+        {
+          "url": "https://ambak.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://ambak.com/jobs"
+        },
+        {
+          "url": "https://ambak.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://ambak.com/join-us"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "b0acd6b6e06ef66d19b2",
+      "name": "Jupiter",
+      "website": "https://www.jupiter.money",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/amica",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.jupiter.money/jobs",
+          "error": "404 Client Error: Not Found for url: https://jupiter.money/jobs/"
+        },
+        {
+          "url": "https://www.jupiter.money/join-us",
+          "error": "404 Client Error: Not Found for url: https://jupiter.money/join-us/"
+        }
+      ],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "da119935c882f0461de8",
+      "name": "Amnic",
+      "website": "https://www.amnic.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/amnic",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.amnic.com/careers",
+          "error": "404 Client Error: Not Found for url: https://amnic.com/careers"
+        },
+        {
+          "url": "https://www.amnic.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://amnic.com/jobs"
+        },
+        {
+          "url": "https://www.amnic.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://amnic.com/join-us"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "9d7ab9728206a1236258",
+      "name": "Apna",
+      "website": "https://www.apna.co",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/apna",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "3569dd06607ddbce06bc",
+      "name": "ApnaKlub",
+      "website": "https://apnaklub.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/apnaklub",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://apnaklub.com/sitemap.xml",
+          "error": "404 Client Error: Not Found for url: https://www.apnaklub.com/sitemap.xml"
+        },
+        {
+          "url": "https://apnaklub.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.apnaklub.com/jobs"
+        },
+        {
+          "url": "https://apnaklub.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.apnaklub.com/join-us"
+        },
+        {
+          "url": "https://www.apnaklub.com/careers",
+          "error": "Browser fallback: Page.goto: Timeout 12000ms exceeded.\nCall log:\n  - navigating to \"https://www.apnaklub.com/careers\", waiting until \"domcontentloaded\"\n"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "bb91660b92ee083edd00",
+      "name": "Apna Mart",
+      "website": "https://www.apnamart.in",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/apnamart",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.apnamart.in/careers",
+          "error": "404 Client Error: Not Found for url: https://www.apnamart.in/careers"
+        },
+        {
+          "url": "https://www.apnamart.in/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.apnamart.in/jobs"
+        },
+        {
+          "url": "https://www.apnamart.in/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.apnamart.in/join-us"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "ed3240b998b75096d9d4",
+      "name": "Aretto",
+      "website": "https://wearetto.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/aretto",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "hr@wearetto.com",
+          "source_url": "https://wearetto.com/pages/career-page",
+          "evidence": "Introduce yourself",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:10:37.493784+00:00",
+          "first_seen": "2026-11-29T05:10:37.493784+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://wearetto.com/careers",
+          "error": "404 Client Error: Not Found for url: https://wearetto.com/careers"
+        },
+        {
+          "url": "https://wearetto.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://wearetto.com/jobs"
+        },
+        {
+          "url": "https://wearetto.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://wearetto.com/join-us"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "5597a8abc1a4660c0eb2",
+      "name": "Aricent",
+      "website": "https://www.aricent.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/aricent",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.aricent.com",
+          "error": "[Errno -5] No address associated with hostname"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "839381858c28b876414c",
+      "name": "Arintra",
+      "website": "https://arintra.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/arintra",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://arintra.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.arintra.com/jobs"
+        },
+        {
+          "url": "https://arintra.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.arintra.com/join-us"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "e276d7312414a41b2db2",
+      "name": "ASG Eye Hospital",
+      "website": "https://asgeyehospital.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/asg-hospital",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://asgeyehospital.com/",
+          "error": "robots.txt unavailable; skipped"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "65e97e294983072a2ba0",
+      "name": "Atlys",
+      "website": "https://www.atlys.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/atlys",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [
+        {
+          "kind": "ashby",
+          "slug": "atlys",
+          "evidence_url": "https://careers.atlys.com",
+          "url": "https://jobs.ashbyhq.com/atlys"
+        }
+      ],
+      "errors": [
+        {
+          "url": "https://www.atlys.com/en-US/contact",
+          "error": "Browser fallback: Page.goto: Timeout 12000ms exceeded.\nCall log:\n  - navigating to \"https://www.atlys.com/en-US/contact\", waiting until \"domcontentloaded\"\n"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 32,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "91f2d18fa2549d990b10",
+      "name": "Bajaj Holdings",
+      "website": "https://www.bhil.in/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/bajaj-holdings",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.bhil.in/",
+          "error": "robots.txt unavailable; skipped"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "b3565d904ab18a6eb525",
+      "name": "Blend",
+      "website": "https://www.blendnow.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/blendit-studios",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.blendnow.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.blendnow.com/careers"
+        },
+        {
+          "url": "https://www.blendnow.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.blendnow.com/jobs"
+        },
+        {
+          "url": "https://www.blendnow.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.blendnow.com/join-us"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "0cde94d779f06a818fa6",
+      "name": "Bounce Infinity",
+      "website": "https://bounceinfinity.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/bounce",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://bounceinfinity.com/sitemap.xml",
+          "error": "404 Client Error: Not Found for url: https://bounceinfinity.com/sitemap.xml"
+        },
+        {
+          "url": "https://bounceinfinity.com/careers",
+          "error": "404 Client Error: Not Found for url: https://bounceinfinity.com/careers"
+        },
+        {
+          "url": "https://bounceinfinity.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://bounceinfinity.com/jobs"
+        },
+        {
+          "url": "https://bounceinfinity.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://bounceinfinity.com/join-us"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "2b790e3a1faf237a57a6",
+      "name": "Boxs",
+      "website": "https://www.boxs.in/home",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/boxs",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.boxs.in/sitemap.xml",
+          "error": "DTD/entity declaration not allowed"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "8a4cea5f26d9c7c64c36",
+      "name": "Brick & Bolt",
+      "website": "https://www.bricknbolt.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/bricknbolt",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "hr.compliance@bricknbolt.com",
+          "source_url": "https://www.bricknbolt.com:443/careers",
+          "evidence": "Brick&Bolt is an equal opportunity employer. We are committed to providing all applicants and employees, irrespective of disability or any other characteristics protected under law, fair and equal access to jobs, benefits, training and promotions. We believe that a diverse workforce can broaden workplace knowledge and experience, enhance outputs and help generate innovative ideas and thoughts. Dif",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:10:37.493784+00:00",
+          "first_seen": "2026-11-29T05:10:37.493784+00:00"
+        },
+        {
+          "address": "careers@bricknbolt.com",
+          "source_url": "https://www.bricknbolt.com:443/careers",
+          "evidence": "We are always up to find new talents. Drop us a mail at careers@bricknbolt.com and we will see what we can do",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:10:37.493784+00:00",
+          "first_seen": "2026-11-29T05:10:37.493784+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.bricknbolt.com/blogs-and-articles/index.php/construction-guide/10-questions-to-ask-before-hiring-a-home-construction-company?blogs=true",
+          "error": "404 Client Error: Not Found for url: https://www.bricknbolt.com/blogs-and-articles/index.php/construction-guide/10-questions-to-ask-before-hiring-a-home-construction-company?blogs="
+        }
+      ],
+      "pages_checked": 10,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "5d5fd471d3f568bd6108",
+      "name": "Bright",
+      "website": "https://www.brightmoney.co/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/brightmoney",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.brightmoney.co/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.brightmoney.co/jobs"
+        },
+        {
+          "url": "https://www.brightmoney.co/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.brightmoney.co/join-us"
+        }
+      ],
+      "pages_checked": 8,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "d55ff5acbcdb562bdeae",
+      "name": "Brightpoint Studios",
+      "website": "https://brightpointstudios.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/brightpoint",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "hr@brightpointstudios.com",
+          "source_url": "https://brightpointstudios.com/ko/careers",
+          "evidence": "맞는 직무가 없나요? 그래도 이력서를 보내 주시고, 왜 저희와 잘 맞는 인재인지 알려 주세요. hr@brightpointstudios.com",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:10:37.493784+00:00",
+          "first_seen": "2026-11-29T05:10:37.493784+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "d22909185393f8497ea7",
+      "name": "Boomerang AI",
+      "website": "https://www.getboomerang.ai/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/buyerassist",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "d7622da78443bfde85c4",
+      "name": "C2i Semiconductors",
+      "website": "https://c2isemi.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/c2i",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://c2isemi.com/careers",
+          "error": "404 Client Error: Not Found for url: https://c2isemi.com/careers"
+        },
+        {
+          "url": "https://c2isemi.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://c2isemi.com/jobs"
+        },
+        {
+          "url": "https://c2isemi.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://c2isemi.com/join-us"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "807698258a2afd20ca94",
+      "name": "LEAPTELLIGENT TECHNOLOGIES PRIVATE LIMITED",
+      "website": "https://www.leapaero.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.leapaero.com/sitemap.xml",
+          "error": "DTD/entity declaration not allowed"
+        }
+      ],
+      "pages_checked": 10,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "16cf81f71178b8f78a08",
+      "name": "OPTA CABS PRIVATE LIMITED",
+      "website": "http://optacabs.in",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://optacabs.in",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "71cebbc318e28872cbd9",
+      "name": "OPEN APPLIANCES PRIVATE LIMITED",
+      "website": "https://www.openapp.co",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "1f82180ef5149296aabd",
+      "name": "GNANI INNOVATIONS PRIVATE LIMITED",
+      "website": "https://www.gnani.ai",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru Rural, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 9,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "47b1cff688d1e2360b01",
+      "name": "AIKAAN LABS PRIVATE LIMITED",
+      "website": "https://www.aikaan.io",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.aikaan.io/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.aikaan.io/jobs"
+        },
+        {
+          "url": "https://www.aikaan.io/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.aikaan.io/join-us"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "bc3ce59ccbad14338c50",
+      "name": "QUANTUMZYME LLP",
+      "website": "http://www.quantumzyme.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://www.quantumzyme.com/sitemap.xml",
+          "error": "DTD/entity declaration not allowed"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "c08289fbab665c66ee31",
+      "name": "CRECIENTECH INFOSYSTEM PRIVATE LIMITED",
+      "website": "https://www.crecientech.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "ambassador@crecientech.com",
+          "source_url": "https://www.crecientech.com/careers",
+          "evidence": "Tell us about your skills, experience and the kind of work you’d like to do. Please attach your CV before sending. ambassador@crecientech.com",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:10:37.493784+00:00",
+          "first_seen": "2026-11-29T05:10:37.493784+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.crecientech.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.crecientech.com/jobs"
+        },
+        {
+          "url": "https://www.crecientech.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.crecientech.com/join-us"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "0f34e3c4dfe42e312d28",
+      "name": "Sakra Energy",
+      "website": "https://www.sakraenergy.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.sakraenergy.com",
+          "error": "HTTPSConnectionPool(host='www.sakraenergy.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF oc"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "6d1eafba05a6c2fc0b6a",
+      "name": "RIBBN CARE MANAGEMENT SERVICES PRIVATE LIMITED",
+      "website": "https://www.ribbn.in",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.ribbn.in/sitemap.xml",
+          "error": "DTD/entity declaration not allowed"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "0695373b6e0cef70374e",
+      "name": "ARTBURT LIFESPACES PRIVATE LIMITED",
+      "website": "https://www.artburt.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "cdf6f9f38a2b7a13b293",
+      "name": "HORA ROOMS PRIVATE LIMITED",
+      "website": "https://www.horarooms.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.horarooms.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "36c8da3904b37b769699",
+      "name": "COSINELABS PRIVATE LIMITED",
+      "website": "https://www.cosinelabs.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "53c814efcdd7dd5c72ef",
+      "name": "OPERON HEALTHCARE PRIVATE LIMITED",
+      "website": "http://operonbiotech.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "hr@operonbiotech.com",
+          "source_url": "https://operonbiotech.com/careers/",
+          "evidence": "Need Help? Talk to an Expert hr@operonbiotech.com",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:10:37.493784+00:00",
+          "first_seen": "2026-11-29T05:10:37.493784+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://operonbiotech.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://operonbiotech.com/jobs"
+        },
+        {
+          "url": "http://operonbiotech.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://operonbiotech.com/join-us"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "0a137ccdce8be8edc379",
+      "name": "Green Air&Energy",
+      "website": "https://www.green-air-and-energy.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.green-air-and-energy.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "d39b3d57fc6e53a780fd",
+      "name": "SIGTUPLE TECHNOLOGIES PRIVATE LIMITED",
+      "website": "https://sigtuple.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://sigtuple.com/sitemap.xml",
+          "error": "404 Client Error: Not Found for url: https://sigtuple.com/sitemap.xml"
+        },
+        {
+          "url": "https://sigtuple.com/careers",
+          "error": "404 Client Error: Not Found for url: https://sigtuple.com/careers"
+        },
+        {
+          "url": "https://sigtuple.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://sigtuple.com/jobs"
+        },
+        {
+          "url": "https://sigtuple.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://sigtuple.com/join-us"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "6baf9478cef3ab65e02b",
+      "name": "TSS IWTRF",
+      "website": "http://www.iwtrf.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "dc74f4cb83e4fe87cffe",
+      "name": "SR Ventures",
+      "website": "https://www.sr.ventures",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.sr.ventures/sitemap.xml",
+          "error": "404 Client Error: Not Found for url: https://www.sr.ventures/sitemap.xml"
+        },
+        {
+          "url": "https://www.sr.ventures/careers",
+          "error": "404 Client Error: Not Found for url: https://www.sr.ventures/careers"
+        },
+        {
+          "url": "https://www.sr.ventures/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.sr.ventures/jobs"
+        },
+        {
+          "url": "https://www.sr.ventures/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.sr.ventures/join-us"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "cba3762e05f01c6f4e3f",
+      "name": "ROOMBR TECHNOLOGIES PRIVATE LIMITED",
+      "website": "https://www.virtulive.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "71c9e8f1243a0210fc3d",
+      "name": "Muchinson Global Solutions Private Limited",
+      "website": "https://digitalmarketingedges.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://digitalmarketingedges.com",
+          "error": "HTTPSConnectionPool(host='digitalmarketingedges.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIF"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "473769e067c5c7c7c397",
+      "name": "HIZEN INTELLIGENCE SYSTEMS PRIVATE LIMITED",
+      "website": "https://www.fitbots.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "b1b99c7cf9bf92fbfcd2",
+      "name": "BRAINABILITY INTERNATIONAL PRIVATE LIMITED",
+      "website": "http://www.brainabilityinternational.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://www.brainabilityinternational.com",
+          "error": "404 Client Error: Not Found for url: https://www.brainabilityinternational.com/"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "8d89dd2d560b9cfc2bd7",
+      "name": "DANTALAYA ORAL CARE PRIVATE LIMITED",
+      "website": "https://www.dantalaya.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.dantalaya.com/careers",
+          "error": "404 Client Error: Not Found for url: https://dantalaya.com/careers"
+        },
+        {
+          "url": "https://www.dantalaya.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://dantalaya.com/jobs"
+        },
+        {
+          "url": "https://www.dantalaya.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://dantalaya.com/join-us"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "7c74b106883f46273496",
+      "name": "XYID PRIVATE LIMITED",
+      "website": "https://www.xyid.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.xyid.com",
+          "error": "Unsupported URL"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "46503b51f8d70864adf3",
+      "name": "Upwardly",
+      "website": "https://www.upwardly.in",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.upwardly.in",
+          "error": "[Errno -5] No address associated with hostname"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "a31f9e74ed234ccbf591",
+      "name": "Amma Mixed Reality Solutions",
+      "website": "https://ammamr.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://ammamr.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "b12dbe6078e5ab2c9e2a",
+      "name": "Anarghyaa ETech Solutions Pvt Ltd",
+      "website": "http://www.pranvisjobs.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://www.pranvisjobs.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "5fcab55fa7548ab3f4db",
+      "name": "BUILDWEALTH TECHNOLOGIES PRIVATE LIMITED",
+      "website": "https://www.wealthy.in",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.wealthy.in/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.wealthy.in/jobs"
+        },
+        {
+          "url": "https://www.wealthy.in/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.wealthy.in/join-us"
+        },
+        {
+          "url": "https://www.wealthy.in/careers",
+          "error": "Browser fallback: Page.goto: Timeout 12000ms exceeded.\nCall log:\n  - navigating to \"https://www.wealthy.in/careers\", waiting until \"domcontentloaded\"\n"
+        }
+      ],
+      "pages_checked": 6,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "c4408170efdaa02a8b11",
+      "name": "Avens Inforange Solutions",
+      "website": "http://avensinforangesolutions.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://avensinforangesolutions.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "97b795e3a57dc9530d7b",
+      "name": "NU-PIE MANAGEMENT CONSULTANCY SERVICES PRIVATE LIMITED",
+      "website": "https://frozencheese.in",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://frozencheese.in",
+          "error": "500 Server Error: Internal Server Error for url: https://frozencheese.in/"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "601d827e039f94bb7c0c",
+      "name": "VALETEZ SERVICES PRIVATE LIMITED",
+      "website": "https://valetez.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "careers@valetez.com",
+          "source_url": "https://valetez.com/jobs/customer-success-manager-key-accounts-valetez/",
+          "evidence": "If you believe you are the right candidate for this role, please write to us at careers@valetez.com",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:10:37.493784+00:00",
+          "first_seen": "2026-11-29T05:10:37.493784+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://valetez.com/jobs/junior-accountant-valetez",
+          "error": "'str' object has no attribute 'items'"
+        },
+        {
+          "url": "https://valetez.com/jobs/hr-trainee-bangalore-valetez",
+          "error": "'str' object has no attribute 'items'"
+        },
+        {
+          "url": "https://valetez.com/jobs/b2b-field-sales-trainee-valetez",
+          "error": "'str' object has no attribute 'items'"
+        }
+      ],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "f1f554db7230a948aec7",
+      "name": "SMARTERHOMES TECHNOLOGIES PRIVATE LIMITED",
+      "website": "https://www.smarterhomes.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "careers@smarterhomes.com",
+          "source_url": "https://www.smarterhomes.com/careers",
+          "evidence": "We value self starters, people with a vision and people who can come and teach us something new. If you would like to be part of the journey, send an introduction to careers@smarterhomes.com",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:10:37.493784+00:00",
+          "first_seen": "2026-11-29T05:10:37.493784+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.smarterhomes.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.smarterhomes.com/jobs"
+        },
+        {
+          "url": "https://www.smarterhomes.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.smarterhomes.com/join-us"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "2d9705f8d4583e66c64f",
+      "name": "Tech3Hub Services LLP",
+      "website": "https://www.tech3hub.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.tech3hub.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "d90cc368d03ac81c98c1",
+      "name": "BREGMA SCIENCE LLP",
+      "website": "https://www.bregma.org",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.bregma.org/sitemap.xml",
+          "error": "404 Client Error: Not Found for url: https://www.bregma.org/sitemap.xml"
+        },
+        {
+          "url": "https://www.bregma.org/careers",
+          "error": "404 Client Error: Not Found for url: https://www.bregma.org/careers"
+        },
+        {
+          "url": "https://www.bregma.org/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.bregma.org/jobs"
+        },
+        {
+          "url": "https://www.bregma.org/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.bregma.org/join-us"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "74e177e83e3e3c7d5211",
+      "name": "Dronava Technologies Private Limited",
+      "website": "https://www.mrbesto.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.mrbesto.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "c0f691023812b2d1c6f7",
+      "name": "TELYPORT TECHNOLOGIES PRIVATE LIMITED",
+      "website": "https://telyport.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://telyport.com",
+          "error": "HTTPSConnectionPool(host='telyport.com', port=443): Read timed out. (read timeout=15)"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "45223711734c14d0fb39",
+      "name": "INFERENCIA LOGIC PRIVATE LIMITED",
+      "website": "https://inferencia.in",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://inferencia.in",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "6757191ec093f9d6c549",
+      "name": "FILUM TECHNOVATIONS PRIVATE LIMITED",
+      "website": "https://filum.io",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://filum.io",
+          "error": "HTTPSConnectionPool(host='filum.io', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in v"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "52508832680a00d4254d",
+      "name": "DESIGNASM STUDIO LLP",
+      "website": "http://www.designasm.in",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://www.designasm.in",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "f202e6152079cf311dbf",
+      "name": "ALGORIS DIGITAL",
+      "website": "http://algorisdigital.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://algorisdigital.com",
+          "error": "robots.txt unavailable; skipped"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "b5569e3f99a17217e70b",
+      "name": "Connect Firms",
+      "website": "https://www.connectfirms.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.connectfirms.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "e23a3799799c9db8b58d",
+      "name": "Anavadya Softech Private Limited",
+      "website": "http://anavadyatech.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "38750e9c3aae30e7c588",
+      "name": "EUPRIME CONSULTING PRIVATE LIMITED",
+      "website": "https://www.euprime.org",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.euprime.org/sitemap.xml",
+          "error": "404 Client Error: Not Found for url: https://www.euprime.org/sitemap.xml"
+        },
+        {
+          "url": "https://www.euprime.org/careers",
+          "error": "404 Client Error: Not Found for url: https://www.euprime.org/careers"
+        },
+        {
+          "url": "https://www.euprime.org/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.euprime.org/jobs"
+        },
+        {
+          "url": "https://www.euprime.org/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.euprime.org/join-us"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "cce108f58d4323a4d368",
+      "name": "ArtClaps",
+      "website": "https://www.artclaps.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.artclaps.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "628581a382ce971d5b90",
+      "name": "Quick Shape Pvt Ltd",
+      "website": "https://www.quickshape.net",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.quickshape.net/sitemap.xml",
+          "error": "DTD/entity declaration not allowed"
+        }
+      ],
+      "pages_checked": 6,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "28ab5781b3c62fb7f1fd",
+      "name": "KOLATHOT INFO SOLUTIONS PRIVATE LIMITED",
+      "website": "https://www.91studyio.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.91studyio.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "4798c217ff097411b127",
+      "name": "MARKETXPANDER SERVICES PRIVATE LIMITED",
+      "website": "https://www.leadsquared.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "2071f69263c41efd7582",
+      "name": "TresMoto",
+      "website": "http://www.tresmoto.in",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://www.tresmoto.in",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "72aab152b7099cc6d4be",
+      "name": "BLUTE LABS PRIVATE LIMITED",
+      "website": "https://www.blutelabs.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.blutelabs.com",
+          "error": "403 Client Error: Forbidden for url: https://www.hugedomains.com/domain_profile.cfm?d=blutelabs.com"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "3fa9b655c68f03cf1d30",
+      "name": "UNISERVICE APARTMENT SOLUTIONS LLP",
+      "website": "https://www.uniservice.in",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "hiring@uniservice.in",
+          "source_url": "https://www.uniservice.in/jobs",
+          "evidence": "hiring@uniservice.in",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:10:37.493784+00:00",
+          "first_seen": "2026-11-29T05:10:37.493784+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.uniservice.in/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.uniservice.in/join-us"
+        }
+      ],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "5775c6111daaca8eaa49",
+      "name": "AMRUTA INFO SOLUTIONS",
+      "website": "http://amrutainfosolutions.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://amrutainfosolutions.com/careers",
+          "error": "404 Client Error: Not Found for url: http://amrutainfosolutions.com/careers"
+        },
+        {
+          "url": "http://amrutainfosolutions.com/jobs",
+          "error": "404 Client Error: Not Found for url: http://amrutainfosolutions.com/jobs"
+        },
+        {
+          "url": "http://amrutainfosolutions.com/join-us",
+          "error": "404 Client Error: Not Found for url: http://amrutainfosolutions.com/join-us"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "acf2cdb6d5451c15f4a7",
+      "name": "PRAGVAMSHOO INDIA LIFE SCIENCE PRIVATE LIMITED",
+      "website": "https://www.pragvamshoo.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.pragvamshoo.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "b08b6920ab62c0227788",
+      "name": "FORM B DESIGN AND RESEARCH (OPC) PRIVATELIMITED",
+      "website": "https://www.formbdesign.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.formbdesign.com/wp-sitemap.xml",
+          "error": "404 Client Error: Not Found for url: https://www.formbdesign.com/wp-sitemap.xml"
+        },
+        {
+          "url": "https://www.formbdesign.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.formbdesign.com/careers"
+        },
+        {
+          "url": "https://www.formbdesign.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.formbdesign.com/jobs"
+        },
+        {
+          "url": "https://www.formbdesign.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.formbdesign.com/join-us"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "18599890af9c9e542d0c",
+      "name": "ALBATROSS FLYING SYSTEMS PRIVATE LIMITED",
+      "website": "https://www.albatrossflyingsystems.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.albatrossflyingsystems.com",
+          "error": "HTTPSConnectionPool(host='www.albatrossflyingsystems.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "28f361b3668fe06eebb2",
+      "name": "ILABOTIX PRIVATE LIMITED",
+      "website": "http://ilabotix.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://ilabotix.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "e8b494c4a41de9a53cb8",
+      "name": "EUPHOTIC LABS PRIVATE LIMITED",
+      "website": "https://euphotic.io",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "f0142a27f33f5c0c863c",
+      "name": "MIOTICS PRIVATE LIMITED",
+      "website": "https://www.miotics.in",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.miotics.in",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "94bca7f33b2f547de848",
+      "name": "LYCAN PRINTING SOLUTIONS PRIVATE LIMITED",
+      "website": "https://lycan3d.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://lycan3d.com",
+          "error": "HTTPSConnectionPool(host='lycan3d.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred i"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "85ae5e9f2ef789c1db7b",
+      "name": "ASLAN POWER PRIVATE LIMITED",
+      "website": "http://www.aslanpower.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://www.aslanpower.com",
+          "error": "[Errno -3] Temporary failure in name resolution"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "0016c76a80d544eb0eba",
+      "name": "IVEDTECH PRIVATE LIMITED",
+      "website": "https://www.ivedtech.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.ivedtech.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "86c7f8d84d01a0ccdb66",
+      "name": "AMLI MEDIA PRIVATE LIMITED",
+      "website": "https://amlimedia.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://amlimedia.com/careers",
+          "error": "Browser fallback: Page.goto: net::ERR_FAILED at https://amlimedia.com/careers\nCall log:\n  - navigating to \"https://amlimedia.com/careers\", waiting until \"domcontentload"
+        }
+      ],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "2e32c64b19c8afb90955",
+      "name": "need to delete this profile",
+      "website": "https://walue.biz",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://walue.biz/careers",
+          "error": "404 Client Error: Not Found for url: https://www.walue.biz/careers"
+        },
+        {
+          "url": "https://walue.biz/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.walue.biz/jobs"
+        },
+        {
+          "url": "https://walue.biz/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.walue.biz/join-us"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "6747ccca0778c67ca12e",
+      "name": "BEHANDELN MEDCARE SOLUTIONS PRIVATE LIMITED",
+      "website": "https://medapp.in",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://medapp.in",
+          "error": "[Errno -5] No address associated with hostname"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "8df5b8907a92d1258da9",
+      "name": "4MIRRORTECH INNOVATIVES PRIVATE LIMITED",
+      "website": "https://www.4mirrortech.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.4mirrortech.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "e82c366c0d993c1e9c01",
+      "name": "Adwog Solaris",
+      "website": "https://www.adwog.in",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.adwog.in",
+          "error": "HTTPSConnectionPool(host='www.adwog.in', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.adwog.in', port=443) at 0x7"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "7e387a38e6cb093e0137",
+      "name": "SUGANIL SECURITY SOLUTIONS (OPC) PRIVATELIMITED",
+      "website": "http://www.uvc-india.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://www.uvc-india.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "02232b092e39fcee46db",
+      "name": "AARABHYA SYSTEMS PRIVATE LIMITED",
+      "website": "https://aarabhya.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://aarabhya.com/sitemap.xml",
+          "error": "DTD/entity declaration not allowed"
+        },
+        {
+          "url": "https://aarabhya.com/careers",
+          "error": "Browser fallback: Page.goto: Timeout 12000ms exceeded.\nCall log:\n  - navigating to \"https://aarabhya.com/careers\", waiting until \"domcontentloaded\"\n"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "c8de34febd71e2bfdec0",
+      "name": "BIGTRUCK TECHNOLOGIES PRIVATE LIMITED",
+      "website": "http://www.bigtruck.in",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://www.bigtruck.in/careers",
+          "error": "404 Client Error: Not Found for url: https://www.bigtruck.in/careers"
+        },
+        {
+          "url": "http://www.bigtruck.in/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.bigtruck.in/jobs"
+        },
+        {
+          "url": "http://www.bigtruck.in/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.bigtruck.in/join-us"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "a95f3208c830810ffaad",
+      "name": "HELA INTERNET PRIVATE LIMITED",
+      "website": "https://adsrider.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://adsrider.com/sitemap.xml",
+          "error": "DTD/entity declaration not allowed"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "b0addd4d839aeb029f9a",
+      "name": "FEM ELEMENTEN STUDIO PRIVATE LIMITED",
+      "website": "https://www.felementen.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.felementen.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "63acc9e902b10658280b",
+      "name": "BLT BOOKLONG TRIP PRIVATE LIMITED",
+      "website": "https://www.booklongtrip.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "642df67ce43915b3e49f",
+      "name": "WANDERTRAILS SERVICES PRIVATE LIMITED",
+      "website": "https://www.wandertrails.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "bb64f41d5405b633215b",
+      "name": "AAVANA CORPORATE SOLUTIONS PRIVATE LIMITED",
+      "website": "https://blicenses.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://blicenses.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "cba6d6d6043cd0a1d38e",
+      "name": "SRISHA TRANSFORMING SOLUTIONS PRIVATE LIMITED",
+      "website": "https://www.srisharoboticsacademy.in",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.srisharoboticsacademy.in",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "5986e72f852b53e4b3bc",
+      "name": "TRIPPY WHEELS INTERNATIONAL PRIVATE LIMITED",
+      "website": "http://www.trippywheels.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://www.trippywheels.com/sitemap.xml",
+          "error": "404 Client Error: Not Found for url: http://www.trippywheels.com/sitemap.xml"
+        },
+        {
+          "url": "http://www.trippywheels.com/careers",
+          "error": "404 Client Error: Not Found for url: http://trippywheels.com/careers"
+        },
+        {
+          "url": "http://www.trippywheels.com/jobs",
+          "error": "404 Client Error: Not Found for url: http://trippywheels.com/jobs"
+        },
+        {
+          "url": "http://www.trippywheels.com/join-us",
+          "error": "404 Client Error: Not Found for url: http://trippywheels.com/join-us"
+        },
+        {
+          "url": "https://trippywheels.com/contact-us/",
+          "error": "Browser fallback: Page.goto: Timeout 12000ms exceeded.\nCall log:\n  - navigating to \"https://trippywheels.com/contact-us/\", waiting until \"domcontentloaded\"\n"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "437331c0fb0e68e17946",
+      "name": "ACRANTON TECHNOLOGIES PRIVATE LIMITED",
+      "website": "https://acranton.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Davanagere, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://acranton.com",
+          "error": "HTTPSConnectionPool(host='acranton.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert intern"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "d4d89acce8530741fbe7",
+      "name": "DIGIBOOK TECHNOLOGIES PRIVATE LIMITED",
+      "website": "https://www.kopykitab.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_career_url": "https://www.kopykitab.com/eBooks-For-Career-Development/Heed-Publication",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "341129c4434d50b17c1e",
+      "name": "CELESPHERE TECHNOLOGIES PRIVATE LIMITED",
+      "website": "https://www.celespheretech.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.celespheretech.com",
+          "error": "HTTPSConnectionPool(host='www.celespheretech.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_F"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "2060129af9c5d1cbe256",
+      "name": "REZLYTIX TECHNOLOGIES PRIVATE LIMITED",
+      "website": "https://www.rezlytix.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.rezlytix.com/sitemap.xml",
+          "error": "404 Client Error: Not Found for url: https://www.rezlytix.com/sitemap.xml"
+        },
+        {
+          "url": "https://www.rezlytix.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.rezlytix.com/jobs"
+        },
+        {
+          "url": "https://www.rezlytix.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.rezlytix.com/join-us"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "5061add5c51a30e0f7ee",
+      "name": "FORBIX SEMICON INDIA PRIVATE LIMITED",
+      "website": "https://www.forbixindia.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.forbixindia.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.forbixindia.com/jobs"
+        },
+        {
+          "url": "https://www.forbixindia.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.forbixindia.com/join-us"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "ac995970589b17eeffc5",
+      "name": "SARCON TECHNOLOGIES PRIVATE LIMITED",
+      "website": "https://www.sarcontech.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://sarcontech.com/job-career",
+          "error": "Browser fallback: Page.goto: Timeout 12000ms exceeded.\nCall log:\n  - navigating to \"https://sarcontech.com/job-career\", waiting until \"domcontentloaded\"\n"
+        }
+      ],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "1a6c14da8d37072719ba",
+      "name": "LEADSTRATEGUS PRIVATE LIMITED",
+      "website": "https://www.leadstrategus.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "mail@leadstrategus.com",
+          "source_url": "https://www.leadstrategus.com/careers",
+          "evidence": "Apply",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:10:37.493784+00:00",
+          "first_seen": "2026-11-29T05:10:37.493784+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.leadstrategus.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.leadstrategus.com/jobs"
+        }
+      ],
+      "pages_checked": 10,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "09f0bbd4dc33b6b1e9d1",
+      "name": "DYUTHI BIOSCIENCES PRIVATE LIMITED",
+      "website": "https://www.dyuthibio.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.dyuthibio.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "59fc75a75f872377ef8d",
+      "name": "ADSO NATURALS PRIVATE LIMITED",
+      "website": "https://www.adsonaturals.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.adsonaturals.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "ddc39100616576c0d88f",
+      "name": "LETSVENTURE TECHNOLOGIES PRIVATE LIMITED",
+      "website": "https://letsventure.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://letsventure.com",
+          "error": "403 Client Error: Forbidden for url: https://lvxventures.com/"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "f78035e068c80b43e83c",
+      "name": "ZAIVIC TECH-WELLNESS SOLUTIONS PRIVATE LIMITED",
+      "website": "https://www.zaivic.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.zaivic.com/contact-us",
+          "error": "404 Client Error: Not Found for url: https://www.zaivic.com/contact-us"
+        },
+        {
+          "url": "https://www.zaivic.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.zaivic.com/careers"
+        },
+        {
+          "url": "https://www.zaivic.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.zaivic.com/jobs"
+        },
+        {
+          "url": "https://www.zaivic.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.zaivic.com/join-us"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "064e26b13815d65fbd15",
+      "name": "JUS AMAZIN FOODS AND BEVERAGES PRIVATE LIMITED",
+      "website": "https://www.jusamazin.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.jusamazin.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.jusamazin.com/careers"
+        },
+        {
+          "url": "https://www.jusamazin.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.jusamazin.com/jobs"
+        },
+        {
+          "url": "https://www.jusamazin.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.jusamazin.com/join-us"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "dc2bb7c3a30f8ad82957",
+      "name": "VENLITE ENERGY LIMITED",
+      "website": "https://www.venliteenergy.co.in",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.venliteenergy.co.in",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "34ba14c412475a4290a8",
+      "name": "TAUHEED ENTERPRISES PRIVATE LIMITED",
+      "website": "https://www.myislamickart.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.myislamickart.com",
+          "error": "403 Client Error: Forbidden for url: https://www.hugedomains.com/domain_profile.cfm?d=myislamickart.com"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "1daf8cebff168d525e1c",
+      "name": "FABRIC MONDE MARKETING PRIVATE LIMITED",
+      "website": "https://www.fabricmonde.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.fabricmonde.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "33daf96f001f993d0d4b",
+      "name": "ENVITEST LABORATORIES PRIVATE LIMITED",
+      "website": "https://www.envitestlab.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.envitestlab.com",
+          "error": "403 Client Error: Forbidden for url: https://www.envitestlab.com/"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "ee0f6f92e697e9a79af9",
+      "name": "ENFYS TECHNOLOGIES LLP",
+      "website": "http://www.enfystech.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "http://www.enfystech.com",
+          "error": "HTTPConnectionPool(host='www.enfystech.com', port=80): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPConnection(host='www.enfystech.com', port=80) "
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "708b407ea7f5477bf7dc",
+      "name": "INNOVATION IMAGING TECHNOLOGIES PRIVATE LIMITED",
+      "website": "https://innvolutionimaging.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://innvolutionimaging.com",
+          "error": "[Errno -5] No address associated with hostname"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "224583d667d791ccd945",
+      "name": "RTM TECHNOLOGIES PRIVATE LIMITED",
+      "website": "https://www.pehachain.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.pehachain.com",
+          "error": "HTTPSConnectionPool(host='www.pehachain.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.pehachain.com', port=4"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "43835761e3d075c917e4",
+      "name": "NAREN MACHINE INDIA PRIVATE LIMITED",
+      "website": "https://www.machinenmotor.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.machinenmotor.com",
+          "error": "[Errno -3] Temporary failure in name resolution"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "8a4491be287e686be9c9",
+      "name": "LEANOVATE INFO-SOLUTIONS PRIVATE LIMITED",
+      "website": "https://www.leanovatesolutions.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.leanovatesolutions.com",
+          "error": "HTTPSConnectionPool(host='www.leanovatesolutions.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERI"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "34be843ba75a3ab1c842",
+      "name": "GOGREEN TECHNOLOGY SERVICES",
+      "website": "https://www.gogreentechservices.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.gogreentechservices.com",
+          "error": "[Errno -2] Name or service not known"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "055a7d2bcb8c027453f6",
+      "name": "GENERATION OF AUTOMATION SOLUTIONS PRIVATE LIMITED",
+      "website": "http://www.goasos.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru Rural, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "5462d5c9ad082333f782",
+      "name": "GIFTOLEXIA SOLUTIONS PRIVATE LIMITED",
+      "website": "https://www.giftolexia.com",
+      "discovery_source": "Startup India dataset (community)",
+      "discovery_url": "https://huggingface.co/datasets/YashJO/startup-india-2026",
+      "location": "Bengaluru, Karnataka",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.giftolexia.com/sitemap.xml",
+          "error": "404 Client Error: Not Found for url: https://www.giftolexia.com/sitemap.xml"
+        },
+        {
+          "url": "https://www.giftolexia.com/careers",
+          "error": "404 Client Error: Not Found for url: https://giftolexia.com/careers"
+        },
+        {
+          "url": "https://www.giftolexia.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://giftolexia.com/jobs"
+        },
+        {
+          "url": "https://www.giftolexia.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://giftolexia.com/join-us"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "bf75761644fafcc58f73",
+      "name": "Subscribe to Kalaari’s Newsletters",
+      "website": "https://www.cleanelectric.in",
+      "discovery_source": "Kalaari Capital portfolio candidate",
+      "discovery_url": "https://kalaari.com/portfolio/clean-electric",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.cleanelectric.in/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.cleanelectric.in/jobs"
+        },
+        {
+          "url": "https://www.cleanelectric.in/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.cleanelectric.in/join-us"
+        }
+      ],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "dda3ee7f2e9a6a8de0ad",
+      "name": "Subscribe to Kalaari’s Newsletters",
+      "website": "https://www.convin.ai",
+      "discovery_source": "Kalaari Capital portfolio candidate",
+      "discovery_url": "https://kalaari.com/portfolio/convin",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "hr@convin.ai",
+          "source_url": "https://convin.ai/glossary/contact-center-reporting",
+          "evidence": "hr@convin.ai",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:10:37.493784+00:00",
+          "first_seen": "2026-11-29T05:10:37.493784+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "5aa143a9b0a3b33f93ff",
+      "name": "Subscribe to Kalaari’s Newsletters",
+      "website": "https://www.toondemy.com",
+      "discovery_source": "Kalaari Capital portfolio candidate",
+      "discovery_url": "https://kalaari.com/portfolio/creative-galileo",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.toondemy.com/sitemap.xml",
+          "error": "404 Client Error: Not Found for url: https://www.toondemy.com/wp-sitemap.xml"
+        },
+        {
+          "url": "https://www.toondemy.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.toondemy.com/careers"
+        },
+        {
+          "url": "https://www.toondemy.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.toondemy.com/jobs"
+        },
+        {
+          "url": "https://www.toondemy.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.toondemy.com/join-us"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "9f1b77a8767127ef2028",
+      "name": "Subscribe to Kalaari’s Newsletters",
+      "website": "https://creditvidya.com",
+      "discovery_source": "Kalaari Capital portfolio candidate",
+      "discovery_url": "https://kalaari.com/portfolio/creditvidya-cred",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "aee1f87b78ebc6f9228e",
+      "name": "Subscribe to Kalaari’s Newsletters",
+      "website": "https://www.cult.fit",
+      "discovery_source": "Kalaari Capital portfolio candidate",
+      "discovery_url": "https://kalaari.com/portfolio/curefit",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.cult.fit/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.cult.fit/jobs"
+        },
+        {
+          "url": "https://www.cult.fit/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.cult.fit/join-us"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "5a904b102f638d79c931",
+      "name": "Subscribe to Kalaari’s Newsletters",
+      "website": "https://thedeconstruct.in",
+      "discovery_source": "Kalaari Capital portfolio candidate",
+      "discovery_url": "https://kalaari.com/portfolio/deconstruct",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://thedeconstruct.in/careers",
+          "error": "404 Client Error: Not Found for url: https://thedeconstruct.in/careers"
+        },
+        {
+          "url": "https://thedeconstruct.in/jobs",
+          "error": "404 Client Error: Not Found for url: https://thedeconstruct.in/jobs"
+        },
+        {
+          "url": "https://thedeconstruct.in/join-us",
+          "error": "404 Client Error: Not Found for url: https://thedeconstruct.in/join-us"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "cb51c815230f5dfa413c",
+      "name": "Ergodex Labs",
+      "website": "https://ergodex.ai",
+      "discovery_source": "Together Fund portfolio candidate",
+      "discovery_url": "https://www.together.fund/portfolio/ergodex-labs",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://ergodex.ai/sitemap.xml",
+          "error": "404 Client Error: Not Found for url: https://ergodex.ai/sitemap.xml"
+        },
+        {
+          "url": "https://ergodex.ai/careers",
+          "error": "404 Client Error: Not Found for url: https://ergodex.ai/careers"
+        },
+        {
+          "url": "https://ergodex.ai/jobs",
+          "error": "404 Client Error: Not Found for url: https://ergodex.ai/jobs"
+        },
+        {
+          "url": "https://ergodex.ai/join-us",
+          "error": "404 Client Error: Not Found for url: https://ergodex.ai/join-us"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "e026f97228f565a3167d",
+      "name": "Gibran",
+      "website": "https://gibran.ai",
+      "discovery_source": "Together Fund portfolio candidate",
+      "discovery_url": "https://www.together.fund/portfolio/gibran",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://gibran.ai/careers",
+          "error": "404 Client Error: Not Found for url: https://gibran.ai/careers"
+        },
+        {
+          "url": "https://gibran.ai/jobs",
+          "error": "404 Client Error: Not Found for url: https://gibran.ai/jobs"
+        },
+        {
+          "url": "https://gibran.ai/join-us",
+          "error": "404 Client Error: Not Found for url: https://gibran.ai/join-us"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "048cb7b64eb3f0fc64ae",
+      "name": "Hivel",
+      "website": "https://www.hivel.ai",
+      "discovery_source": "Together Fund portfolio candidate",
+      "discovery_url": "https://www.together.fund/portfolio/hivel",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "careers@hivel.ai",
+          "source_url": "https://www.hivel.ai/career/customer-success-associate",
+          "evidence": "Send your CV at careers@hivel.ai",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:10:37.493784+00:00",
+          "first_seen": "2026-11-29T05:10:37.493784+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.hivel.ai/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.hivel.ai/jobs"
+        },
+        {
+          "url": "https://www.hivel.ai/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.hivel.ai/join-us"
+        }
+      ],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "e6a1f05cbb826b2cdc9d",
+      "name": "Hunar",
+      "website": "https://www.hunar.ai",
+      "discovery_source": "Together Fund portfolio candidate",
+      "discovery_url": "https://www.together.fund/portfolio/hunar",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.hunar.ai/jobs",
+          "error": "404 Client Error: Not Found for url: https://hunar.ai/jobs"
+        },
+        {
+          "url": "https://www.hunar.ai/join-us",
+          "error": "404 Client Error: Not Found for url: https://hunar.ai/join-us"
+        }
+      ],
+      "pages_checked": 9,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "0280f10282f13605d53b",
+      "name": "Jhana",
+      "website": "https://jhana.ai",
+      "discovery_source": "Together Fund portfolio candidate",
+      "discovery_url": "https://www.together.fund/portfolio/jhana",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://jhana.ai/jobs",
+          "error": "404 Client Error: Not Found for url: https://jhana.ai/jobs"
+        },
+        {
+          "url": "https://jhana.ai/join-us",
+          "error": "404 Client Error: Not Found for url: https://jhana.ai/join-us"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
+    },
+    {
+      "id": "80e61b88423e2d5b8188",
+      "name": "Kula",
+      "website": "https://www.kula.ai",
+      "discovery_source": "Together Fund portfolio candidate",
+      "discovery_url": "https://www.together.fund/portfolio/kula",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_attempt": "2026-11-29T05:10:37.493784+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "talent@kula.ai",
+          "source_url": "https://careers.kula.ai/hire",
+          "evidence": "We'd still love to chat. Shoot your resume over to talent@kula.ai ,",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:10:37.493784+00:00",
+          "first_seen": "2026-11-29T05:10:37.493784+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T05:10:37.493784+00:00"
     }
   ]
 }

@@ -1,15 +1,15 @@
 {
   "dataset": {
-    "offset": 1000
+    "offset": 1500
   },
   "latest": {
     "dataset": {
-      "candidates": 201,
-      "new_companies": 196
+      "candidates": 98,
+      "new_companies": 98
     },
     "directories": {
       "candidates": 12,
-      "new_companies": 11
+      "new_companies": 12
     }
   },
   "directories": {
@@ -63,12 +63,30 @@
           "checked_at": "2026-11-29T05:06:25.836406+00:00",
           "matched": true
         },
-        "https://kalaari.com/portfolio/clean-electric": {},
-        "https://kalaari.com/portfolio/convin": {},
-        "https://kalaari.com/portfolio/creative-galileo": {},
-        "https://kalaari.com/portfolio/creditvidya-cred": {},
-        "https://kalaari.com/portfolio/curefit": {},
-        "https://kalaari.com/portfolio/deconstruct": {},
+        "https://kalaari.com/portfolio/clean-electric": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/convin": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/creative-galileo": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/creditvidya-cred": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/curefit": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/deconstruct": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": true
+        },
         "https://kalaari.com/portfolio/digantara": {},
         "https://kalaari.com/portfolio/dream11": {},
         "https://kalaari.com/portfolio/elasticrun": {},
@@ -175,12 +193,30 @@
           "checked_at": "2026-11-29T05:06:25.836406+00:00",
           "matched": false
         },
-        "https://www.elevationcapital.com/portfolio/cashflo": {},
-        "https://www.elevationcapital.com/portfolio/chaayos": {},
-        "https://www.elevationcapital.com/portfolio/citymall": {},
-        "https://www.elevationcapital.com/portfolio/clear": {},
-        "https://www.elevationcapital.com/portfolio/comet": {},
-        "https://www.elevationcapital.com/portfolio/composio": {},
+        "https://www.elevationcapital.com/portfolio/cashflo": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/chaayos": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/citymall": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/clear": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/comet": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/composio": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": false
+        },
         "https://www.elevationcapital.com/portfolio/country-delight": {},
         "https://www.elevationcapital.com/portfolio/curelink": {},
         "https://www.elevationcapital.com/portfolio/detect-technologies": {},
@@ -329,12 +365,30 @@
           "checked_at": "2026-11-29T05:06:25.836406+00:00",
           "matched": true
         },
-        "https://www.together.fund/portfolio/ergodex-labs": {},
-        "https://www.together.fund/portfolio/gibran": {},
-        "https://www.together.fund/portfolio/hivel": {},
-        "https://www.together.fund/portfolio/hunar": {},
-        "https://www.together.fund/portfolio/jhana": {},
-        "https://www.together.fund/portfolio/kula": {},
+        "https://www.together.fund/portfolio/ergodex-labs": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/gibran": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/hivel": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/hunar": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/jhana": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/kula": {
+          "checked_at": "2026-11-29T05:11:05.983546+00:00",
+          "matched": true
+        },
         "https://www.together.fund/portfolio/metaforms": {},
         "https://www.together.fund/portfolio/nex": {},
         "https://www.together.fund/portfolio/noumenal-ai": {},

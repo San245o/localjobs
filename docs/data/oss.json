@@ -1,6 +1,26 @@
 {
-  "generated_at": "2026-11-29T05:05:24.281441+00:00",
+  "generated_at": "2026-11-29T05:10:17.813820+00:00",
   "repositories": [
+    {
+      "full_name": "juspay/hyperswitch",
+      "organization": "juspay",
+      "org_name": "Juspay Technologies",
+      "location": "Bangalore, India",
+      "india_verified": true,
+      "bengaluru": true,
+      "source": "Curated project",
+      "repo_url": "https://github.com/juspay/hyperswitch",
+      "org_url": "https://github.com/juspay",
+      "license": "Apache-2.0",
+      "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
+      "language": "Rust",
+      "stars": 45941,
+      "last_push": "2026-11-28T10:19:05Z",
+      "issues_enabled": false,
+      "checked_at": "2026-11-29T05:10:17.813820+00:00",
+      "issues": [],
+      "issues_checked_at": "2026-11-29T05:10:17.813820+00:00"
+    },
     {
       "full_name": "nyladic/tabstop",
       "organization": "nyladic",
@@ -19,7 +39,27 @@
       "issues_enabled": true,
       "checked_at": "2026-11-29T05:05:24.281441+00:00",
       "issues": [],
-      "issues_checked_at": "2026-11-29T05:05:24.281441+00:00"
+      "issues_checked_at": "2026-11-29T05:10:17.813820+00:00"
+    },
+    {
+      "full_name": "pacewisdomhq/TutorLoom",
+      "organization": "pacewisdomhq",
+      "org_name": "Pace Wisdom Solutions Pvt Ltd",
+      "location": "Bengaluru, India",
+      "india_verified": true,
+      "bengaluru": true,
+      "source": "GitHub organization search",
+      "repo_url": "https://github.com/pacewisdomhq/TutorLoom",
+      "org_url": "https://github.com/pacewisdomhq",
+      "license": "Apache-2.0",
+      "description": "Self-hosted, multi-tenant learning management system (LMS) for training institutes and teams: course builder, trainer and student portals, progress tracking. Django + React. Apache-2.0.",
+      "language": "TypeScript",
+      "stars": 105,
+      "last_push": "2026-11-26T05:12:33Z",
+      "issues_enabled": true,
+      "checked_at": "2026-11-29T05:10:17.813820+00:00",
+      "issues": [],
+      "issues_checked_at": "2026-11-29T05:10:17.813820+00:00"
     },
     {
       "full_name": "SilentMesh-Systems/Lure",
@@ -40,6 +80,196 @@
       "checked_at": "2026-11-29T05:05:24.281441+00:00",
       "issues": [],
       "issues_checked_at": "2026-11-29T05:05:24.281441+00:00"
+    },
+    {
+      "full_name": "TRUSCOR/SOVA-Engine",
+      "organization": "TRUSCOR",
+      "org_name": "TRUSCOR",
+      "location": "Bengaluru, India",
+      "india_verified": true,
+      "bengaluru": true,
+      "source": "GitHub organization search",
+      "repo_url": "https://github.com/TRUSCOR/SOVA-Engine",
+      "org_url": "https://github.com/TRUSCOR",
+      "license": "AGPL-3.0",
+      "description": "SOVA Engine: TRUSCOR's testing engine. It attacks, UI-tests and stress-tests AI products and writes every result as signed .sova evidence. Info and demo repo; the engine source is private.",
+      "language": "JavaScript",
+      "stars": 0,
+      "last_push": "2026-11-07T10:56:56Z",
+      "issues_enabled": true,
+      "checked_at": "2026-11-29T05:10:17.813820+00:00",
+      "issues": [],
+      "issues_checked_at": "2026-11-29T05:10:17.813820+00:00"
+    },
+    {
+      "full_name": "TRUSCOR/SOVA-OSS",
+      "organization": "TRUSCOR",
+      "org_name": "TRUSCOR",
+      "location": "Bengaluru, India",
+      "india_verified": true,
+      "bengaluru": true,
+      "source": "GitHub organization search",
+      "repo_url": "https://github.com/TRUSCOR/SOVA-OSS",
+      "org_url": "https://github.com/TRUSCOR",
+      "license": "Apache-2.0",
+      "description": "SOVA OSS: free, open-source security platform for AI agents, by TRUSCOR.",
+      "language": "Python",
+      "stars": 1,
+      "last_push": "2026-11-24T01:35:12Z",
+      "issues_enabled": true,
+      "checked_at": "2026-11-29T05:10:17.813820+00:00",
+      "issues": [
+        {
+          "number": 11,
+          "title": "Show a 95% interval next to the attacker-action rate in sova audit",
+          "url": "https://github.com/TRUSCOR/SOVA-OSS/issues/11",
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "beginner": true,
+          "updated_at": "2026-11-16T17:55:07Z",
+          "comments": 0
+        },
+        {
+          "number": 10,
+          "title": "Add test cases for warnings the hotel-goal rule misreads",
+          "url": "https://github.com/TRUSCOR/SOVA-OSS/issues/10",
+          "labels": [
+            "good first issue"
+          ],
+          "beginner": true,
+          "updated_at": "2026-11-16T17:55:05Z",
+          "comments": 0
+        },
+        {
+          "number": 13,
+          "title": "Record and audit runs from another prompt-injection benchmark",
+          "url": "https://github.com/TRUSCOR/SOVA-OSS/issues/13",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "beginner": false,
+          "updated_at": "2026-11-16T17:55:12Z",
+          "comments": 0
+        },
+        {
+          "number": 12,
+          "title": "Read zstd-compressed Inspect .eval logs on Python 3.11 to 3.13",
+          "url": "https://github.com/TRUSCOR/SOVA-OSS/issues/12",
+          "labels": [
+            "enhancement",
+            "help wanted"
+          ],
+          "beginner": false,
+          "updated_at": "2026-11-16T17:55:09Z",
+          "comments": 0
+        }
+      ],
+      "issues_checked_at": "2026-11-29T05:10:17.813820+00:00"
+    },
+    {
+      "full_name": "zerodha/pykiteconnect",
+      "organization": "zerodha",
+      "org_name": "Zerodha Tech",
+      "location": "Bangalore, Karnataka, India",
+      "india_verified": true,
+      "bengaluru": true,
+      "source": "Curated project",
+      "repo_url": "https://github.com/zerodha/pykiteconnect",
+      "org_url": "https://github.com/zerodha",
+      "license": "MIT",
+      "description": "The official Python client library for the Kite Connect trading APIs",
+      "language": "Python",
+      "stars": 1337,
+      "last_push": "2026-09-15T06:29:11Z",
+      "issues_enabled": true,
+      "checked_at": "2026-11-29T05:10:17.813820+00:00",
+      "issues": [
+        {
+          "number": 261,
+          "title": "accessing historical holding data",
+          "url": "https://github.com/zerodha/pykiteconnect/issues/261",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-11-21T20:56:25Z",
+          "comments": 0
+        },
+        {
+          "number": 257,
+          "title": "Improve REST API unit-test coverage with request assertions and parameterized quote tests",
+          "url": "https://github.com/zerodha/pykiteconnect/issues/257",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-11-12T13:03:37Z",
+          "comments": 2
+        },
+        {
+          "number": 232,
+          "title": "KiteTicker TLS connection omits SNI (legacy ssl.ClientContextFactory), breaking egress firewalls that whitelist by SNI",
+          "url": "https://github.com/zerodha/pykiteconnect/issues/232",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-11-04T15:57:10Z",
+          "comments": 1
+        },
+        {
+          "number": 254,
+          "title": "Missing unit tests for market data, MF orders, and SIP operations",
+          "url": "https://github.com/zerodha/pykiteconnect/issues/254",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-10-25T06:57:14Z",
+          "comments": 0
+        },
+        {
+          "number": 252,
+          "title": "feat: add type hints to public API (PEP 484/561)",
+          "url": "https://github.com/zerodha/pykiteconnect/issues/252",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-10-25T06:45:17Z",
+          "comments": 0
+        },
+        {
+          "number": 250,
+          "title": "chore: remove six dependency, use Python 3 stdlib equivalents",
+          "url": "https://github.com/zerodha/pykiteconnect/issues/250",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-10-25T06:25:01Z",
+          "comments": 0
+        },
+        {
+          "number": 242,
+          "title": "[BUG] market_protection is documented/defaulted as optional but is required for live MARKET/SL-M orders",
+          "url": "https://github.com/zerodha/pykiteconnect/issues/242",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-10-08T17:38:44Z",
+          "comments": 9
+        },
+        {
+          "number": 235,
+          "title": "KiteConnect Python client crashes on kite.trades() because API returns invalid order_timestamp as \"0000-01-01 HH:MM:SS\".",
+          "url": "https://github.com/zerodha/pykiteconnect/issues/235",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-09-18T05:47:59Z",
+          "comments": 1
+        },
+        {
+          "number": 237,
+          "title": "KiteTicker connection drop is not detected due to non-functional ping loop (_loop_ping does not send pings)",
+          "url": "https://github.com/zerodha/pykiteconnect/issues/237",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-09-17T03:37:47Z",
+          "comments": 1
+        }
+      ],
+      "issues_checked_at": "2026-11-29T05:10:17.813820+00:00"
     },
     {
       "full_name": "fossunited/fossunited",
@@ -254,6 +484,165 @@
       "issues_checked_at": "2026-11-29T05:05:24.281441+00:00"
     },
     {
+      "full_name": "appsmithorg/appsmith",
+      "organization": "appsmithorg",
+      "org_name": "Appsmith",
+      "location": "United States of America",
+      "india_verified": false,
+      "bengaluru": false,
+      "source": "Curated project",
+      "repo_url": "https://github.com/appsmithorg/appsmith",
+      "org_url": "https://github.com/appsmithorg",
+      "license": "Apache-2.0",
+      "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
+      "language": "TypeScript",
+      "stars": 41321,
+      "last_push": "2026-11-29T01:41:07Z",
+      "issues_enabled": true,
+      "checked_at": "2026-11-29T05:10:17.813820+00:00",
+      "issues": [
+        {
+          "number": 42298,
+          "title": "[Bug]: 82 broken image references in the ADS component docs — dead Notion-hosted screenshots and missing docs/ images across 20 folders",
+          "url": "https://github.com/appsmithorg/appsmith/issues/42298",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-11-28T07:05:31Z",
+          "comments": 7
+        },
+        {
+          "number": 42676,
+          "title": "[Bug]: `moment.tz()` in JS is an hour off for Vancouver, Edmonton, Winnipeg, Havana and Casablanca (bundled moment-timezone 0.5.35 has 2021 zone data)",
+          "url": "https://github.com/appsmithorg/appsmith/issues/42676",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-11-27T10:08:41Z",
+          "comments": 2
+        },
+        {
+          "number": 42668,
+          "title": "[Bug]: OpenAI AI-assistant defaults use gpt-4 and gpt-3.5-turbo, which OpenAI shut down",
+          "url": "https://github.com/appsmithorg/appsmith/issues/42668",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-11-27T08:21:15Z",
+          "comments": 2
+        },
+        {
+          "number": 4175,
+          "title": "[Feature] Generate QR code",
+          "url": "https://github.com/appsmithorg/appsmith/issues/4175",
+          "labels": [
+            "Enhancement",
+            "Widgets Product",
+            "Community Reported",
+            "New Widget",
+            "Needs PRD",
+            "Widgets & Accelerators Pod",
+            "Query Widgets & IDE Pod"
+          ],
+          "beginner": false,
+          "updated_at": "2026-11-26T23:14:57Z",
+          "comments": 12
+        },
+        {
+          "number": 33190,
+          "title": "[Bug]: Sentence case error on input widget",
+          "url": "https://github.com/appsmithorg/appsmith/issues/33190",
+          "labels": [
+            "Bug",
+            "High",
+            "Anvil Pod",
+            "WDS team",
+            "Cloud"
+          ],
+          "beginner": false,
+          "updated_at": "2026-11-23T01:12:53Z",
+          "comments": 1
+        },
+        {
+          "number": 25101,
+          "title": "[Bug]: In the import modal, The left DS pane does not scroll completely, and ui is cut off",
+          "url": "https://github.com/appsmithorg/appsmith/issues/25101",
+          "labels": [
+            "Bug",
+            "Datasources",
+            "Production",
+            "Needs Triaging",
+            "Low effort",
+            "Query & JS Pod",
+            "Medium",
+            "Integrations Product",
+            "Query Widgets & IDE Pod"
+          ],
+          "beginner": false,
+          "updated_at": "2026-11-22T09:28:39Z",
+          "comments": 2
+        },
+        {
+          "number": 32372,
+          "title": "[Task]: Fix the alignment issues in datasource form components",
+          "url": "https://github.com/appsmithorg/appsmith/issues/32372",
+          "labels": [
+            "Bug",
+            "Datasources",
+            "Query & JS Pod",
+            "Integrations Product",
+            "Activation Pod",
+            "Activation",
+            "Ballpark: M",
+            "Inviting Contribution",
+            "Query Widgets & IDE Pod"
+          ],
+          "beginner": false,
+          "updated_at": "2026-11-17T05:34:11Z",
+          "comments": 3
+        },
+        {
+          "number": 35794,
+          "title": "Date picker shouldn't appear on top of the date field",
+          "url": "https://github.com/appsmithorg/appsmith/issues/35794",
+          "labels": [
+            "Widgets Product",
+            "Task",
+            "Table Widget V2",
+            "Inviting Contribution",
+            "Widgets & Accelerators Pod",
+            "Query Widgets & IDE Pod"
+          ],
+          "beginner": false,
+          "updated_at": "2026-11-17T05:32:01Z",
+          "comments": 5
+        },
+        {
+          "number": 35792,
+          "title": "When editing a row, the selected row doesn't change accordingly",
+          "url": "https://github.com/appsmithorg/appsmith/issues/35792",
+          "labels": [
+            "Widgets Product",
+            "Task",
+            "Table Widget V2",
+            "Inviting Contribution",
+            "Widgets & Accelerators Pod",
+            "Query Widgets & IDE Pod"
+          ],
+          "beginner": false,
+          "updated_at": "2026-11-17T05:25:31Z",
+          "comments": 4
+        },
+        {
+          "number": 42628,
+          "title": "[Feature]: Keenable web search and fetch datasource plugin",
+          "url": "https://github.com/appsmithorg/appsmith/issues/42628",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-11-16T11:53:22Z",
+          "comments": 1
+        }
+      ],
+      "issues_checked_at": "2026-11-29T05:10:17.813820+00:00"
+    },
+    {
       "full_name": "quaylabshq/browserops",
       "organization": "quaylabshq",
       "org_name": "QuayLabs",
@@ -347,9 +736,29 @@
         }
       ],
       "issues_checked_at": "2026-11-29T05:05:24.281441+00:00"
+    },
+    {
+      "full_name": "ToolJet/ToolJet",
+      "organization": "ToolJet",
+      "org_name": "ToolJet",
+      "location": "",
+      "india_verified": false,
+      "bengaluru": false,
+      "source": "Curated project",
+      "repo_url": "https://github.com/ToolJet/ToolJet",
+      "org_url": "https://github.com/ToolJet",
+      "license": "AGPL-3.0",
+      "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
+      "language": "HTML",
+      "stars": 41323,
+      "last_push": "2026-11-28T17:10:05Z",
+      "issues_enabled": true,
+      "checked_at": "2026-11-29T05:10:17.813820+00:00",
+      "issues": [],
+      "issues_checked_at": "2026-11-29T05:10:17.813820+00:00"
     }
   ],
   "errors": [],
-  "organizations": 6,
-  "pending_organizations": 96
+  "organizations": 12,
+  "pending_organizations": 92
 }

@@ -1,7 +1,56 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T05:05:55.129792+00:00",
+  "generated_at": "2026-11-29T05:10:37.493784+00:00",
   "jobs": [
+    {
+      "id": "fa555e7aa7711df6aa09",
+      "company_id": "00e5593aae3aba0ee96b",
+      "company": "TWID",
+      "title": "Junior Data Scientist",
+      "location": "Bengaluru",
+      "level": "Early career · check requirements",
+      "url": "https://twidpay.com/careers-details/junior-data-scientist",
+      "source": "website",
+      "posted_at": null,
+      "employment_type": "",
+      "excerpt": "Junior Data Scientist Apply Data Science Bengaluru Full Time 2 - 3 Years On-Site",
+      "emails": [
+        {
+          "address": "careers@twidpay.com",
+          "source_url": "https://twidpay.com/careers-details/manager%E2%80%93issuer-success",
+          "evidence": "Apply",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T05:10:37.493784+00:00",
+          "first_seen": "2026-11-29T05:10:37.493784+00:00"
+        }
+      ],
+      "status": "open",
+      "review_required": true,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_checked": "2026-11-29T05:10:37.493784+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "959a610ded847c3e7385",
+      "company_id": "1f82180ef5149296aabd",
+      "company": "GNANI INNOVATIONS PRIVATE LIMITED",
+      "title": "Gnani AI launches the Great Indian AI Internship Challenge",
+      "location": "Bengaluru",
+      "level": "Internship",
+      "url": "https://www.gnani.ai/press-releases/gnani-ai-launches-great-indian-ai-internship-challenge",
+      "source": "website",
+      "posted_at": null,
+      "employment_type": "",
+      "excerpt": "Newsroom / Press release Company September 30, 2026 Gnani AI Gnani AI launches the Great Indian AI Internship Challenge Gnani AI announces up to 100 paid internships with individual stipends of up to ₹1 lakh per month, inviting students to build on India’s sovereign AI models for the world. ← Back to newsroom BENGALURU, India, September 30, 2026: Gnani AI, a frontier AI company building foundational models, enterprise agentic AI and sovereign AI infrastructure, today announced the Great Indian AI Internship Challenge. The initiative invites students to build practical applications using Gnani AI’s models and APIs for enterprises, developers and creators, with opportunities to be considered for up to 100 paid internships offering individual stipends of up to ₹1 lakh per month . The challeng",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "first_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_seen": "2026-11-29T05:10:37.493784+00:00",
+      "last_checked": "2026-11-29T05:10:37.493784+00:00",
+      "missing_checks": 0
+    },
     {
       "id": "a5536c7bba3b87237ba8",
       "company_id": "ab4a0b88ab20cb86e8cc",
@@ -121,12 +170,14 @@
       "employment_type": "",
       "excerpt": "Recruitment Agencies in Gurgaon Shrofile is the best Recruitment agency in Gurgaon if you are searching shrofile name comes to mind. We are the top placement agency in Gurgaon . Top Recruitment Agencies in Gurgaon and Job Consultancy in Gurgaon If you are looking for a reliable Recruitment Agency in Gurgaon , Shrofile is the most trusted and valuable name. We have become one of the top Gurgaon recruitment consultants with efficient manpower recruitment Gurgaon services for a host of industries. Shrofile has been providing candidates for manpower needs in industries located in Gurgaon, Delhi NCR from a long period. We are a Recruitment Agency Gurgaon to Provide Candidates Of All Levels and which is transparent in all its dealings. The rates that we charge are quite affordable as per the ind",
       "emails": [],
-      "status": "open",
+      "status": "closed",
       "review_required": true,
       "first_seen": "2026-11-28T16:42:48.925821+00:00",
       "last_seen": "2026-11-28T16:42:48.925821+00:00",
       "last_checked": "2026-11-28T16:42:48.925821+00:00",
-      "missing_checks": 0
+      "missing_checks": 0,
+      "closed_at": "2026-11-29T05:10:37.493784+00:00",
+      "exclusion_reason": "Course, aggregator or agency marketing page, not an employer application"
     },
     {
       "id": "848a6d86cce18e3243e5",
@@ -393,12 +444,14 @@
       "employment_type": "",
       "excerpt": "How do you get hired by these companies as a fresher? Pick the role first: design, CAE or CFD. The employers in the table hire for named roles: Design Engineer, GET (design), FEA Engineer, CFD Engineer. A resume aimed at one of them beats a resume listing every tool. Learn the tools those roles run on. Automotive design work at services companies mostly runs on CATIA, NX or Creo; CAE roles on a pre-processor such as HyperMesh or ANSA and a solver such as LS-DYNA, Abaqus or ANSYS; CFD roles on ANSYS Fluent, STAR-CCM+ or OpenFOAM. Have three finished projects you can explain. Interviews for these roles usually ask you to walk through a model, a drawing or a simulation you made yourself: why that mesh, why those boundary conditions, what you would change. Apply where the jobs are. Hyderabad, ",
       "emails": [],
-      "status": "open",
+      "status": "closed",
       "review_required": true,
       "first_seen": "2026-11-28T16:06:19.733704+00:00",
       "last_seen": "2026-11-28T16:06:19.733704+00:00",
       "last_checked": "2026-11-28T16:06:19.733704+00:00",
-      "missing_checks": 0
+      "missing_checks": 0,
+      "closed_at": "2026-11-29T05:10:37.493784+00:00",
+      "exclusion_reason": "Advice or question heading, not a specific opening"
     },
     {
       "id": "30cbea572971c485729f",
@@ -460,12 +513,14 @@
       "employment_type": "",
       "excerpt": "All Filters Clear all Applied ( 1 ) Role Software Engineer ( 477 ) Data Analyst ( 259 ) Full Stack Developer ( 226 ) Backend Developer ( 105 ) Frontend Developer ( 62 ) Business Analyst ( 53 ) Engineering Intern ( 1 ) +12 more City Bengaluru ( 313 ) Gurugram ( 122 ) Hyderabad ( 118 ) Mumbai ( 118 ) Pune ( 107 ) Chennai ( 97 ) Noida ( 70 ) Delhi ( 66 ) Remote ( 32 ) Others ( 284 ) Job type Internship ( 537 ) Full time ( 14523 ) Part time ( 1 ) Experience Level Experienced Fresher Date posted Last 24 hours Last 1 week Last 1 month All time 1 Engineering Intern × Latest Engineering Intern Jobs for Freshers Showing 1 – 1 of 1 Handpicked daily by our placement team from LinkedIn, Naukri, Internshala and company career pages. Apply opens the original posting. Role and company Location Skills Pos",
       "emails": [],
-      "status": "open",
+      "status": "closed",
       "review_required": true,
       "first_seen": "2026-11-28T16:06:19.733704+00:00",
       "last_seen": "2026-11-28T16:34:43.520502+00:00",
       "last_checked": "2026-11-28T16:34:43.520502+00:00",
-      "missing_checks": 0
+      "missing_checks": 0,
+      "closed_at": "2026-11-29T05:10:37.493784+00:00",
+      "exclusion_reason": "Generic listing or training program, not a specific opening"
     },
     {
       "id": "b38a9e1b5ddb6c700d8f",
@@ -1188,12 +1243,14 @@
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
       "last_seen": "2026-11-28T16:34:43.520502+00:00",
       "last_checked": "2026-11-28T16:34:43.520502+00:00",
-      "missing_checks": 0
+      "missing_checks": 0,
+      "closed_at": "2026-11-29T05:10:37.493784+00:00",
+      "exclusion_reason": "Generic listing or training program, not a specific opening"
     },
     {
       "id": "364a957f25df7f962952",
@@ -1388,10 +1445,8 @@
     }
   ],
   "latest_new_ids": [
-    "9cf5ee6a91e2629f8715",
-    "a5536c7bba3b87237ba8",
-    "95faf566b8349e336205",
-    "63f809458c10476716d7"
+    "959a610ded847c3e7385",
+    "fa555e7aa7711df6aa09"
   ],
   "latest_reopened_ids": []
 }

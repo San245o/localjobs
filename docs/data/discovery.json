@@ -1,5 +1,5 @@
 {
-  "next_page": "https://www.peakxv.com/our-companies?e6a89e8b_page=4",
+  "next_page": "https://www.peakxv.com/our-companies",
   "profiles": {
     "https://www.peakxv.com/companies/supabase": {
       "checked_at": "2026-11-28T15:42:15.826077+00:00",
@@ -761,46 +761,166 @@
       "checked_at": "2026-11-29T05:05:55.409083+00:00",
       "matched": false
     },
-    "https://www.peakxv.com/companies/wingit": {},
-    "https://www.peakxv.com/companies/wispr-flow": {},
-    "https://www.peakxv.com/companies/wizcommerce": {},
-    "https://www.peakxv.com/companies/zanskar": {},
-    "https://www.peakxv.com/companies/onecode": {},
-    "https://www.peakxv.com/companies/zilo": {},
-    "https://www.peakxv.com/companies/zoop": {},
-    "https://www.peakxv.com/companies/10-minute-school": {},
-    "https://www.peakxv.com/companies/agrani": {},
-    "https://www.peakxv.com/companies/alaanpay": {},
-    "https://www.peakxv.com/companies/alpaca": {},
-    "https://www.peakxv.com/companies/amaani": {},
-    "https://www.peakxv.com/companies/amara-raja": {},
-    "https://www.peakxv.com/companies/ambak": {},
-    "https://www.peakxv.com/companies/amica": {},
-    "https://www.peakxv.com/companies/amnic": {},
-    "https://www.peakxv.com/companies/apna": {},
-    "https://www.peakxv.com/companies/apnaklub": {},
-    "https://www.peakxv.com/companies/apnamart": {},
-    "https://www.peakxv.com/companies/alex-ai": {},
-    "https://www.peakxv.com/companies/aretto": {},
-    "https://www.peakxv.com/companies/aricent": {},
-    "https://www.peakxv.com/companies/arintra": {},
-    "https://www.peakxv.com/companies/asg-hospital": {},
-    "https://www.peakxv.com/companies/astro": {},
-    "https://www.peakxv.com/companies/atlys": {},
-    "https://www.peakxv.com/companies/bajaj-holdings": {},
-    "https://www.peakxv.com/companies/beam": {},
-    "https://www.peakxv.com/companies/blendit-studios": {},
-    "https://www.peakxv.com/companies/bluejay": {},
-    "https://www.peakxv.com/companies/bounce": {},
-    "https://www.peakxv.com/companies/boxs": {},
-    "https://www.peakxv.com/companies/brainfish": {},
-    "https://www.peakxv.com/companies/bricknbolt": {},
-    "https://www.peakxv.com/companies/brightmoney": {},
-    "https://www.peakxv.com/companies/brightpoint": {},
-    "https://www.peakxv.com/companies/bud": {},
-    "https://www.peakxv.com/companies/buyerassist": {},
-    "https://www.peakxv.com/companies/buymed-thuocsi": {},
-    "https://www.peakxv.com/companies/c2i": {},
+    "https://www.peakxv.com/companies/wingit": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/wispr-flow": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/wizcommerce": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/zanskar": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/onecode": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/zilo": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/zoop": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/10-minute-school": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/agrani": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/alaanpay": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/alpaca": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/amaani": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/amara-raja": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/ambak": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/amica": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/amnic": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/apna": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/apnaklub": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/apnamart": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/alex-ai": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/aretto": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/aricent": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/arintra": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/asg-hospital": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/astro": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/atlys": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/bajaj-holdings": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/beam": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/blendit-studios": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/bluejay": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/bounce": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/boxs": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/brainfish": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/bricknbolt": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/brightmoney": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/brightpoint": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/bud": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/buyerassist": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/buymed-thuocsi": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/c2i": {
+      "checked_at": "2026-11-29T05:10:37.947827+00:00",
+      "matched": true
+    },
     "https://www.peakxv.com/companies/care-fi": {},
     "https://www.peakxv.com/companies/charlotte-tilbury": {},
     "https://www.peakxv.com/companies/chocolate-finance": {},
@@ -1004,6 +1124,6 @@
     "https://www.peakxv.com/companies/paras": {},
     "https://www.peakxv.com/companies/prizm": {}
   },
-  "last_checked": "2026-11-29T05:05:55.409083+00:00",
+  "last_checked": "2026-11-29T05:10:37.947827+00:00",
   "profiles_checked_this_run": 40
 }
