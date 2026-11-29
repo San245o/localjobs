@@ -19,7 +19,7 @@ from urllib.robotparser import RobotFileParser
 import requests
 from bs4 import BeautifulSoup
 
-from .core import (domain, same_domain, canonical, uid, plain, board_links, extract_emails,
+from .core import (domain, same_domain, canonical, uid, plain, board_links, extract_emails, archive_invalid_html_jobs,
                    structured_jobs, html_jobs, make_job, merge_jobs, CITY, ATS_HOSTS)
 from .portfolio import discover_portfolio
 from .bulk import discover_dataset, discover_directories, import_csv, select_companies
@@ -471,6 +471,7 @@ def _run(limit=None, discovery=True, browser=None):
     all_companies = [updated.get(c["id"], c) for c in companies]
     merged, new_ids, reopened = merge_jobs(previous["jobs"], found, complete, now)
     excluded_ids = {c["id"] for c in companies if c.get("excluded")}
+    archive_invalid_html_jobs(merged, now)
     for j in merged:
         if j["company_id"] in excluded_ids:
             j["status"] = "closed"
@@ -500,8 +501,11 @@ def _run(limit=None, discovery=True, browser=None):
     summary["browser"]["company_gains"] = {k: sum(c.get("browser_gain", {}).get(k, 0) for c in updated.values()) for k in ("pages", "jobs", "contacts", "boards")}
     if not selected:
         save_json(DATA / "companies.json", {"generated_at": now, "companies": all_companies})
+        save_json(DATA / "jobs.json", {**previous, "jobs": merged})
         save_json(DATA / "health.json", summary)
         print("No companies due for refresh; previous jobs retained.", flush=True)
+        if browser and not browser.available:
+            raise RuntimeError("Browser unavailable: " + str(browser.start_error))
         return
     if not successful:
         # Keep last good jobs snapshot; still expose failure health.
@@ -514,6 +518,8 @@ def _run(limit=None, discovery=True, browser=None):
     history.append({k: v for k, v in summary.items() if k not in ("errors", "discovery")})
     save_json(DATA / "history.json", history[-365:])
     print(json.dumps(summary, ensure_ascii=True), flush=True)
+    if browser and not browser.available:
+        raise RuntimeError("Static results saved, but browser unavailable: " + str(browser.start_error))
 
 
 if __name__ == "__main__":

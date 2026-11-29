@@ -46,6 +46,27 @@ def plain(value):
     return BeautifulSoup(html.unescape(value or ""), "html.parser").get_text(" ", strip=True)
 
 
+def html_rejection_reason(title, url):
+    """Reject content/list headings and non-application marketing destinations."""
+    if re.search(r"\?|^(?:how|why|what|when|where|which|tips|guide)\b", title.strip(), re.I):
+        return "Advice or question heading, not a specific opening"
+    if re.search(r"\b(?:latest|top|best|all)\b.*\bjobs?\b|\bjobs? for (?:freshers|graduates)|^(?:internship|training) program(?:me)?$", title.strip(), re.I):
+        return "Generic listing or training program, not a specific opening"
+    path = urlparse(url).path
+    if re.search(r"(?:^|/)(?:companies-hiring-freshers|off-campus-jobs|fast-track-program|recruitment-agenc(?:y|ies)|placement-program|courses?)(?:/|[-.]|$)", path, re.I):
+        return "Course, aggregator or agency marketing page, not an employer application"
+    return None
+
+
+def archive_invalid_html_jobs(jobs, now):
+    for job in jobs:
+        reason = html_rejection_reason(job["title"], job["url"]) if job.get("review_required") else None
+        if reason:
+            job["status"] = "closed"
+            job.setdefault("closed_at", now)
+            job["exclusion_reason"] = reason
+
+
 def eligibility(title, description=""):
     if re.search(r"\b(?:roles? open|open roles?|openings|application|opportunities|join our|our internships)\b", title, re.I):
         return None
@@ -193,6 +214,8 @@ def html_jobs(markup, url, company):
     role_headings = [h for h in headings if JUNIOR.search(h.get_text(" ", strip=True)) and len(h.get_text(" ", strip=True)) < 130]
     for h in role_headings:
         title = h.get_text(" ", strip=True)
+        if html_rejection_reason(title, url):
+            continue
         block = h.parent
         for _ in range(8):
             text = block.get_text(" ", strip=True)
@@ -202,6 +225,8 @@ def html_jobs(markup, url, company):
             if CITY.search(text) and re.search(r"\b(?:apply|resume|application|cv)\b", text, re.I) and len(text) < 16000:
                 links = [urljoin(url, a["href"]) for a in block.select("a[href]") if re.search(r"apply|details", a.get_text(" ", strip=True), re.I) and a["href"].startswith(("/", "http"))]
                 job_url = links[0] if links else url
+                if html_rejection_reason(title, job_url):
+                    break
                 j = make_job(company, canonical(url) + ":" + title, title, "Bengaluru", text, job_url, "website")
                 if j and not re.search(r"(?:position|role|applications?)\s+(?:is\s+|are\s+)?(?:closed|filled)", text, re.I):
                     j["review_required"] = True

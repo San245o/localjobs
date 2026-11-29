@@ -30,6 +30,7 @@
   "sitemap_documents_per_company": 3,
   "yc_india_candidates": true,
   "browser_workers": 3,
+  "browser_channel": "chrome",
   "browser_pages_per_run": 50,
   "browser_page_seconds": 20,
   "browser_navigation_ms": 12000,

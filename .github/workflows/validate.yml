@@ -13,7 +13,7 @@ permissions:
   contents: read
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
@@ -24,6 +24,8 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt -r requirements-browser.txt
       - run: python -m unittest discover -s tests -v
+      - name: Verify real sandboxed browser and JavaScript rendering
+        run: python -m collector.browser_smoke
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

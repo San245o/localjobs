@@ -22,7 +22,7 @@ concurrency:
 
 jobs:
   collect:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
@@ -43,12 +43,14 @@ jobs:
         env:
           OSS_GITHUB_TOKEN: ${{ github.token }}
         run: python -m collector.oss
-      - name: Install optional Playwright and Chromium
+      - name: Install Playwright and verify sandboxed Chrome
         id: chromium
         continue-on-error: true
         run: |
           pip install -r requirements-browser.txt
-          python -m playwright install --with-deps chromium
+          # The hosted image includes Chrome at Ubuntu's supported AppArmor path.
+          google-chrome --version
+          python -m collector.browser_smoke
       - name: Discover and refresh
         id: crawl
         continue-on-error: true
@@ -93,6 +95,7 @@ jobs:
           PY
     outputs:
       crawl_outcome: ${{ steps.crawl.outcome }}
+      browser_outcome: ${{ steps.chromium.outcome }}
 
   deploy:
     needs: collect
@@ -108,4 +111,9 @@ jobs:
         if: needs.collect.outputs.crawl_outcome == 'failure'
         run: |
           echo 'Crawl failed; previous listings were retained. Check collector logs.'
+          exit 1
+      - name: Surface failed browser check
+        if: needs.collect.outputs.browser_outcome == 'failure'
+        run: |
+          echo 'Chrome smoke check failed; static crawl was published. Inspect browser check logs.'
           exit 1

@@ -1,5 +1,9 @@
 # localjobs
 
+The hosted collector uses the runner's installed **Google Chrome** (`browser_channel: chrome`) with Chromium sandboxing enabled. Both PR validation and publishing run `python -m collector.browser_smoke`, which launches the real browser and extracts a JavaScript-rendered test job. A failed browser check publishes static results when possible and marks the workflow failed. This catches browser startup failures that mocked parser tests cannot detect. Local browser mode requires Chrome installed, or remove `browser_channel` to use a locally installed Playwright Chromium.
+
+HTML job matching rejects advice questions, generic internship/job lists, course signup destinations and recruitment-agency marketing pages. Previously collected matches rejected by these rules are archived with their stable IDs and history retained. This reduces known false positives; HTML matches still require checking the employer's page.
+
 A daily Bengaluru startup job radar, with company-published hiring emails and a private, browser-local application tracker.
 
 **[Open the dashboard](https://san245o.github.io/localjobs/)** · **[Workflow runs](https://github.com/San245o/localjobs/actions/workflows/update.yml)**
@@ -55,11 +59,11 @@ Tune company/page budgets, worker count, timeouts and delays in `config/settings
 
 ### Optional Chromium fallback
 
-GitHub Actions installs Playwright and Chromium and enables the browser if installation succeeds. The static collector still runs if installation or browser startup fails. Locally, install the optional dependencies and run:
+GitHub Actions installs Playwright and verifies the runner's installed Chrome before enabling browser mode. The static collector still runs if this check fails, and the workflow reports the browser failure. Locally, install Chrome and the optional dependencies, then run:
 
 ```sh
 pip install -r requirements-browser.txt
-python -m playwright install chromium
+python -m collector.browser_smoke
 python -m collector.run --browser
 ```
 

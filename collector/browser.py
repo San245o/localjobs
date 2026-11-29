@@ -82,7 +82,9 @@ class BrowserPool:
         # Keep Chromium's own sandbox enabled. A runner that cannot provide it
         # gracefully falls back to the static crawler.
         env = {k: v for k, v in os.environ.items() if k in {"PATH", "HOME", "LANG", "LC_ALL", "TMPDIR", "DISPLAY", "PLAYWRIGHT_BROWSERS_PATH"}}
-        self.browser = await self.playwright.chromium.launch(headless=True, chromium_sandbox=True, env=env, timeout=25000)
+        channel = self.settings.get("browser_channel")
+        options = {"channel": channel} if channel else {}
+        self.browser = await self.playwright.chromium.launch(headless=True, chromium_sandbox=True, env=env, timeout=25000, **options)
         self.slots = asyncio.Semaphore(max(1, self.settings.get("browser_workers", 3)))
 
     @property
@@ -189,7 +191,8 @@ class BrowserPool:
 
     def stats(self):
         return {"enabled": True, "available": self.available, "attempted": self.attempted,
-                "rendered": self.rendered, "failed": self.failed, "start_error": self.start_error}
+                "rendered": self.rendered, "failed": self.failed, "start_error": self.start_error,
+                "channel": self.settings.get("browser_channel") or "chromium"}
 
     async def _stop(self):
         try:
