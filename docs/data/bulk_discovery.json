@@ -4,12 +4,12 @@
   },
   "latest": {
     "dataset": {
-      "candidates": 98,
-      "new_companies": 98
+      "candidates": 0,
+      "new_companies": 0
     },
     "directories": {
       "candidates": 12,
-      "new_companies": 12
+      "new_companies": 10
     }
   },
   "directories": {
@@ -87,12 +87,30 @@
           "checked_at": "2026-11-29T05:11:05.983546+00:00",
           "matched": true
         },
-        "https://kalaari.com/portfolio/digantara": {},
-        "https://kalaari.com/portfolio/dream11": {},
-        "https://kalaari.com/portfolio/elasticrun": {},
-        "https://kalaari.com/portfolio/eloelo": {},
-        "https://kalaari.com/portfolio/embibe": {},
-        "https://kalaari.com/portfolio/equilibrium": {},
+        "https://kalaari.com/portfolio/digantara": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/dream11": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/elasticrun": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/eloelo": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/embibe": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/equilibrium": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": true
+        },
         "https://kalaari.com/portfolio/fanon": {},
         "https://kalaari.com/portfolio/figr": {},
         "https://kalaari.com/portfolio/haptik": {},
@@ -217,12 +235,30 @@
           "checked_at": "2026-11-29T05:11:05.983546+00:00",
           "matched": false
         },
-        "https://www.elevationcapital.com/portfolio/country-delight": {},
-        "https://www.elevationcapital.com/portfolio/curelink": {},
-        "https://www.elevationcapital.com/portfolio/detect-technologies": {},
-        "https://www.elevationcapital.com/portfolio/dextr-ai": {},
-        "https://www.elevationcapital.com/portfolio/dezerv": {},
-        "https://www.elevationcapital.com/portfolio/drivetrain": {},
+        "https://www.elevationcapital.com/portfolio/country-delight": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/curelink": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/detect-technologies": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/dextr-ai": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/dezerv": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/drivetrain": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": false
+        },
         "https://www.elevationcapital.com/portfolio/everstage": {},
         "https://www.elevationcapital.com/portfolio/factors-ai": {},
         "https://www.elevationcapital.com/portfolio/fampay": {},
@@ -389,12 +425,30 @@
           "checked_at": "2026-11-29T05:11:05.983546+00:00",
           "matched": true
         },
-        "https://www.together.fund/portfolio/metaforms": {},
-        "https://www.together.fund/portfolio/nex": {},
-        "https://www.together.fund/portfolio/noumenal-ai": {},
-        "https://www.together.fund/portfolio/ollive-ai": {},
-        "https://www.together.fund/portfolio/optexity": {},
-        "https://www.together.fund/portfolio/presentations-ai": {},
+        "https://www.together.fund/portfolio/metaforms": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/nex": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/noumenal-ai": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/ollive-ai": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/optexity": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/presentations-ai": {
+          "checked_at": "2026-11-29T06:00:47.481806+00:00",
+          "matched": true
+        },
         "https://www.together.fund/portfolio/privado": {},
         "https://www.together.fund/portfolio/protecto": {},
         "https://www.together.fund/portfolio/rapid-claims": {},

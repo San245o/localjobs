@@ -1,5 +1,5 @@
 {
-  "next_page": "https://www.peakxv.com/our-companies",
+  "next_page": "https://www.peakxv.com/our-companies?e6a89e8b_page=4",
   "profiles": {
     "https://www.peakxv.com/companies/supabase": {
       "checked_at": "2026-11-28T15:42:15.826077+00:00",
@@ -921,46 +921,166 @@
       "checked_at": "2026-11-29T05:10:37.947827+00:00",
       "matched": true
     },
-    "https://www.peakxv.com/companies/care-fi": {},
-    "https://www.peakxv.com/companies/charlotte-tilbury": {},
-    "https://www.peakxv.com/companies/chocolate-finance": {},
-    "https://www.peakxv.com/companies/claimhealth": {},
-    "https://www.peakxv.com/companies/classplus": {},
-    "https://www.peakxv.com/companies/climes-io": {},
-    "https://www.peakxv.com/companies/cloudphysician": {},
-    "https://www.peakxv.com/companies/cognizant-technology": {},
-    "https://www.peakxv.com/companies/cuemath": {},
-    "https://www.peakxv.com/companies/curatio-healthcare": {},
-    "https://www.peakxv.com/companies/cybrilla": {},
-    "https://www.peakxv.com/companies/dashtoon": {},
-    "https://www.peakxv.com/companies/dehaat": {},
-    "https://www.peakxv.com/companies/digantara": {},
-    "https://www.peakxv.com/companies/distyl-ai": {},
-    "https://www.peakxv.com/companies/ditto-ai": {},
-    "https://www.peakxv.com/companies/dubbing-ai": {},
-    "https://www.peakxv.com/companies/equilibrium": {},
-    "https://www.peakxv.com/companies/felo-ai": {},
-    "https://www.peakxv.com/companies/fitbudd": {},
-    "https://www.peakxv.com/companies/foodics": {},
-    "https://www.peakxv.com/companies/gamestock": {},
-    "https://www.peakxv.com/companies/genesis-colors": {},
-    "https://www.peakxv.com/companies/hyou-fine-jewelry": {},
-    "https://www.peakxv.com/companies/round1-ai": {},
-    "https://www.peakxv.com/companies/gvk-biosciences": {},
-    "https://www.peakxv.com/companies/harper-insure": {},
-    "https://www.peakxv.com/companies/health-factory": {},
-    "https://www.peakxv.com/companies/hippo-video": {},
-    "https://www.peakxv.com/companies/incore-semiconductors": {},
-    "https://www.peakxv.com/companies/last9": {},
-    "https://www.peakxv.com/companies/locad": {},
-    "https://www.peakxv.com/companies/lyskraft": {},
-    "https://www.peakxv.com/companies/medgenome": {},
-    "https://www.peakxv.com/companies/moglix": {},
-    "https://www.peakxv.com/companies/moladin": {},
-    "https://www.peakxv.com/companies/nirmata": {},
-    "https://www.peakxv.com/companies/octro": {},
-    "https://www.peakxv.com/companies/one-championship": {},
-    "https://www.peakxv.com/companies/openborder": {},
+    "https://www.peakxv.com/companies/care-fi": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/charlotte-tilbury": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/chocolate-finance": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/claimhealth": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/classplus": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/climes-io": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/cloudphysician": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/cognizant-technology": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/cuemath": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/curatio-healthcare": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/cybrilla": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/dashtoon": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/dehaat": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/digantara": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/distyl-ai": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/ditto-ai": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/dubbing-ai": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/equilibrium": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/felo-ai": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/fitbudd": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/foodics": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/gamestock": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/genesis-colors": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/hyou-fine-jewelry": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/round1-ai": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/gvk-biosciences": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/harper-insure": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/health-factory": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/hippo-video": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/incore-semiconductors": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/last9": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/locad": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/lyskraft": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/medgenome": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/moglix": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/moladin": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/nirmata": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/octro": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/one-championship": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/openborder": {
+      "checked_at": "2026-11-29T06:00:04.832950+00:00",
+      "matched": false
+    },
     "https://www.peakxv.com/companies/otoklix": {},
     "https://www.peakxv.com/companies/parseable": {},
     "https://www.peakxv.com/companies/pintarnya": {},
@@ -1124,6 +1244,6 @@
     "https://www.peakxv.com/companies/paras": {},
     "https://www.peakxv.com/companies/prizm": {}
   },
-  "last_checked": "2026-11-29T05:10:37.947827+00:00",
+  "last_checked": "2026-11-29T06:00:04.832950+00:00",
   "profiles_checked_this_run": 40
 }

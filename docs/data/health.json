@@ -1,12 +1,16 @@
 {
-  "generated_at": "2026-11-29T05:10:37.493784+00:00",
-  "companies_total": 875,
-  "companies_attempted": 162,
-  "companies_reached": 91,
-  "roles_seen": 2,
-  "new_jobs": 2,
+  "generated_at": "2026-11-29T06:00:04.551566+00:00",
+  "companies_total": 913,
+  "companies_attempted": 53,
+  "companies_reached": 51,
+  "roles_seen": 24,
+  "new_jobs": 23,
   "reopened_jobs": 0,
   "errors": [
+    {
+      "source": "Startup India dataset",
+      "error": "HTTPSConnectionPool(host='datasets-server.huggingface.co', port=443): Read timed out. (read timeout=15)"
+    },
     {
       "source": "NSRCEL",
       "error": "No explicit company links found; will retry"
@@ -17,14 +21,39 @@
     "peakxv": true,
     "brave": false
   },
-  "new_company_attempts": 162,
-  "companies_with_contacts": 66,
+  "new_company_attempts": 34,
+  "shared_sources": {
+    "checked_at": "2026-11-29T06:00:04.551566+00:00",
+    "sources": [
+      {
+        "name": "ConorsCode/open-jobs-data",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "status": "ok",
+        "snapshot_at": "2026-11-28T14:50:28.364Z",
+        "rows_scanned": 37654,
+        "accepted": 16,
+        "stale_local_rows": 0,
+        "malformed_local_rows": 0
+      },
+      {
+        "name": "elliottdehn/open-jobs board registry",
+        "url": "https://github.com/elliottdehn/open-jobs",
+        "license": "CC0-1.0",
+        "status": "ok",
+        "new_board_leads": 22,
+        "note": "Historical registry; each candidate board is checked live. No frozen jobs imported."
+      }
+    ],
+    "errors": []
+  },
+  "companies_with_contacts": 70,
   "unattempted_companies": 0,
   "discovery_sources": {
     "Peak XV portfolio · India candidate": {
-      "companies": 128,
-      "attempted": 128,
-      "with_contacts": 11
+      "companies": 152,
+      "attempted": 152,
+      "with_contacts": 14
     },
     "YC community directory": {
       "companies": 90,
@@ -47,28 +76,33 @@
       "with_contacts": 28
     },
     "Kalaari Capital portfolio candidate": {
-      "companies": 17,
-      "attempted": 17,
-      "with_contacts": 1
+      "companies": 21,
+      "attempted": 21,
+      "with_contacts": 2
     },
     "Together Fund portfolio candidate": {
-      "companies": 18,
-      "attempted": 18,
+      "companies": 24,
+      "attempted": 24,
       "with_contacts": 4
+    },
+    "ConorsCode shared feed · employer site unresolved": {
+      "companies": 4,
+      "attempted": 0,
+      "with_contacts": 0
     }
   },
   "browser": {
     "enabled": true,
     "available": true,
     "attempted": 50,
-    "rendered": 43,
-    "failed": 7,
+    "rendered": 44,
+    "failed": 6,
     "start_error": null,
     "channel": "chrome",
     "company_gains": {
-      "pages": 36,
+      "pages": 37,
       "jobs": 0,
-      "contacts": 0,
+      "contacts": 1,
       "boards": 0
     }
   }

@@ -1,6 +1,216 @@
 {
-  "generated_at": "2026-11-29T05:10:17.813820+00:00",
+  "generated_at": "2026-11-29T05:59:45.497736+00:00",
   "repositories": [
+    {
+      "full_name": "focusbae/focusbae",
+      "organization": "focusbae",
+      "org_name": "FocusBae",
+      "location": "Bengaluru, India",
+      "india_verified": true,
+      "bengaluru": true,
+      "source": "GitHub organization search",
+      "repo_url": "https://github.com/focusbae/focusbae",
+      "org_url": "https://github.com/focusbae",
+      "license": "MIT",
+      "description": "Free, open-source Mac app that records any meeting with no bot, transcribes it on-device, and tracks who promised what.",
+      "language": "JavaScript",
+      "stars": 3,
+      "last_push": "2026-11-25T06:53:59Z",
+      "issues_enabled": true,
+      "checked_at": "2026-11-29T05:59:45.497736+00:00",
+      "issues": [
+        {
+          "number": 7,
+          "title": "Homebrew cask",
+          "url": "https://github.com/focusbae/focusbae/issues/7",
+          "labels": [
+            "enhancement",
+            "good first issue",
+            "area: distribution"
+          ],
+          "beginner": true,
+          "updated_at": "2026-10-07T05:47:03Z",
+          "comments": 0
+        },
+        {
+          "number": 10,
+          "title": "Bring your own AI key (optional cloud speech and AI)",
+          "url": "https://github.com/focusbae/focusbae/issues/10",
+          "labels": [
+            "enhancement",
+            "area: ai",
+            "privacy"
+          ],
+          "beginner": false,
+          "updated_at": "2026-10-07T05:47:17Z",
+          "comments": 0
+        },
+        {
+          "number": 9,
+          "title": "Import from Granola",
+          "url": "https://github.com/focusbae/focusbae/issues/9",
+          "labels": [
+            "enhancement",
+            "help wanted",
+            "area: notes"
+          ],
+          "beginner": false,
+          "updated_at": "2026-10-07T05:47:07Z",
+          "comments": 0
+        },
+        {
+          "number": 8,
+          "title": "Local MCP server: ask Claude or ChatGPT about your ledger",
+          "url": "https://github.com/focusbae/focusbae/issues/8",
+          "labels": [
+            "enhancement",
+            "area: ledger",
+            "privacy"
+          ],
+          "beginner": false,
+          "updated_at": "2026-10-07T05:47:05Z",
+          "comments": 0
+        },
+        {
+          "number": 6,
+          "title": "Benchmark Qwen3-ASR for Hindi and mixed Hindi-English",
+          "url": "https://github.com/focusbae/focusbae/issues/6",
+          "labels": [
+            "help wanted",
+            "area: transcription"
+          ],
+          "beginner": false,
+          "updated_at": "2026-10-07T05:47:02Z",
+          "comments": 0
+        },
+        {
+          "number": 5,
+          "title": "Import M4A, MP3 and MP4 files; transcribe a recording again",
+          "url": "https://github.com/focusbae/focusbae/issues/5",
+          "labels": [
+            "enhancement",
+            "help wanted",
+            "area: transcription"
+          ],
+          "beginner": false,
+          "updated_at": "2026-10-07T05:46:59Z",
+          "comments": 0
+        },
+        {
+          "number": 4,
+          "title": "On-device meeting summaries with templates",
+          "url": "https://github.com/focusbae/focusbae/issues/4",
+          "labels": [
+            "enhancement",
+            "area: ai"
+          ],
+          "beginner": false,
+          "updated_at": "2026-10-07T05:46:57Z",
+          "comments": 0
+        },
+        {
+          "number": 3,
+          "title": "Recognise the same voice across recordings",
+          "url": "https://github.com/focusbae/focusbae/issues/3",
+          "labels": [
+            "enhancement",
+            "area: speakers"
+          ],
+          "beginner": false,
+          "updated_at": "2026-10-07T05:46:55Z",
+          "comments": 0
+        },
+        {
+          "number": 2,
+          "title": "Detect meetings and offer to record",
+          "url": "https://github.com/focusbae/focusbae/issues/2",
+          "labels": [
+            "enhancement",
+            "area: recording"
+          ],
+          "beginner": false,
+          "updated_at": "2026-10-07T05:46:53Z",
+          "comments": 0
+        }
+      ],
+      "issues_checked_at": "2026-11-29T05:59:45.497736+00:00"
+    },
+    {
+      "full_name": "gcc-gitam-blr/contributor-wall",
+      "organization": "gcc-gitam-blr",
+      "org_name": "GitHub Community Club(GCC) GITAM Blr",
+      "location": "Bengaluru, India",
+      "india_verified": true,
+      "bengaluru": true,
+      "source": "GitHub organization search",
+      "repo_url": "https://github.com/gcc-gitam-blr/contributor-wall",
+      "org_url": "https://github.com/gcc-gitam-blr",
+      "license": "MIT",
+      "description": "A contribution-graph style wall of GitHub Community GITAM members. Add yourself with one pull request, a hands-on first open source contribution, then pick up open issues to improve the site.",
+      "language": "HTML",
+      "stars": 0,
+      "last_push": "2026-10-23T12:36:49Z",
+      "issues_enabled": true,
+      "checked_at": "2026-11-29T05:59:45.497736+00:00",
+      "issues": [
+        {
+          "number": 3,
+          "title": "Filter the wall by year",
+          "url": "https://github.com/gcc-gitam-blr/contributor-wall/issues/3",
+          "labels": [
+            "good first issue"
+          ],
+          "beginner": true,
+          "updated_at": "2026-10-23T09:38:45Z",
+          "comments": 0
+        },
+        {
+          "number": 2,
+          "title": "Add a search box that highlights squares",
+          "url": "https://github.com/gcc-gitam-blr/contributor-wall/issues/2",
+          "labels": [
+            "good first issue"
+          ],
+          "beginner": true,
+          "updated_at": "2026-10-23T09:38:43Z",
+          "comments": 0
+        },
+        {
+          "number": 1,
+          "title": "Show GitHub avatars on the wall",
+          "url": "https://github.com/gcc-gitam-blr/contributor-wall/issues/1",
+          "labels": [
+            "good first issue"
+          ],
+          "beginner": true,
+          "updated_at": "2026-10-23T09:38:41Z",
+          "comments": 0
+        },
+        {
+          "number": 6,
+          "title": "Check that each username is a real GitHub account",
+          "url": "https://github.com/gcc-gitam-blr/contributor-wall/issues/6",
+          "labels": [
+            "good first issue"
+          ],
+          "beginner": true,
+          "updated_at": "2026-10-23T09:17:14Z",
+          "comments": 0
+        },
+        {
+          "number": 4,
+          "title": "Accessibility pass",
+          "url": "https://github.com/gcc-gitam-blr/contributor-wall/issues/4",
+          "labels": [
+            "good first issue"
+          ],
+          "beginner": true,
+          "updated_at": "2026-10-23T09:17:08Z",
+          "comments": 0
+        }
+      ],
+      "issues_checked_at": "2026-11-29T05:59:45.497736+00:00"
+    },
     {
       "full_name": "juspay/hyperswitch",
       "organization": "juspay",
@@ -20,6 +230,86 @@
       "checked_at": "2026-11-29T05:10:17.813820+00:00",
       "issues": [],
       "issues_checked_at": "2026-11-29T05:10:17.813820+00:00"
+    },
+    {
+      "full_name": "Liyagent/liyagent",
+      "organization": "Liyagent",
+      "org_name": "Liyagent",
+      "location": "Bengaluru, India",
+      "india_verified": true,
+      "bengaluru": true,
+      "source": "GitHub organization search",
+      "repo_url": "https://github.com/Liyagent/liyagent",
+      "org_url": "https://github.com/Liyagent",
+      "license": "Apache-2.0",
+      "description": "Command line, audit evidence verifier and examples for Liyagent, the self-hosted platform for governed AI agents.",
+      "language": "Python",
+      "stars": 0,
+      "last_push": "2026-10-08T08:56:48Z",
+      "issues_enabled": true,
+      "checked_at": "2026-11-29T05:59:45.497736+00:00",
+      "issues": [],
+      "issues_checked_at": "2026-11-29T05:59:45.497736+00:00"
+    },
+    {
+      "full_name": "manyxlabs/gloss",
+      "organization": "manyxlabs",
+      "org_name": "Manyx Labs",
+      "location": "Bengaluru, India",
+      "india_verified": true,
+      "bengaluru": true,
+      "source": "GitHub organization search",
+      "repo_url": "https://github.com/manyxlabs/gloss",
+      "org_url": "https://github.com/manyxlabs",
+      "license": "MIT",
+      "description": "Read documents next to a canvas for your thinking. Free, private, in your browser.",
+      "language": "TypeScript",
+      "stars": 0,
+      "last_push": "2026-11-23T17:01:25Z",
+      "issues_enabled": true,
+      "checked_at": "2026-11-29T05:59:45.497736+00:00",
+      "issues": [],
+      "issues_checked_at": "2026-11-29T05:59:45.497736+00:00"
+    },
+    {
+      "full_name": "manyxlabs/photo-resizer",
+      "organization": "manyxlabs",
+      "org_name": "Manyx Labs",
+      "location": "Bengaluru, India",
+      "india_verified": true,
+      "bengaluru": true,
+      "source": "GitHub organization search",
+      "repo_url": "https://github.com/manyxlabs/photo-resizer",
+      "org_url": "https://github.com/manyxlabs",
+      "license": "MIT",
+      "description": "Free form and paperwork tools: exam photo and signature resizing, passport photos, PDF compression, Aadhaar masking, rent receipts and GST invoices. Runs in the browser.",
+      "language": "TypeScript",
+      "stars": 0,
+      "last_push": "2026-11-23T15:13:28Z",
+      "issues_enabled": true,
+      "checked_at": "2026-11-29T05:59:45.497736+00:00",
+      "issues": [],
+      "issues_checked_at": "2026-11-29T05:59:45.497736+00:00"
+    },
+    {
+      "full_name": "manyxlabs/website",
+      "organization": "manyxlabs",
+      "org_name": "Manyx Labs",
+      "location": "Bengaluru, India",
+      "india_verified": true,
+      "bengaluru": true,
+      "source": "GitHub organization search",
+      "repo_url": "https://github.com/manyxlabs/website",
+      "org_url": "https://github.com/manyxlabs",
+      "license": "MIT",
+      "description": "The Manyx Labs website: manyxlabs.com",
+      "language": "TypeScript",
+      "stars": 0,
+      "last_push": "2026-11-23T15:11:21Z",
+      "issues_enabled": true,
+      "checked_at": "2026-11-29T05:59:45.497736+00:00",
+      "issues": [],
+      "issues_checked_at": "2026-11-29T05:59:45.497736+00:00"
     },
     {
       "full_name": "nyladic/tabstop",
@@ -79,7 +369,7 @@
       "issues_enabled": true,
       "checked_at": "2026-11-29T05:05:24.281441+00:00",
       "issues": [],
-      "issues_checked_at": "2026-11-29T05:05:24.281441+00:00"
+      "issues_checked_at": "2026-11-29T05:59:45.497736+00:00"
     },
     {
       "full_name": "TRUSCOR/SOVA-Engine",
@@ -443,9 +733,9 @@
       "description": "Low code web framework for real world applications, in Python and Javascript",
       "language": "Python",
       "stars": 11173,
-      "last_push": "2026-11-29T03:17:08Z",
+      "last_push": "2026-11-29T05:37:11Z",
       "issues_enabled": true,
-      "checked_at": "2026-11-29T05:05:24.281441+00:00",
+      "checked_at": "2026-11-29T05:59:45.497736+00:00",
       "issues": [
         {
           "number": 14234,
@@ -643,6 +933,170 @@
       "issues_checked_at": "2026-11-29T05:10:17.813820+00:00"
     },
     {
+      "full_name": "hoppscotch/hoppscotch",
+      "organization": "hoppscotch",
+      "org_name": "Hoppscotch",
+      "location": "",
+      "india_verified": false,
+      "bengaluru": false,
+      "source": "Curated project",
+      "repo_url": "https://github.com/hoppscotch/hoppscotch",
+      "org_url": "https://github.com/hoppscotch",
+      "license": "MIT",
+      "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
+      "language": "TypeScript",
+      "stars": 81012,
+      "last_push": "2026-11-27T13:31:56Z",
+      "issues_enabled": true,
+      "checked_at": "2026-11-29T05:59:45.497736+00:00",
+      "issues": [
+        {
+          "number": 1376,
+          "title": "[feature]: Better error message for first-time-users: No 'Access-Control-Allow-Origin' header is present ",
+          "url": "https://github.com/hoppscotch/hoppscotch/issues/1376",
+          "labels": [
+            "good first issue",
+            "discussion"
+          ],
+          "beginner": true,
+          "updated_at": "2026-10-04T04:57:19Z",
+          "comments": 31
+        },
+        {
+          "number": 6837,
+          "title": "[feature]: Allow creating and duplicating environments to Personal Workspace from a shared workspace",
+          "url": "https://github.com/hoppscotch/hoppscotch/issues/6837",
+          "labels": [
+            "feature"
+          ],
+          "beginner": false,
+          "updated_at": "2026-11-28T22:30:32Z",
+          "comments": 2
+        },
+        {
+          "number": 4103,
+          "title": "[bug]: Double-click on a request that has been processed by the search (these requests are from the collection) to jump to the wrong request",
+          "url": "https://github.com/hoppscotch/hoppscotch/issues/4103",
+          "labels": [
+            "bug",
+            "need testing"
+          ],
+          "beginner": false,
+          "updated_at": "2026-11-28T09:40:33Z",
+          "comments": 0
+        },
+        {
+          "number": 5236,
+          "title": "[feature]: Support sse response in rest panel",
+          "url": "https://github.com/hoppscotch/hoppscotch/issues/5236",
+          "labels": [
+            "feature"
+          ],
+          "beginner": false,
+          "updated_at": "2026-11-27T18:26:00Z",
+          "comments": 3
+        },
+        {
+          "number": 6836,
+          "title": "[feature]: Bump pinned axios, zod and qs in @hoppscotch/cli",
+          "url": "https://github.com/hoppscotch/hoppscotch/issues/6836",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-11-26T09:57:47Z",
+          "comments": 0
+        },
+        {
+          "number": 6833,
+          "title": "[bug]: Ctrl + S not working",
+          "url": "https://github.com/hoppscotch/hoppscotch/issues/6833",
+          "labels": [
+            "bug",
+            "need testing"
+          ],
+          "beginner": false,
+          "updated_at": "2026-11-25T09:48:06Z",
+          "comments": 0
+        },
+        {
+          "number": 6831,
+          "title": "OAuth 2.0 PKCE code_verifier is generated with Math.random",
+          "url": "https://github.com/hoppscotch/hoppscotch/issues/6831",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-11-25T01:50:30Z",
+          "comments": 0
+        },
+        {
+          "number": 6830,
+          "title": "[bug]: Unable to log in/open login url",
+          "url": "https://github.com/hoppscotch/hoppscotch/issues/6830",
+          "labels": [
+            "bug",
+            "need testing"
+          ],
+          "beginner": false,
+          "updated_at": "2026-11-24T15:01:37Z",
+          "comments": 0
+        },
+        {
+          "number": 870,
+          "title": "[feature]: Sync Collections with Git repo",
+          "url": "https://github.com/hoppscotch/hoppscotch/issues/870",
+          "labels": [
+            "feature",
+            "help wanted",
+            "discussion"
+          ],
+          "beginner": false,
+          "updated_at": "2026-11-24T14:04:58Z",
+          "comments": 69
+        },
+        {
+          "number": 6803,
+          "title": "Secret environment values are not shared by the runner and the editor",
+          "url": "https://github.com/hoppscotch/hoppscotch/issues/6803",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-11-24T04:14:15Z",
+          "comments": 1
+        },
+        {
+          "number": 6816,
+          "title": "[bug]: Disabling SMTP reports success when email is the only sign-in provider",
+          "url": "https://github.com/hoppscotch/hoppscotch/issues/6816",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-11-21T09:45:18Z",
+          "comments": 0
+        },
+        {
+          "number": 6809,
+          "title": "[bug]: cURL import fails on Charles Proxy exports with escaped double quotes (\\\"), --data-binary, and --compressed",
+          "url": "https://github.com/hoppscotch/hoppscotch/issues/6809",
+          "labels": [
+            "bug",
+            "need testing"
+          ],
+          "beginner": false,
+          "updated_at": "2026-11-20T06:56:50Z",
+          "comments": 2
+        },
+        {
+          "number": 4266,
+          "title": "[bug]: Mqtt over Websockets always uses port 8081",
+          "url": "https://github.com/hoppscotch/hoppscotch/issues/4266",
+          "labels": [
+            "bug",
+            "need testing"
+          ],
+          "beginner": false,
+          "updated_at": "2026-11-19T05:49:02Z",
+          "comments": 2
+        }
+      ],
+      "issues_checked_at": "2026-11-29T05:59:45.497736+00:00"
+    },
+    {
       "full_name": "quaylabshq/browserops",
       "organization": "quaylabshq",
       "org_name": "QuayLabs",
@@ -658,7 +1112,7 @@
       "stars": 7,
       "last_push": "2026-09-23T22:52:36Z",
       "issues_enabled": true,
-      "checked_at": "2026-11-29T05:05:24.281441+00:00",
+      "checked_at": "2026-11-29T05:59:45.497736+00:00",
       "issues": [],
       "issues_checked_at": "2026-11-29T05:05:24.281441+00:00"
     },
@@ -678,7 +1132,7 @@
       "stars": 1662,
       "last_push": "2026-11-29T02:00:18Z",
       "issues_enabled": true,
-      "checked_at": "2026-11-29T05:05:24.281441+00:00",
+      "checked_at": "2026-11-29T05:59:45.497736+00:00",
       "issues": [
         {
           "number": 48,
@@ -759,6 +1213,6 @@
     }
   ],
   "errors": [],
-  "organizations": 12,
-  "pending_organizations": 92
+  "organizations": 17,
+  "pending_organizations": 88
 }
