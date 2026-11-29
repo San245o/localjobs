@@ -4,6 +4,7 @@ const $$ = s => [...document.querySelectorAll(s)];
 const KEY = 'localjobs.progress.v1';
 let jobs = [], companies = [], health = {}, progress = {}, view = 'all', filters = new Set(['open']), limit = 30;
 let filtered = [], storageOK = true;
+let oss = {repositories:[],errors:[]};
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeURL = u => { try {const p = new URL(u);return ['http:', 'https:'].includes(p.protocol) ? p.href : '#';} catch {return '#';} };
 const external = u => `href="${esc(safeURL(u))}" target="_blank" rel="noopener noreferrer"`;
@@ -45,6 +46,7 @@ function counts(){
   $('#nav-new').textContent=newCount;
   $('#nav-saved').textContent=Object.values(progress).filter(p=>p.saved).length;
   $('#nav-applied').textContent=appliedCount;
+  $('#nav-oss').textContent=new Set((oss.repositories||[]).map(r=>r.organization.toLowerCase())).size;
 }
 function filteredJobs(){
   const query=$('#search').value.toLowerCase().trim(), level=$('#level').value;
@@ -73,16 +75,47 @@ function jobCard(j,index){
   if(due) tags.push('<span class="tag review">Follow-up due</span>');
   return `<article class="job"><div class="company-mark" style="background:${palette[0]};color:${palette[1]}">${esc(initials(j.company))}</div><div class="job-main"><h3 class="job-title"><button class="title-button" data-detail="${j.id}">${esc(j.title)}</button>${fresh(j)?'<span class="tag fresh">NEW TODAY</span>':''}</h3><div class="job-meta"><span class="company-name">${esc(j.company)}</span><span class="separator">·</span><span>${esc(j.location.length>90?'Bengaluru · see details':j.location)}</span><span class="separator">·</span><span>${j.source==='website'?'Company careers':esc(j.source.split(':')[0])}</span></div><div class="tags">${tags.join('')}</div><div class="job-date">Found ${date(j.first_seen)}${j.posted_at?' · Posted '+date(j.posted_at):''} · Last seen ${date(j.last_seen)}</div></div><div class="job-actions"><button class="icon-button save ${p.saved?'is-saved':''}" data-save="${j.id}" aria-label="${p.saved?'Unsave':'Save'} ${esc(j.title)}" aria-pressed="${!!p.saved}">${p.saved?'◆':'◇'}</button><div><a class="button secondary" ${external(j.url)}>View role ↗</a><label class="applied-control"><input type="checkbox" data-applied="${j.id}" ${p.applied?'checked':''}>Applied</label></div></div></article>`;
 }
+function ossRows(){
+  const query=$('#search').value.toLowerCase().trim().split(/\s+/).filter(Boolean), language=$('#oss-language').value, kind=$('#oss-kind').value, location=$('#oss-location').value;
+  const rows=(oss.repositories||[]).filter(r=>{
+    if(age(r.checked_at)>30||age(r.last_push)>120)return false;
+    if(language&&r.language!==language)return false;
+    if(location==='india'&&!r.india_verified)return false;
+    if(location==='bengaluru'&&!r.bengaluru)return false;
+    const issues=age(r.issues_checked_at)<=14?(r.issues||[]):[];
+    if(kind==='beginner'&&!issues.some(i=>i.beginner))return false;
+    if(kind==='issues'&&!issues.length)return false;
+    return query.every(w=>[r.full_name,r.org_name,r.location,r.language,r.description,...issues.flatMap(i=>[i.title,...(i.labels||[])])].join(' ').toLowerCase().includes(w));
+  });
+  return rows.sort((a,b)=>{
+    const count=r=>age(r.issues_checked_at)<=14?(r.issues||[]).filter(i=>i.beginner).length:0;
+    return count(b)-count(a)||Number(!!b.bengaluru)-Number(!!a.bengaluru)||Date.parse(b.last_push)-Date.parse(a.last_push);
+  });
+}
+function ossCard(r){
+  const issues=age(r.issues_checked_at)<=14?(r.issues||[]):[];
+  const visible=$('#oss-kind').value==='beginner'?issues.filter(i=>i.beginner):issues;
+  const location=r.location||'Location not published';
+  return '<article class="contact"><div class="oss-content"><h3><a '+external(r.repo_url)+'>'+esc(r.full_name)+'</a></h3><p>'+esc(r.org_name)+' · '+esc(location)+' · '+esc(r.language||'Language not listed')+'</p><div class="tags"><span class="tag">'+esc(r.license)+'</span><span class="tag">'+(Number(r.stars)||0).toLocaleString()+' stars</span><span class="tag">'+esc(r.source)+'</span>'+(r.bengaluru?'<span class="tag fresh">Bengaluru</span>':r.india_verified?'<span class="tag">India</span>':'<span class="tag review">India link unverified</span>')+'</div><p>'+esc(r.description)+'</p><p>Last pushed '+date(r.last_push)+' · Issue snapshot '+date(r.issues_checked_at)+'</p><h4>Contribution leads</h4>'+(visible.length?visible.slice(0,5).map(i=>'<p><a '+external(i.url)+'>&#35;'+Number(i.number)+' '+esc(i.title)+'</a> '+(i.beginner?'<span class="tag fresh">Beginner label</span>':'')+'<small> · Unassigned at last check · '+date(i.updated_at)+'</small></p>').join(''):'<p>No recent unassigned issues verified. Browse the repository directly.</p>')+'<div class="contact-actions"><a class="button secondary" '+external(r.org_url)+'>Organization ↗</a><a class="button secondary" '+external(r.repo_url+'/issues')+'>All issues ↗</a><a class="button secondary" '+external(r.repo_url+'/pulls')+'>Pull requests ↗</a></div></div></article>';
+}
+function renderOSS(){
+  const rows=ossRows();
+  $('#result-count').textContent=rows.length+' repositories · '+new Set(rows.map(r=>r.organization.toLowerCase())).size+' organizations';
+  $('#list').innerHTML='<div class="health-summary">Public repositories with recognized open-source licenses and recent commits. Unassigned issues are leads, not permission to claim them; read contribution guidelines and check for existing PRs. Organization location is self-reported; curated projects without verified geography are labeled. <br>Last OSS refresh: '+date(oss.generated_at)+(oss.errors?.length?' · '+oss.errors.length+' source errors':'')+'</div>'+(rows.length?rows.slice(0,limit).map(ossCard).join(''):'<div class="empty"><strong>No matching repositories yet.</strong>Try fewer filters, or check after the next OSS discovery run.</div>');
+  filtered=rows;$('#load-more').hidden=rows.length<=limit;
+}
+
 function render(){
   counts();
-  const titles={all:['Find your next opportunity','A growing list. A fresh start every day.'],new:['A fresh set of possibilities','First discovered today, in India time. Posting dates may be earlier.'],saved:['Worth a closer look','Your shortlist, ready when you are.'],applied:['Every application is a step forward','Your application history, including archived opportunities.'],contacts:['A more direct connection','Company-published hiring contacts. Check evidence and follow the employer’s instructions.'],sources:['Know where it comes from','Discovery coverage, successful checks, and sources that need attention.']};
+  const titles={all:['Find your next opportunity','A growing list. A fresh start every day.'],new:['A fresh set of possibilities','First discovered today, in India time. Posting dates may be earlier.'],saved:['Worth a closer look','Your shortlist, ready when you are.'],applied:['Every application is a step forward','Your application history, including archived opportunities.'],contacts:['A more direct connection','Company-published hiring contacts. Check evidence and follow the employer’s instructions.'],oss:['Build in the open','Discover active engineering organizations, licensed repositories and unassigned contribution leads.'],sources:['Know where it comes from','Discovery coverage, successful checks, and sources that need attention.']};
   $('#view-title').textContent=titles[view][0];$('#view-subtitle').textContent=titles[view][1];$('#breadcrumb-view').textContent=view==='all'?'Opportunities':view[0].toUpperCase()+view.slice(1);
   $$('.nav-item').forEach(b=>{b.classList.toggle('active',b.dataset.view===view);b.setAttribute('aria-current',b.dataset.view===view?'page':'false');});
   $$('.chip').forEach(b=>{b.classList.toggle('active',filters.has(b.dataset.filter));b.setAttribute('aria-pressed',filters.has(b.dataset.filter));});
-  $('#level').hidden=['contacts','sources'].includes(view);$('#sort').hidden=['contacts','sources'].includes(view);$('.filter-chips').hidden=['contacts','sources'].includes(view);
+  $('#level').hidden=['contacts','sources','oss'].includes(view);$('#sort').hidden=['contacts','sources','oss'].includes(view);$('.filter-chips').hidden=['contacts','sources','oss'].includes(view);for(const id of ['#oss-language','#oss-kind','#oss-location'])$(id).hidden=view!=='oss';$('#search').placeholder=view==='oss'?'Search repositories, languages, issues…':'Search roles, companies, skills…';
   $('#load-more').hidden=true;
   const query=$('#search').value.toLowerCase().trim();
-  if(view==='contacts'){
+  if(view==='oss'){renderOSS();}
+  else if(view==='contacts'){
     const contacts=contactRows().filter(c=>`${c.company} ${c.address}`.toLowerCase().includes(query));
     $('#result-count').textContent=`${contacts.length} published contacts`;
     $('#list').innerHTML=contacts.length?contacts.map(c=>`<article class="contact"><div><h3>${esc(c.company)} ${age(c.last_verified)>30?'<span class="tag review">Recheck source</span>':''}</h3><a href="${esc(emailLink(c.address))}">${esc(c.address)}</a><p>Last verified ${date(c.last_verified)} · Hiring status depends on the role</p></div><div class="contact-actions"><button class="button secondary" data-copy="${esc(c.address)}">Copy email</button><a class="button secondary" ${external(c.source_url)}>Source evidence ↗</a></div></article>`).join(''):'<div class="empty"><strong>No matching published contacts.</strong>Company emails appear only after a source confirms them.</div>';
@@ -90,7 +123,7 @@ function render(){
   }else if(view==='sources'){
     const rows=companies.filter(c=>`${c.name} ${c.website} ${c.crawl_status}`.toLowerCase().includes(query)).sort((a,b)=>a.name.localeCompare(b.name));
     $('#result-count').textContent=`${rows.length} companies in discovery`;
-    $('#list').innerHTML=`<div class="health-summary"><strong>Scheduled for 8:17 AM IST daily.</strong> GitHub may delay a scheduled run.<br>Latest attempt: ${date(health.generated_at)} · ${health.companies_reached||0}/${health.companies_attempted||0} companies reached · ${health.new_jobs||0} newly discovered roles.<br>Discovery: curated company sites + YC community directory${health.discovery?.peakxv?' + Peak XV portfolio':''}${health.discovery?.brave?' + Brave search':''}. <a href="https://github.com/San245o/localjobs/actions" target="_blank" rel="noopener noreferrer">View Actions runs ↗</a>${(health.errors||[]).map(e=>`<p>${esc(e.source)}: ${esc(e.error)}</p>`).join('')}</div>`+rows.map(c=>`<div class="health-row"><div><strong><a ${external(c.website)}>${esc(c.name)}</a></strong><small>${esc(c.discovery_source)} · Last success ${date(c.last_success)}</small></div><span class="health-status ${esc(c.crawl_status||'failed')}">${esc(c.crawl_status||'queued')}</span><div class="health-errors">${c.pages_checked||0} pages · ${(c.boards||[]).length} supported boards · ${(c.emails||[]).length} contacts${(c.errors||[]).slice(0,2).map(e=>`<div>${esc(e.error)}</div>`).join('')}</div></div>`).join('');
+    $('#list').innerHTML=`<div class="health-summary"><strong>Scheduled for 8:17 AM, 2:17 PM and 8:17 PM IST.</strong> GitHub may delay a scheduled run.<br>Latest attempt: ${date(health.generated_at)} · ${health.companies_reached||0}/${health.companies_attempted||0} companies reached · ${health.new_jobs||0} newly discovered roles.<br>Discovery: curated company sites + YC community directory${health.discovery?.peakxv?' + Peak XV portfolio':''}${health.discovery?.brave?' + Brave search':''}. <a href="https://github.com/San245o/localjobs/actions" target="_blank" rel="noopener noreferrer">View Actions runs ↗</a>${(health.errors||[]).map(e=>`<p>${esc(e.source)}: ${esc(e.error)}</p>`).join('')}</div>`+rows.map(c=>`<div class="health-row"><div><strong><a ${external(c.website)}>${esc(c.name)}</a></strong><small>${esc(c.discovery_source)} · Last success ${date(c.last_success)}</small></div><span class="health-status ${esc(c.crawl_status||'failed')}">${esc(c.crawl_status||'queued')}</span><div class="health-errors">${c.pages_checked||0} pages · ${(c.boards||[]).length} supported boards · ${(c.emails||[]).length} contacts${(c.errors||[]).slice(0,2).map(e=>`<div>${esc(e.error)}</div>`).join('')}</div></div>`).join('');
     filtered=rows;
   }else{
     filtered=filteredJobs();$('#result-count').textContent=`${filtered.length} opportunities`;
@@ -106,7 +139,7 @@ function detail(id){
   $('#detail').showModal();
 }
 function exportList(){
-  const columns=view==='contacts'?['company','address','source_url','last_verified']:view==='sources'?['name','website','discovery_source','crawl_status','last_success']:['company','title','location','level','url','first_seen','posted_at','last_seen','status','emails','applied','notes'];
+  const columns=view==='oss'?['organization','org_name','full_name','location','license','language','stars','repo_url','org_url','last_push','issues_checked_at']:view==='contacts'?['company','address','source_url','last_verified']:view==='sources'?['name','website','discovery_source','crawl_status','last_success']:['company','title','location','level','url','first_seen','posted_at','last_seen','status','emails','applied','notes'];
   const csv=[columns,...filtered.map(row=>columns.map(k=>k==='emails'?(row.emails||[]).map(e=>e.address).join('; '):k==='applied'?!!progress[row.id]?.applied:k==='notes'?progress[row.id]?.notes||'':row[k]??''))].map(row=>row.map(v=>{let s=String(v);if(/^[=+@\-\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';}).join(',')).join('\r\n');
   download(`localjobs-${view}-${today()}.csv`,'\ufeff'+csv,'text/csv;charset=utf-8');
 }
@@ -120,7 +153,7 @@ document.addEventListener('click',async e=>{
 });
 document.addEventListener('change',e=>{if(e.target.matches('[data-applied]')){const id=e.target.dataset.applied;updateProgress(id,{applied:e.target.checked,appliedDate:e.target.checked?(progress[id]?.appliedDate||today()):''});toast(e.target.checked?'Application recorded. You’ve taken a step.':'Application tick removed.');}});
 $('#search').addEventListener('input',()=>{limit=30;render();});
-$('#level').addEventListener('change',render);$('#sort').addEventListener('change',render);
+$('#level').addEventListener('change',render);$('#sort').addEventListener('change',render);for(const id of ['#oss-language','#oss-kind','#oss-location'])$(id).addEventListener('change',()=>{limit=30;render();});
 $('#load-more').onclick=()=>{limit+=30;render();};
 $('#backup').onclick=backup;$('#footer-backup').onclick=backup;$('#export-list').onclick=exportList;
 $('#restore').onclick=()=>$('#import-file').click();
@@ -132,6 +165,8 @@ async function init(){
   try{
     const paths=['jobs','companies','health'];const responses=await Promise.all(paths.map(async p=>{const r=await fetch(`data/${p}.json`,{cache:'no-cache'});if(!r.ok)throw new Error(p+' data unavailable');return r.json();}));
     jobs=responses[0].jobs||[];companies=responses[1].companies||[];health=responses[2];
+    try{const r=await fetch('data/oss.json',{cache:'no-cache'});if(r.ok)oss=await r.json();}catch{}
+    $('#oss-language').innerHTML='<option value="">All languages</option>'+[...new Set((oss.repositories||[]).map(r=>r.language).filter(Boolean))].sort().map(s=>'<option value="'+esc(s)+'">'+esc(s)+'</option>').join('');
     $('#updated').textContent='Last refresh '+date(responses[0].generated_at);
     if(age(responses[0].generated_at)>2){$('#stale-warning').hidden=false;$('#stale-warning').textContent='The job data is more than two days old. Check Sources & health or the GitHub Actions run.';}
     if(!storageOK){$('#stale-warning').hidden=false;$('#stale-warning').textContent='Browser storage is unavailable or your saved data could not be read. Export progress before leaving.';}
