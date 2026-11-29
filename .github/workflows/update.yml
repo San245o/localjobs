@@ -38,11 +38,6 @@ jobs:
           node-version: '22'
       - name: Verify tracking and frontend filters
         run: node --test tests/frontend.test.cjs
-      - name: Discover open-source organizations and contribution leads
-        continue-on-error: true
-        env:
-          OSS_GITHUB_TOKEN: ${{ github.token }}
-        run: python -m collector.oss
       - name: Install Playwright and verify sandboxed Chrome
         id: chromium
         continue-on-error: true
@@ -63,6 +58,11 @@ jobs:
           else
             python -m collector.run
           fi
+      - name: Discover open-source organizations and contribution leads
+        continue-on-error: true
+        env:
+          OSS_GITHUB_TOKEN: ${{ github.token }}
+        run: python -m collector.oss
       - name: Commit listings and source health
         run: |
           git config user.name 'github-actions[bot]'

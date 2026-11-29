@@ -80,7 +80,7 @@ def repo_record(row, org, source, now):
         return None
     if (row.get("owner") or {}).get("type") != "Organization" or license_id not in LICENSES:
         return None
-    if timestamp(now) - timestamp(row.get("pushed_at")) > timedelta(days=120):
+    if timestamp(now) - timestamp(row.get("pushed_at")) > timedelta(days=45):
         return None
     owner = name.split("/")[0]
     loc = (org or {}).get("location") or ""
@@ -90,6 +90,7 @@ def repo_record(row, org, source, now):
             "org_url": "https://github.com/" + owner, "license": license_id,
             "description": (row.get("description") or "")[:500], "language": row.get("language") or "",
             "stars": row.get("stargazers_count", 0), "last_push": row.get("pushed_at"),
+            "default_branch": row.get("default_branch") or "main",
             "issues_enabled": bool(row.get("has_issues")), "checked_at": now}
 
 
@@ -100,7 +101,7 @@ def issue_record(row, repo, now):
     labels = [str(x.get("name", "")) for x in row.get("labels", []) if isinstance(x, dict)]
     if any(re.search(r"\b(?:duplicate|invalid|wontfix|spam|not.planned|assigned|in.progress)\b", x, re.I) for x in labels):
         return None
-    if timestamp(now) - timestamp(row.get("updated_at")) > timedelta(days=120):
+    if timestamp(now) - timestamp(row.get("updated_at")) > timedelta(days=30):
         return None
     return {"number": number, "title": (row.get("title") or "")[:240],
             "url": repo["repo_url"] + "/issues/" + str(number), "labels": labels[:12],
@@ -125,13 +126,22 @@ def inspect_issues(api, repo, now):
     return sorted(found.values(), key=lambda x: (x["beginner"], x["updated_at"] or ""), reverse=True)[:15]
 
 
-def collect(api, old, state, seeds, now, org_budget=4, seed_budget=4, repo_budget=8):
+def collect(api, old, state, seeds, now, org_budget=4, seed_budget=4, repo_budget=8, project_meta=None, company_links=None):
     state = dict(state or {})
     repos = {r["full_name"].lower(): r for r in old.get("repositories", [])}
     pending = state.setdefault("pending", [])
     pages = state.setdefault("pages", {})
     checked = state.setdefault("checked", {})
     errors = []
+    project_meta = project_meta or {}
+    linked = state.setdefault('company_links', {})
+    for lead in company_links or []:
+        login = lead.get('login', '')
+        if not ORG_RE.fullmatch(login):
+            continue
+        linked[login.lower()] = lead
+        if login not in pending and timestamp(now)-timestamp(checked.get(login.lower())) >= timedelta(days=14):
+            pending.insert(0, login)
     index = int(state.get("query_index", 0)) % len(QUERIES)
     if not pending:
         query = QUERIES[index]
@@ -169,6 +179,9 @@ def collect(api, old, state, seeds, now, org_budget=4, seed_budget=4, repo_budge
                 org = api.get("/orgs/" + owner)
                 r = repo_record(row, org, "Curated project", now)
                 if r:
+                    meta = project_meta.get(name.lower())
+                    if meta:
+                        r.update(startup_project=True, company_name=meta['company'], company_url=meta['website'], product_category=meta['category'])
                     key = r["full_name"].lower()
                     repos[key] = {**repos.get(key, {}), **r}
                 else:
@@ -180,12 +193,16 @@ def collect(api, old, state, seeds, now, org_budget=4, seed_budget=4, repo_budge
         login = pending[0]
         try:
             org = api.get("/orgs/" + login)
-            if org.get("type") == "Organization" and INDIA.search(org.get("location") or ""):
+            company_link = linked.get(login.lower())
+            if org.get("type") == "Organization" and (company_link or INDIA.search(org.get("location") or "")):
                 rows = api.get("/orgs/" + login + "/repos", type="public", sort="pushed", direction="desc", per_page=20)
                 if not isinstance(rows, list):
                     raise ValueError("Unexpected repositories payload")
                 eligible = [r for row in rows if (r := repo_record(row, org, "GitHub organization search", now))]
                 for r in eligible[:3]:
+                    if company_link:
+                        r.update(source='Company website link', company_linked=True, company_name=company_link.get('company'),
+                                 company_url=company_link.get('website'), company_link_evidence=company_link.get('evidence_url'))
                     key = r["full_name"].lower()
                     repos[key] = {**repos.get(key, {}), **r}
             checked[login.lower()] = now
@@ -211,6 +228,19 @@ def collect(api, old, state, seeds, now, org_budget=4, seed_budget=4, repo_budge
                 r.update(fresh)
             r["issues"] = inspect_issues(api, r, now)
             r["issues_checked_at"] = now
+            if r.get('startup_project') or r.get('company_linked'):
+                # Link the actual guide GitHub reports; do not invent file paths.
+                try:
+                    profile = api.get('/repos/' + r['full_name'] + '/community/profile')
+                    guide = (profile.get('files') or {}).get('contributing') or {}
+                    r['contributing_url'] = guide.get('html_url') or r['repo_url'] + '/contribute'
+                    closed = api.get('/repos/' + r['full_name'] + '/pulls', state='closed', sort='updated', direction='desc', per_page=10)
+                    merged_dates = [p['merged_at'] for p in closed if p.get('merged_at')]
+                    r['last_merged_pr_at'] = max(merged_dates, default=None)
+                    r['recent_merged_prs'] = sum(timestamp(now)-timestamp(d)<=timedelta(days=30) for d in merged_dates)
+                    r['activity_checked_at'] = now
+                except Exception as e:
+                    r['activity_error'] = str(e)[:140]
         except Exception as e:
             errors.append(r["full_name"] + ": " + str(e)[:150])
             if "status 404" in str(e):
@@ -232,10 +262,16 @@ def main():
     settings = load(ROOT / "config/settings.json", {})
     old = load(DATA, {"repositories": []})
     seeds = load(ROOT / "config/oss_seeds.json", [])
+    projects = load(ROOT / 'config/oss_projects.json', [])
+    project_meta = {p['repo'].lower():p for p in projects if REPO_RE.fullmatch(p.get('repo',''))}
+    seeds = list(dict.fromkeys(seeds + [p['repo'] for p in projects]))
+    companies = load(ROOT / 'docs/data/companies.json', {}).get('companies', [])
+    company_links = [{**lead, 'company':c['name'], 'website':c['website']} for c in companies if not c.get('excluded')
+                     for lead in c.get('github_org_candidates', []) if timestamp(now_iso())-timestamp(lead.get('last_seen'))<=timedelta(days=30)]
     state = load(STATE, {})
     api = GitHub(settings.get("oss_api_requests", 45))
     result, state = collect(api, old, state, seeds, now_iso(), settings.get("oss_orgs_per_run", 4),
-                            settings.get("oss_seeds_per_run", 4), settings.get("oss_repos_per_run", 8))
+                            settings.get("oss_seeds_per_run", 4), settings.get("oss_repos_per_run", 8), project_meta, company_links)
     save(DATA, result)
     save(STATE, state)
     print(json.dumps({"oss_organizations": result["organizations"], "oss_repositories": len(result["repositories"]),

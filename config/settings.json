@@ -42,8 +42,8 @@
   "dataset_pages_per_run": 5,
   "directory_profiles_per_run": 24,
   "new_company_fraction": 0.5,
-  "oss_api_requests": 45,
-  "oss_orgs_per_run": 4,
-  "oss_seeds_per_run": 4,
-  "oss_repos_per_run": 8
+  "oss_api_requests": 220,
+  "oss_orgs_per_run": 6,
+  "oss_seeds_per_run": 30,
+  "oss_repos_per_run": 24
 }

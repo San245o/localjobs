@@ -26,6 +26,7 @@ from .bulk import discover_dataset, discover_directories, import_csv, select_com
 from .site_discovery import page_links, priority, sitemap_links
 from .browser import BrowserPool, dynamic_candidate
 from .shared_sources import collect as collect_shared
+from .oss_links import company_github_links
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "docs" / "data"
@@ -343,6 +344,10 @@ def crawl_company(company, now, browser=None):
                     boards[b["kind"] + ":" + b["slug"]] = b
                 continue
             successful.append(final)
+            published_orgs = {x['login'].lower(): x for x in c.get('github_org_candidates', [])}
+            for lead in company_github_links(markup, final, c['website']):
+                published_orgs[lead['login'].lower()] = {**lead, 'last_seen':now}
+            c['github_org_candidates'] = list(published_orgs.values())
             for email in extract_emails(markup, final, c["website"]):
                 contacts[email["address"]] = {**email, "last_verified": now}
             for b in board_links(markup, final):

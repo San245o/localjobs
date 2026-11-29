@@ -1,5 +1,31 @@
 # localjobs
 
+## Startup contribution radar
+
+Open Source defaults to the **Startup / product projects** filter. The curated
+list in `config/oss_projects.json` currently contains 21 product-company
+projects, including Composio, Plane, Unstract, Appwrite, Firecrawl, Trigger.dev,
+Kestra, Mem0, Unsloth, Zep, Onlook, ToolJet, Appsmith and Hoppscotch. This
+describes the project's product/company association, not a verified funding
+stage or hiring claim. Geography comes separately from the organization's
+self-reported GitHub location; the list includes global projects.
+
+The collector requires recognized open-source licenses, a repository push
+within 45 days, and unassigned issues updated within 30 days. Click **Start
+contributing** for the actual guide reported by GitHub, or GitHub's contribution
+page if no guide is reported. A recent-merged-PR signal samples the ten most
+recently updated closed PRs; it is evidence of some review activity, not a
+maintainer response-time or hiring guarantee. Read the guide, inspect existing
+PRs and discuss a useful change before investing substantial effort.
+
+Company crawls also retain GitHub organization links published in navigation,
+footer/social links, or matching the company's website brand. These candidates
+feed the OSS organization queue after each job crawl. They are labelled as
+company-linked discovery, not proof that every linked repository is a product.
+API work is bounded at 220 requests per scheduled run, up to 30 curated seeds,
+six organizations and 24 issue snapshots. Mixed or unrecognized license metadata
+is excluded from automatic listing rather than presumed permissive.
+
 ## Freshness and community source integrations
 
 The dashboard now defaults to **employer-posted within the last seven days**.
