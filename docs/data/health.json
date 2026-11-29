@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T06:00:04.551566+00:00",
-  "companies_total": 913,
-  "companies_attempted": 53,
-  "companies_reached": 51,
-  "roles_seen": 24,
-  "new_jobs": 23,
+  "generated_at": "2026-11-29T06:04:50.454363+00:00",
+  "companies_total": 944,
+  "companies_attempted": 31,
+  "companies_reached": 28,
+  "roles_seen": 17,
+  "new_jobs": 1,
   "reopened_jobs": 0,
   "errors": [
     {
@@ -21,9 +21,9 @@
     "peakxv": true,
     "brave": false
   },
-  "new_company_attempts": 34,
+  "new_company_attempts": 31,
   "shared_sources": {
-    "checked_at": "2026-11-29T06:00:04.551566+00:00",
+    "checked_at": "2026-11-29T06:04:50.454363+00:00",
     "sources": [
       {
         "name": "ConorsCode/open-jobs-data",
@@ -41,19 +41,19 @@
         "url": "https://github.com/elliottdehn/open-jobs",
         "license": "CC0-1.0",
         "status": "ok",
-        "new_board_leads": 22,
+        "new_board_leads": 0,
         "note": "Historical registry; each candidate board is checked live. No frozen jobs imported."
       }
     ],
     "errors": []
   },
-  "companies_with_contacts": 70,
+  "companies_with_contacts": 77,
   "unattempted_companies": 0,
   "discovery_sources": {
     "Peak XV portfolio · India candidate": {
-      "companies": 152,
-      "attempted": 152,
-      "with_contacts": 14
+      "companies": 171,
+      "attempted": 171,
+      "with_contacts": 17
     },
     "YC community directory": {
       "companies": 90,
@@ -76,14 +76,14 @@
       "with_contacts": 28
     },
     "Kalaari Capital portfolio candidate": {
-      "companies": 21,
-      "attempted": 21,
+      "companies": 27,
+      "attempted": 27,
       "with_contacts": 2
     },
     "Together Fund portfolio candidate": {
-      "companies": 24,
-      "attempted": 24,
-      "with_contacts": 4
+      "companies": 30,
+      "attempted": 30,
+      "with_contacts": 8
     },
     "ConorsCode shared feed · employer site unresolved": {
       "companies": 4,
@@ -94,15 +94,15 @@
   "browser": {
     "enabled": true,
     "available": true,
-    "attempted": 50,
-    "rendered": 44,
-    "failed": 6,
+    "attempted": 33,
+    "rendered": 30,
+    "failed": 3,
     "start_error": null,
     "channel": "chrome",
     "company_gains": {
-      "pages": 37,
+      "pages": 23,
       "jobs": 0,
-      "contacts": 1,
+      "contacts": 0,
       "boards": 0
     }
   }

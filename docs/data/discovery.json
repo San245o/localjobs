@@ -1,5 +1,5 @@
 {
-  "next_page": "https://www.peakxv.com/our-companies?e6a89e8b_page=4",
+  "next_page": "https://www.peakxv.com/our-companies",
   "profiles": {
     "https://www.peakxv.com/companies/supabase": {
       "checked_at": "2026-11-28T15:42:15.826077+00:00",
@@ -1081,46 +1081,166 @@
       "checked_at": "2026-11-29T06:00:04.832950+00:00",
       "matched": false
     },
-    "https://www.peakxv.com/companies/otoklix": {},
-    "https://www.peakxv.com/companies/parseable": {},
-    "https://www.peakxv.com/companies/pintarnya": {},
-    "https://www.peakxv.com/companies/practo": {},
-    "https://www.peakxv.com/companies/qure-ai": {},
-    "https://www.peakxv.com/companies/rigi": {},
-    "https://www.peakxv.com/companies/sarvagram": {},
-    "https://www.peakxv.com/companies/semaai": {},
-    "https://www.peakxv.com/companies/shipsy": {},
-    "https://www.peakxv.com/companies/shopup": {},
-    "https://www.peakxv.com/companies/skillmatics": {},
-    "https://www.peakxv.com/companies/slintel": {},
-    "https://www.peakxv.com/companies/toddle": {},
-    "https://www.peakxv.com/companies/tokopedia": {},
-    "https://www.peakxv.com/companies/vasan-health-care": {},
-    "https://www.peakxv.com/companies/watchtowr": {},
-    "https://www.peakxv.com/companies/aampe": {},
-    "https://www.peakxv.com/companies/avataar": {},
-    "https://www.peakxv.com/companies/bifrost": {},
-    "https://www.peakxv.com/companies/bitespeed": {},
-    "https://www.peakxv.com/companies/canary-mail": {},
-    "https://www.peakxv.com/companies/checkbox": {},
-    "https://www.peakxv.com/companies/clearfeed": {},
-    "https://www.peakxv.com/companies/clickhouse": {},
-    "https://www.peakxv.com/companies/convosight-fka-bd-parenting": {},
-    "https://www.peakxv.com/companies/epsilo": {},
-    "https://www.peakxv.com/companies/gan-ai": {},
-    "https://www.peakxv.com/companies/gumlet": {},
-    "https://www.peakxv.com/companies/inferless-fka-peak-performer": {},
-    "https://www.peakxv.com/companies/clouted": {},
-    "https://www.peakxv.com/companies/manatal": {},
-    "https://www.peakxv.com/companies/mem0": {},
-    "https://www.peakxv.com/companies/mod-io": {},
-    "https://www.peakxv.com/companies/pix-ai": {},
-    "https://www.peakxv.com/companies/powerplay": {},
-    "https://www.peakxv.com/companies/procol": {},
-    "https://www.peakxv.com/companies/rapidcanvas": {},
-    "https://www.peakxv.com/companies/relevance-ai": {},
-    "https://www.peakxv.com/companies/richpanel": {},
-    "https://www.peakxv.com/companies/tigerhall": {},
+    "https://www.peakxv.com/companies/otoklix": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/parseable": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/pintarnya": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/practo": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/qure-ai": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/rigi": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/sarvagram": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/semaai": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/shipsy": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/shopup": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/skillmatics": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/slintel": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/toddle": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/tokopedia": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/vasan-health-care": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/watchtowr": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/aampe": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/avataar": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/bifrost": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/bitespeed": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/canary-mail": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/checkbox": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/clearfeed": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/clickhouse": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/convosight-fka-bd-parenting": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/epsilo": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/gan-ai": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/gumlet": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/inferless-fka-peak-performer": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/clouted": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/manatal": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/mem0": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/mod-io": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/pix-ai": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/powerplay": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/procol": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/rapidcanvas": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/relevance-ai": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/richpanel": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/tigerhall": {
+      "checked_at": "2026-11-29T06:04:50.707064+00:00",
+      "matched": false
+    },
     "https://www.peakxv.com/companies/tinvio": {},
     "https://www.peakxv.com/companies/unravel-carbon": {},
     "https://www.peakxv.com/companies/ai-rudder": {},
@@ -1244,6 +1364,6 @@
     "https://www.peakxv.com/companies/paras": {},
     "https://www.peakxv.com/companies/prizm": {}
   },
-  "last_checked": "2026-11-29T06:00:04.832950+00:00",
+  "last_checked": "2026-11-29T06:04:50.707064+00:00",
   "profiles_checked_this_run": 40
 }

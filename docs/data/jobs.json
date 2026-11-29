@@ -1,7 +1,36 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T06:00:04.551566+00:00",
+  "generated_at": "2026-11-29T06:04:50.454363+00:00",
   "jobs": [
+    {
+      "id": "4d18d0ed94464c0be43c",
+      "company_id": "347d1d0bea3e9932875e",
+      "company": "Runable",
+      "title": "GTM Intern (Brand & New Distribution)",
+      "location": "Bengaluru",
+      "level": "Internship",
+      "url": "https://runable.com/careers/gtm-intern-brand-new-distribution",
+      "source": "website",
+      "posted_at": null,
+      "employment_type": "",
+      "excerpt": "GTM Intern (Brand & New Distribution) Runable · Full-time internship · In person, Bangalore What we're building Runable helps people build, grow, and run their businesses with AI agents. The work spans products customers use, agents that act across tools, our own GPU inference, and payment integrations with financial partners around the world. We use our own product to build and test interactive artifacts and designs. Our agents monitor security around the clock, investigate and fix production issues, and detect abuse and enforce bans. We experiment with models and how they behave. This is already part of how we work. We question the starting assumptions. When the existing approach to remote desktops was not good enough, we built Tilt in Rust to rethink the noVNC stack and protocol. We wan",
+      "emails": [
+        {
+          "address": "team@runable.com",
+          "source_url": "https://runable.com/careers/product-engineer-payments",
+          "evidence": "Role details Department Engineering Location Bangalore Work type On-site Employment Full time Experience Evidence of shipping and owning production products Skills Product engineering TypeScript payment integrations distributed systems Postgres observability Apply for this role",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T06:04:50.454363+00:00",
+          "first_seen": "2026-11-29T06:04:50.454363+00:00"
+        }
+      ],
+      "status": "open",
+      "review_required": true,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_checked": "2026-11-29T06:04:50.454363+00:00",
+      "missing_checks": 0
+    },
     {
       "id": "ee6ea35bb14158d778d3",
       "company_id": "d328b0e88a926539e4d3",
@@ -28,8 +57,8 @@
         "observed_at": "2026-11-28T14:49:28.270Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-11-29T06:00:04.551566+00:00",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_checked": "2026-11-29T06:04:50.454363+00:00",
       "missing_checks": 0
     },
     {
@@ -58,8 +87,8 @@
         "observed_at": "2026-11-28T14:49:47.020Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-11-29T06:00:04.551566+00:00",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_checked": "2026-11-29T06:04:50.454363+00:00",
       "missing_checks": 0
     },
     {
@@ -88,8 +117,8 @@
         "observed_at": "2026-11-28T14:49:28.270Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-11-29T06:00:04.551566+00:00",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_checked": "2026-11-29T06:04:50.454363+00:00",
       "missing_checks": 0
     },
     {
@@ -118,8 +147,8 @@
         "observed_at": "2026-11-28T14:49:24.661Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-11-29T06:00:04.551566+00:00",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_checked": "2026-11-29T06:04:50.454363+00:00",
       "missing_checks": 0
     },
     {
@@ -148,8 +177,8 @@
         "observed_at": "2026-11-28T14:49:23.500Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-11-29T06:00:04.551566+00:00",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_checked": "2026-11-29T06:04:50.454363+00:00",
       "missing_checks": 0
     },
     {
@@ -178,8 +207,8 @@
         "observed_at": "2026-11-28T14:49:23.500Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-11-29T06:00:04.551566+00:00",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_checked": "2026-11-29T06:04:50.454363+00:00",
       "missing_checks": 0
     },
     {
@@ -217,24 +246,27 @@
       "location": "Onsite in Bangalore",
       "level": "Internship",
       "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8229735",
-      "source": "greenhouse:hackerrank",
+      "source": "community:conors",
       "posted_at": "2026-10-01T05:54:08-04:00",
       "employment_type": "",
-      "excerpt": "HackerRank helps companies like NVIDIA, Amazon, and Microsoft hire and upskill the next generation of developers based on skills, not pedigree. Our platform is trusted by over 2,500 of the world’s most innovative companies to build strong engineering teams ready for what’s next. Software has entered an era where humans and AI build side by side. As this shift accelerates, the definition of strong technical talent is changing. We give companies better ways to identify and invest in next-generation skills. People at HackerRank care deeply about the impact of their work and sweat the small details so our customers can be wildly successful with products they genuinely love to use. We move with urgency and believe great outcomes come from high standards. This is a 6-month full-time onsite inter",
+      "excerpt": "Community feed lists this role in Bengaluru. Full requirements are not included in the feed. Check the employer's posting for experience, student status and availability before applying.",
       "emails": [],
       "status": "open",
       "review_required": true,
-      "verification": "community board lead",
+      "verification": "community snapshot",
       "upstream_source": {
-        "name": "open-jobs board registry",
-        "url": "https://github.com/elliottdehn/open-jobs",
-        "license": "CC0-1.0",
-        "note": "Board association matched by name and website brand; confirm employer identity."
+        "name": "ConorsCode/open-jobs-data",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "platform": "greenhouse",
+        "job_id": "8229735",
+        "observed_at": "2026-11-28T14:49:24.661Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-11-29T06:00:04.551566+00:00",
-      "missing_checks": 0
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_checked": "2026-11-29T06:04:50.454363+00:00",
+      "missing_checks": 0,
+      "observed_at": "2026-11-28T14:49:24.661Z"
     },
     {
       "id": "9afa97604df35816dcb9",
@@ -283,8 +315,8 @@
         "observed_at": "2026-11-28T14:49:28.270Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-11-29T06:00:04.551566+00:00",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_checked": "2026-11-29T06:04:50.454363+00:00",
       "missing_checks": 0
     },
     {
@@ -340,8 +372,8 @@
         "observed_at": "2026-11-28T14:49:28.270Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-11-29T06:00:04.551566+00:00",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_checked": "2026-11-29T06:04:50.454363+00:00",
       "missing_checks": 0
     },
     {
@@ -397,8 +429,8 @@
         "observed_at": "2026-11-28T14:49:28.270Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-11-29T06:00:04.551566+00:00",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_checked": "2026-11-29T06:04:50.454363+00:00",
       "missing_checks": 0
     },
     {
@@ -427,8 +459,8 @@
         "observed_at": "2026-11-28T14:49:28.270Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-11-29T06:00:04.551566+00:00",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_checked": "2026-11-29T06:04:50.454363+00:00",
       "missing_checks": 0
     },
     {
@@ -484,8 +516,8 @@
         "observed_at": "2026-11-28T14:49:48.081Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-11-29T06:00:04.551566+00:00",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_checked": "2026-11-29T06:04:50.454363+00:00",
       "missing_checks": 0
     },
     {
@@ -541,8 +573,8 @@
         "observed_at": "2026-11-28T14:49:23.500Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-11-29T06:00:04.551566+00:00",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_checked": "2026-11-29T06:04:50.454363+00:00",
       "missing_checks": 0
     },
     {
@@ -571,8 +603,8 @@
         "observed_at": "2026-11-28T14:49:23.500Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-11-29T06:00:04.551566+00:00",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_checked": "2026-11-29T06:04:50.454363+00:00",
       "missing_checks": 0
     },
     {
@@ -628,8 +660,8 @@
         "observed_at": "2026-11-28T14:49:23.500Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-11-29T06:00:04.551566+00:00",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_checked": "2026-11-29T06:04:50.454363+00:00",
       "missing_checks": 0
     },
     {
@@ -658,8 +690,8 @@
         "observed_at": "2026-11-28T14:49:28.270Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-11-29T06:00:04.551566+00:00",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_checked": "2026-11-29T06:04:50.454363+00:00",
       "missing_checks": 0
     },
     {
@@ -2105,29 +2137,7 @@
     }
   ],
   "latest_new_ids": [
-    "b6ba0e7b9f17c048f867",
-    "310d38ed5cb699917e56",
-    "ae3749ab252b5d799149",
-    "37575c0185c114b637d5",
-    "2141ae18adb60bcf6296",
-    "b84aa17d33b678c4920e",
-    "a489f14b21f5bc433fce",
-    "ee6ea35bb14158d778d3",
-    "9666a2cd50e728e36377",
-    "0068d0dd91d01d91f176",
-    "687412871915c2c4ab0e",
-    "8323a03041f3a24f1466",
-    "5f5a796455d739231d29",
-    "de7be5e3a83470ffc349",
-    "dfd35008374bb2e03018",
-    "5da2bbe9001da67cfba2",
-    "9afa97604df35816dcb9",
-    "7c8a2fefb5502d561965",
-    "5e1f585db07c0cfca88c",
-    "4bebca243bad142a49f4",
-    "3002256e00d4ac1a1d46",
-    "a62a860e195a2552daea",
-    "8a4818790c6383918f36"
+    "4d18d0ed94464c0be43c"
   ],
   "latest_reopened_ids": []
 }

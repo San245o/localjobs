@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:00:04.551566+00:00",
+  "generated_at": "2026-11-29T06:04:50.454363+00:00",
   "companies": [
     {
       "id": "c7aa29c0742b2ca42b0d",
@@ -29197,7 +29197,8 @@
       "discovery_url": "https://github.com/ConorsCode/open-jobs-data",
       "location": "Bangalore, India",
       "feed_only": true,
-      "crawl_status": "feed only"
+      "crawl_status": "feed only",
+      "excluded": false
     },
     {
       "id": "d328b0e88a926539e4d3",
@@ -29207,7 +29208,8 @@
       "discovery_url": "https://github.com/ConorsCode/open-jobs-data",
       "location": "Bengaluru, Karnataka, India",
       "feed_only": true,
-      "crawl_status": "feed only"
+      "crawl_status": "feed only",
+      "excluded": false
     },
     {
       "id": "9825ca3bc71a52bcdc1c",
@@ -29217,7 +29219,8 @@
       "discovery_url": "https://github.com/ConorsCode/open-jobs-data",
       "location": "Bangalore",
       "feed_only": true,
-      "crawl_status": "feed only"
+      "crawl_status": "feed only",
+      "excluded": false
     },
     {
       "id": "2b7773af879b92bdda10",
@@ -29227,7 +29230,1199 @@
       "discovery_url": "https://github.com/ConorsCode/open-jobs-data",
       "location": "Bengaluru, IND",
       "feed_only": true,
-      "crawl_status": "feed only"
+      "crawl_status": "feed only",
+      "excluded": false
+    },
+    {
+      "id": "9af1dd21ab5a6cf851c0",
+      "name": "Parseable",
+      "website": "https://www.parseable.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/parseable",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [
+        {
+          "login": "parseablehq",
+          "evidence_url": "https://www.parseable.com/",
+          "last_seen": "2026-11-29T06:04:50.454363+00:00"
+        }
+      ],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.parseable.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.parseable.com/careers"
+        },
+        {
+          "url": "https://www.parseable.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.parseable.com/jobs"
+        },
+        {
+          "url": "https://www.parseable.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.parseable.com/join-us"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "a9389f4efebf93bdebf3",
+      "name": "Practo",
+      "website": "https://www.practo.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/practo",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [
+        {
+          "login": "practo",
+          "evidence_url": "https://www.practo.com/providers",
+          "last_seen": "2026-11-29T06:04:50.454363+00:00"
+        }
+      ],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.practo.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.practo.com/jobs"
+        },
+        {
+          "url": "https://www.practo.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.practo.com/join-us"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "c378350aac2e268753e5",
+      "name": "Rigi",
+      "website": "https://viralo.club",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/rigi",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://viralo.club",
+          "error": "Blocked by robots.txt"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "8ab49878fd0fb89e2312",
+      "name": "Sarvagram",
+      "website": "https://www.sarvagram.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/sarvagram",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.sarvagram.com/sitemap.xml",
+          "error": "404 Client Error: Not Found for url: https://www.sarvagram.com/sitemap.xml"
+        },
+        {
+          "url": "https://www.sarvagram.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.sarvagram.com/careers"
+        },
+        {
+          "url": "https://www.sarvagram.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.sarvagram.com/jobs"
+        },
+        {
+          "url": "https://www.sarvagram.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.sarvagram.com/join-us"
+        },
+        {
+          "url": "https://www.sarvagram.com/contact-us/",
+          "error": "Browser fallback: Page.goto: Timeout 12000ms exceeded.\nCall log:\n  - navigating to \"https://www.sarvagram.com/contact-us/\", waiting until \"domcontentloaded\"\n"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "92d56038c9bb50e7f1fa",
+      "name": "Shipsy",
+      "website": "https://www.shipsy.ai/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/shipsy",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_career_url": "https://www.shipsy.ai/careers/business-development-lead-anz",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "e1349bcf2af374578fb7",
+      "name": "Skillmatics",
+      "website": "https://www.skillmaticsworld.com",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/skillmatics",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "careers@skillmaticsworld.com",
+          "source_url": "https://skillmaticsworld.com/pages/careers",
+          "evidence": "Please send us your Resume at careers@skillmaticsworld.com",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T06:04:50.454363+00:00",
+          "first_seen": "2026-11-29T06:04:50.454363+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.skillmaticsworld.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://skillmaticsworld.com/jobs"
+        },
+        {
+          "url": "https://www.skillmaticsworld.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://skillmaticsworld.com/join-us"
+        }
+      ],
+      "pages_checked": 6,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "be8c03510efabd122a13",
+      "name": "Slintel",
+      "website": "https://www.slintel.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/slintel",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.slintel.com/",
+          "error": "[Errno -5] No address associated with hostname"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "3c3d18ffe979b01a87c1",
+      "name": "Toddle",
+      "website": "https://www.toddleapp.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/toddle",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.toddleapp.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.toddleapp.com/careers/"
+        },
+        {
+          "url": "https://www.toddleapp.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.toddleapp.com/jobs/"
+        }
+      ],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "c7695acccab9ad9ed81f",
+      "name": "Vasan Eye Care",
+      "website": "https://vasaneye.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/vasan-health-care",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://vasaneye.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://vasaneye.com/jobs"
+        },
+        {
+          "url": "https://vasaneye.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://vasaneye.com/join-us"
+        },
+        {
+          "url": "https://vasaneye.com/contact-us/",
+          "error": "Browser fallback: Page.goto: Timeout 12000ms exceeded.\nCall log:\n  - navigating to \"https://vasaneye.com/contact-us/\", waiting until \"domcontentloaded\"\n"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "e18652df386e885b357b",
+      "name": "Aampe",
+      "website": "https://www.aampe.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/aampe",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.aampe.com/sitemap.xml",
+          "error": "404 Client Error: Not Found for url: https://www.aampe.com/sitemap.xml"
+        },
+        {
+          "url": "https://www.aampe.com/careers",
+          "error": "404 Client Error: Not Found for url: https://aampe.com/careers"
+        },
+        {
+          "url": "https://www.aampe.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://aampe.com/jobs"
+        },
+        {
+          "url": "https://www.aampe.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://aampe.com/join-us"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "fae4165cc04bfa6be295",
+      "name": "Avataar",
+      "website": "https://www.avataar.ai",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/avataar",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.avataar.ai/careers",
+          "error": "404 Client Error: Not Found for url: https://www.avataar.ai/careers"
+        },
+        {
+          "url": "https://www.avataar.ai/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.avataar.ai/jobs"
+        },
+        {
+          "url": "https://www.avataar.ai/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.avataar.ai/join-us"
+        }
+      ],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "f43cb3716997fad7463a",
+      "name": "BiteSpeed",
+      "website": "https://bitespeed.co/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/bitespeed",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "talent@bitespeed.co",
+          "source_url": "https://www.bitespeed.co/careers",
+          "evidence": "We are always seeking talented people. In case you cannot find your desired position here, please send us your LinkedIn profile and give us your contact information. We will be in touch. Send Your Resume",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T06:04:50.454363+00:00",
+          "first_seen": "2026-11-29T06:04:50.454363+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://bitespeed.co/sitemap.xml",
+          "error": "404 Client Error: Not Found for url: https://www.bitespeed.co/sitemap.xml"
+        },
+        {
+          "url": "https://bitespeed.co/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.bitespeed.co/jobs"
+        },
+        {
+          "url": "https://bitespeed.co/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.bitespeed.co/join-us"
+        }
+      ],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "2e18ff1aa8e0fce57274",
+      "name": "Convosight",
+      "website": "https://www.convosight.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/convosight-fka-bd-parenting",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "a744c415da3998a95384",
+      "name": "Gan.ai",
+      "website": "https://gan.ai/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/gan-ai",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://gan.ai/",
+          "error": "HTTPSConnectionPool(host='gan.ai', port=443): Read timed out. (read timeout=15)"
+        }
+      ],
+      "pages_checked": 0,
+      "board_roles": 0,
+      "crawl_status": "failed"
+    },
+    {
+      "id": "d1a738be3bf77e565571",
+      "name": "Gumlet",
+      "website": "https://www.gumlet.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/gumlet",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [
+        {
+          "login": "gumlet",
+          "evidence_url": "https://www.gumlet.com/schedule-demo/",
+          "last_seen": "2026-11-29T06:04:50.454363+00:00"
+        }
+      ],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.gumlet.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.gumlet.com/jobs/"
+        },
+        {
+          "url": "https://www.gumlet.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.gumlet.com/join-us/"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "a4499f001513bdebda09",
+      "name": "Inferless (fka Peak Performer)",
+      "website": "https://www.inferless.com/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/inferless-fka-peak-performer",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.inferless.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.inferless.com/careers"
+        },
+        {
+          "url": "https://www.inferless.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.inferless.com/jobs"
+        },
+        {
+          "url": "https://www.inferless.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.inferless.com/join-us"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "da2bf15d7b60f6e2b51e",
+      "name": "Powerplay",
+      "website": "https://www.getpowerplay.in/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/powerplay",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://career.getpowerplay.in",
+          "error": "robots.txt unavailable; skipped"
+        },
+        {
+          "url": "https://www.getpowerplay.in/careers",
+          "error": "404 Client Error: Not Found for url: https://www.getpowerplay.in/not-found/"
+        },
+        {
+          "url": "https://www.getpowerplay.in/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.getpowerplay.in/not-found/"
+        },
+        {
+          "url": "https://www.getpowerplay.in/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.getpowerplay.in/not-found/"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "ee040b1bee0e7b74a9cc",
+      "name": "Procol",
+      "website": "https://www.procol.ai/",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/procol",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.procol.ai/careers/",
+          "error": "Browser fallback: \"\"APIResponse.dispose: Target page, context or browser has been closed\" while running route callback.\nConsider awaiting `await page.unroute_all(behavi"
+        }
+      ],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "19a0e6937e2b128ebdd4",
+      "name": "RapidCanvas",
+      "website": "https://www.rapidcanvas.ai",
+      "discovery_source": "Peak XV portfolio · India candidate",
+      "discovery_url": "https://www.peakxv.com/companies/rapidcanvas",
+      "location": "India · role location checked separately",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_career_url": "https://www.rapidcanvas.ai/careers/vp---enterprise-business-development",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "careers@rapidcanvas.ai",
+          "source_url": "https://www.rapidcanvas.ai/careers/sr-ai-engineer-customer-facing-latam",
+          "evidence": "Apply now",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T06:04:50.454363+00:00",
+          "first_seen": "2026-11-29T06:04:50.454363+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "5407f9b4a0cbbb2a5646",
+      "name": "Subscribe to Kalaari’s Newsletters",
+      "website": "https://www.fanon.co",
+      "discovery_source": "Kalaari Capital portfolio candidate",
+      "discovery_url": "https://kalaari.com/portfolio/fanon",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.fanon.co/careers",
+          "error": "404 Client Error: Not Found for url: https://www.fanon.co/careers"
+        },
+        {
+          "url": "https://www.fanon.co/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.fanon.co/jobs"
+        },
+        {
+          "url": "https://www.fanon.co/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.fanon.co/join-us"
+        }
+      ],
+      "pages_checked": 3,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "27903355ebabd2a11427",
+      "name": "Subscribe to Kalaari’s Newsletters",
+      "website": "https://figr.design",
+      "discovery_source": "Kalaari Capital portfolio candidate",
+      "discovery_url": "https://kalaari.com/portfolio/figr",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://figr.design/careers",
+          "error": "404 Client Error: Not Found for url: https://figr.design/careers"
+        },
+        {
+          "url": "https://figr.design/jobs",
+          "error": "404 Client Error: Not Found for url: https://figr.design/jobs"
+        }
+      ],
+      "pages_checked": 9,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "97f31aa169769f839873",
+      "name": "Subscribe to Kalaari’s Newsletters",
+      "website": "https://www.haptik.ai",
+      "discovery_source": "Kalaari Capital portfolio candidate",
+      "discovery_url": "https://kalaari.com/portfolio/haptik",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.haptik.ai/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.haptik.ai/jobs"
+        }
+      ],
+      "pages_checked": 10,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "05699cc8576b8b3e1744",
+      "name": "Subscribe to Kalaari’s Newsletters",
+      "website": "https://www.healthplix.com",
+      "discovery_source": "Kalaari Capital portfolio candidate",
+      "discovery_url": "https://kalaari.com/portfolio/healthplix",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.healthplix.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.healthplix.com/careers"
+        },
+        {
+          "url": "https://www.healthplix.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.healthplix.com/jobs"
+        },
+        {
+          "url": "https://www.healthplix.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.healthplix.com/join-us"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "ed7fb7203f8e852267dc",
+      "name": "Subscribe to Kalaari’s Newsletters",
+      "website": "https://www.herkey.com",
+      "discovery_source": "Kalaari Capital portfolio candidate",
+      "discovery_url": "https://kalaari.com/portfolio/herkey",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.herkey.com/jobs/trainee/193619",
+          "error": "HTTPSConnectionPool(host='www.herkey.com', port=443): Read timed out. (read timeout=15)"
+        },
+        {
+          "url": "https://www.herkey.com/jobs/junior-officer/193037",
+          "error": "HTTPSConnectionPool(host='www.herkey.com', port=443): Read timed out. (read timeout=15)"
+        },
+        {
+          "url": "https://www.herkey.com/jobs/junior-officer/193190",
+          "error": "HTTPSConnectionPool(host='www.herkey.com', port=443): Read timed out. (read timeout=15)"
+        },
+        {
+          "url": "https://www.herkey.com/jobs/junior-officer/193541",
+          "error": "HTTPSConnectionPool(host='www.herkey.com', port=443): Read timed out. (read timeout=15)"
+        },
+        {
+          "url": "https://www.herkey.com/jobs/junior-officer/193623",
+          "error": "HTTPSConnectionPool(host='www.herkey.com', port=443): Read timed out. (read timeout=15)"
+        },
+        {
+          "url": "https://www.herkey.com/jobs/junior-officer/193897",
+          "error": "HTTPSConnectionPool(host='www.herkey.com', port=443): Read timed out. (read timeout=15)"
+        },
+        {
+          "url": "https://www.herkey.com/jobs/junior-officer/193905",
+          "error": "HTTPSConnectionPool(host='www.herkey.com', port=443): Read timed out. (read timeout=15)"
+        },
+        {
+          "url": "https://www.herkey.com/jobs/junior-officer/193909",
+          "error": "HTTPSConnectionPool(host='www.herkey.com', port=443): Read timed out. (read timeout=15)"
+        },
+        {
+          "url": "https://www.herkey.com/jobs/junior-officer/194932",
+          "error": "HTTPSConnectionPool(host='www.herkey.com', port=443): Read timed out. (read timeout=15)"
+        }
+      ],
+      "pages_checked": 2,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "f6c38683b8b1fa3b80e0",
+      "name": "Subscribe to Kalaari’s Newsletters",
+      "website": "https://www.hirebound.io",
+      "discovery_source": "Kalaari Capital portfolio candidate",
+      "discovery_url": "https://kalaari.com/portfolio/hirebound",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.hirebound.io/careers",
+          "error": "404 Client Error: Not Found for url: https://www.hirebound.io/careers"
+        },
+        {
+          "url": "https://www.hirebound.io/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.hirebound.io/jobs"
+        },
+        {
+          "url": "https://www.hirebound.io/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.hirebound.io/join-us"
+        }
+      ],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "8118b0a1c74245fd1b4d",
+      "name": "Privado",
+      "website": "https://www.privado.ai",
+      "discovery_source": "Together Fund portfolio candidate",
+      "discovery_url": "https://www.together.fund/portfolio/privado",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "hello@privado.ai",
+          "source_url": "https://www.privado.ai/careers",
+          "evidence": "We are always on lookout for great individuals in tech and design departments. Send us your resume at hello@privado.ai",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T06:04:50.454363+00:00",
+          "first_seen": "2026-11-29T06:04:50.454363+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.privado.ai/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.privado.ai/jobs"
+        },
+        {
+          "url": "https://www.privado.ai/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.privado.ai/join-us"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "deaedcff86dd2038b938",
+      "name": "Protecto",
+      "website": "https://www.protecto.ai",
+      "discovery_source": "Together Fund portfolio candidate",
+      "discovery_url": "https://www.together.fund/portfolio/protecto",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "help@protecto.ai",
+          "source_url": "https://www.protecto.ai/careers",
+          "evidence": "Email your resume",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T06:04:50.454363+00:00",
+          "first_seen": "2026-11-29T06:04:50.454363+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.protecto.ai/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.protecto.ai/jobs"
+        },
+        {
+          "url": "https://www.protecto.ai/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.protecto.ai/join-us"
+        }
+      ],
+      "pages_checked": 5,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "089498cba9abdf5869d7",
+      "name": "Rapid Claims",
+      "website": "https://www.rapidclaims.ai",
+      "discovery_source": "Together Fund portfolio candidate",
+      "discovery_url": "https://www.together.fund/portfolio/rapid-claims",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_career_url": "https://www.rapidclaims.ai/careers/solutions-tech-product-managers-rap0045a",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "63987cf80991899aceb1",
+      "name": "Revenue Hero",
+      "website": "https://www.revenuehero.io",
+      "discovery_source": "Together Fund portfolio candidate",
+      "discovery_url": "https://www.together.fund/portfolio/revenue-hero",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "careers@revenuehero.io",
+          "source_url": "https://www.revenuehero.io/careers",
+          "evidence": "careers@revenuehero.io",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T06:04:50.454363+00:00",
+          "first_seen": "2026-11-29T06:04:50.454363+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.revenuehero.io/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.revenuehero.io/jobs"
+        },
+        {
+          "url": "https://www.revenuehero.io/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.revenuehero.io/join-us"
+        }
+      ],
+      "pages_checked": 4,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "347d1d0bea3e9932875e",
+      "name": "Runable",
+      "website": "https://runable.com",
+      "discovery_source": "Together Fund portfolio candidate",
+      "discovery_url": "https://www.together.fund/portfolio/runable",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [],
+      "browser_gain": {
+        "pages": 0,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "team@runable.com",
+          "source_url": "https://runable.com/careers/product-engineer-payments",
+          "evidence": "Role details Department Engineering Location Bangalore Work type On-site Employment Full time Experience Evidence of shipping and owning production products Skills Product engineering TypeScript payment integrations distributed systems Postgres observability Apply for this role",
+          "purpose": "applications",
+          "last_verified": "2026-11-29T06:04:50.454363+00:00",
+          "first_seen": "2026-11-29T06:04:50.454363+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
+    },
+    {
+      "id": "6b17eb3343f04988d51c",
+      "name": "Scalekit",
+      "website": "https://www.scalekit.com",
+      "discovery_source": "Together Fund portfolio candidate",
+      "discovery_url": "https://www.together.fund/portfolio/scalekit",
+      "location": "",
+      "excluded": false,
+      "first_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "github_org_candidates": [
+        {
+          "login": "scalekit-inc",
+          "evidence_url": "https://www.scalekit.com",
+          "last_seen": "2026-11-29T06:04:50.454363+00:00"
+        }
+      ],
+      "browser_last_attempt": "2026-11-29T06:04:50.454363+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [],
+      "boards": [],
+      "errors": [
+        {
+          "url": "https://www.scalekit.com/careers",
+          "error": "404 Client Error: Not Found for url: https://www.scalekit.com/careers"
+        },
+        {
+          "url": "https://www.scalekit.com/jobs",
+          "error": "404 Client Error: Not Found for url: https://www.scalekit.com/jobs"
+        },
+        {
+          "url": "https://www.scalekit.com/join-us",
+          "error": "404 Client Error: Not Found for url: https://www.scalekit.com/join-us"
+        }
+      ],
+      "pages_checked": 1,
+      "board_roles": 0,
+      "crawl_status": "partial",
+      "last_success": "2026-11-29T06:04:50.454363+00:00"
     }
   ]
 }

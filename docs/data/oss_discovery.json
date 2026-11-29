@@ -1,7 +1,5 @@
 {
   "pending": [
-    "goodmorrowtech",
-    "app-flybi-space",
     "flybi-technologies",
     "Networth-Corp",
     "AstralLithos",
@@ -104,9 +102,45 @@
     "gcc-gitam-blr": "2026-11-29T05:59:45.497736+00:00",
     "liyagent": "2026-11-29T05:59:45.497736+00:00",
     "focusbae": "2026-11-29T05:59:45.497736+00:00",
-    "manyxlabs": "2026-11-29T05:59:45.497736+00:00"
+    "manyxlabs": "2026-11-29T05:59:45.497736+00:00",
+    "scalekit-inc": "2026-11-29T06:09:30.846594+00:00",
+    "gumlet": "2026-11-29T06:09:30.846594+00:00",
+    "practo": "2026-11-29T06:09:30.846594+00:00",
+    "parseablehq": "2026-11-29T06:09:30.846594+00:00",
+    "goodmorrowtech": "2026-11-29T06:09:30.846594+00:00",
+    "app-flybi-space": "2026-11-29T06:09:30.846594+00:00"
   },
   "finished": {},
   "query_index": 1,
-  "seed_cursor": 3
+  "seed_cursor": 3,
+  "company_links": {
+    "parseablehq": {
+      "login": "parseablehq",
+      "evidence_url": "https://www.parseable.com/",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "company": "Parseable",
+      "website": "https://www.parseable.com/"
+    },
+    "practo": {
+      "login": "practo",
+      "evidence_url": "https://www.practo.com/providers",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "company": "Practo",
+      "website": "https://www.practo.com"
+    },
+    "gumlet": {
+      "login": "gumlet",
+      "evidence_url": "https://www.gumlet.com/schedule-demo/",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "company": "Gumlet",
+      "website": "https://www.gumlet.com/"
+    },
+    "scalekit-inc": {
+      "login": "scalekit-inc",
+      "evidence_url": "https://www.scalekit.com",
+      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "company": "Scalekit",
+      "website": "https://www.scalekit.com"
+    }
+  }
 }

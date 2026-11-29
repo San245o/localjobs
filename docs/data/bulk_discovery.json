@@ -9,7 +9,7 @@
     },
     "directories": {
       "candidates": 12,
-      "new_companies": 10
+      "new_companies": 12
     }
   },
   "directories": {
@@ -111,12 +111,30 @@
           "checked_at": "2026-11-29T06:00:47.481806+00:00",
           "matched": true
         },
-        "https://kalaari.com/portfolio/fanon": {},
-        "https://kalaari.com/portfolio/figr": {},
-        "https://kalaari.com/portfolio/haptik": {},
-        "https://kalaari.com/portfolio/healthplix": {},
-        "https://kalaari.com/portfolio/herkey": {},
-        "https://kalaari.com/portfolio/hirebound": {},
+        "https://kalaari.com/portfolio/fanon": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/figr": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/haptik": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/healthplix": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/herkey": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/hirebound": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": true
+        },
         "https://kalaari.com/portfolio/hiver": {},
         "https://kalaari.com/portfolio/hyperbots": {},
         "https://kalaari.com/portfolio/industrybuying": {},
@@ -259,12 +277,30 @@
           "checked_at": "2026-11-29T06:00:47.481806+00:00",
           "matched": false
         },
-        "https://www.elevationcapital.com/portfolio/everstage": {},
-        "https://www.elevationcapital.com/portfolio/factors-ai": {},
-        "https://www.elevationcapital.com/portfolio/fampay": {},
-        "https://www.elevationcapital.com/portfolio/fareye": {},
-        "https://www.elevationcapital.com/portfolio/fashinza": {},
-        "https://www.elevationcapital.com/portfolio/firstcry": {},
+        "https://www.elevationcapital.com/portfolio/everstage": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/factors-ai": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/fampay": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/fareye": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/fashinza": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/firstcry": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": false
+        },
         "https://www.elevationcapital.com/portfolio/flecks-labs": {},
         "https://www.elevationcapital.com/portfolio/flobiz": {},
         "https://www.elevationcapital.com/portfolio/freeup": {},
@@ -449,12 +485,30 @@
           "checked_at": "2026-11-29T06:00:47.481806+00:00",
           "matched": true
         },
-        "https://www.together.fund/portfolio/privado": {},
-        "https://www.together.fund/portfolio/protecto": {},
-        "https://www.together.fund/portfolio/rapid-claims": {},
-        "https://www.together.fund/portfolio/revenue-hero": {},
-        "https://www.together.fund/portfolio/runable": {},
-        "https://www.together.fund/portfolio/scalekit": {},
+        "https://www.together.fund/portfolio/privado": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/protecto": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/rapid-claims": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/revenue-hero": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/runable": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": true
+        },
+        "https://www.together.fund/portfolio/scalekit": {
+          "checked_at": "2026-11-29T06:05:33.655564+00:00",
+          "matched": true
+        },
         "https://www.together.fund/portfolio/securden": {},
         "https://www.together.fund/portfolio/sentra": {},
         "https://www.together.fund/portfolio/spendflo": {},
