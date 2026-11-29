@@ -80,10 +80,16 @@ test('startup project filter excludes generic organizations and old repositories
 });
 
 test('OSS filters show current beginner issue leads only',()=>{
-  const a=app();a.run("oss={repositories:[{full_name:'acme/test',organization:'acme',language:'Python',india_verified:true,bengaluru:true,checked_at:new Date().toISOString(),last_push:new Date().toISOString(),issues_checked_at:new Date().toISOString(),issues:[{beginner:true,title:'Fix docs',labels:[]}]}]}");
+  const a=app();a.run("oss={repositories:[{full_name:'acme/test',organization:'acme',language:'Python',india_verified:true,bengaluru:true,checked_at:new Date().toISOString(),last_push:new Date().toISOString(),issues_checked_at:new Date().toISOString(),issues:[{beginner:true,title:'Fix docs',labels:[],updated_at:new Date().toISOString()}]}]}");
   a.element('#oss-kind').value='beginner';a.element('#oss-location').value='bengaluru';
   assert.equal(a.run('ossRows().length'),1);
   a.element('#oss-language').value='Rust';assert.equal(a.run('ossRows().length'),0);
   a.element('#oss-language').value='';a.run("oss.repositories[0].issues_checked_at='2020-01-01'");
   assert.equal(a.run('ossRows().length'),0);
+});
+
+
+test('an old issue stays hidden even when its repository snapshot is fresh',()=>{
+  const a=app();
+  assert.equal(a.run(`currentIssues({issues_checked_at:new Date().toISOString(),issues:[{updated_at:'2020-01-01'}]}).length`),0);
 });

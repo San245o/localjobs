@@ -78,6 +78,7 @@ function jobCard(j,index){
   if(due) tags.push('<span class="tag review">Follow-up due</span>');
   return `<article class="job"><div class="company-mark" style="background:${palette[0]};color:${palette[1]}">${esc(initials(j.company))}</div><div class="job-main"><h3 class="job-title"><button class="title-button" data-detail="${j.id}">${esc(j.title)}</button>${fresh(j)?'<span class="tag fresh">POSTED TODAY</span>':''}</h3><div class="job-meta"><span class="company-name">${esc(j.company)}</span><span class="separator">·</span><span>${esc(j.location.length>90?'Bengaluru · see details':j.location)}</span><span class="separator">·</span><span>${j.source==='website'?'Company careers':esc(j.source.split(':')[0])}</span></div><div class="tags">${tags.join('')}</div><div class="job-date">Found ${date(j.first_seen)}${j.posted_at?' · Posted '+date(j.posted_at):''}${j.verification==='community snapshot'?' · Source checked '+date(j.upstream_source?.observed_at):''} · Last seen ${date(j.last_seen)}</div></div><div class="job-actions"><button class="icon-button save ${p.saved?'is-saved':''}" data-save="${j.id}" aria-label="${p.saved?'Unsave':'Save'} ${esc(j.title)}" aria-pressed="${!!p.saved}">${p.saved?'◆':'◇'}</button><div><a class="button secondary" ${external(j.url)}>View role ↗</a><label class="applied-control"><input type="checkbox" data-applied="${j.id}" ${p.applied?'checked':''}>Applied</label></div></div></article>`;
 }
+const currentIssues = r => age(r.issues_checked_at)<=14 ? (r.issues||[]).filter(i=>age(i.updated_at)<=30) : [];
 function ossRows(){
   const query=$('#search').value.toLowerCase().trim().split(/\s+/).filter(Boolean), language=$('#oss-language').value, kind=$('#oss-kind').value, location=$('#oss-location').value, project=$('#oss-project').value;
   const rows=(oss.repositories||[]).filter(r=>{
@@ -87,18 +88,18 @@ function ossRows(){
     if(language&&r.language!==language)return false;
     if(location==='india'&&!r.india_verified)return false;
     if(location==='bengaluru'&&!r.bengaluru)return false;
-    const issues=age(r.issues_checked_at)<=14?(r.issues||[]):[];
+    const issues=currentIssues(r);
     if(kind==='beginner'&&!issues.some(i=>i.beginner))return false;
     if(kind==='issues'&&!issues.length)return false;
     return query.every(w=>[r.full_name,r.org_name,r.location,r.language,r.description,...issues.flatMap(i=>[i.title,...(i.labels||[])])].join(' ').toLowerCase().includes(w));
   });
   return rows.sort((a,b)=>{
-    const count=r=>age(r.issues_checked_at)<=14?(r.issues||[]).filter(i=>i.beginner).length:0;
+    const count=r=>currentIssues(r).filter(i=>i.beginner).length;
     return count(b)-count(a)||Number(age(b.last_merged_pr_at)<=30)-Number(age(a.last_merged_pr_at)<=30)||Number(!!b.bengaluru)-Number(!!a.bengaluru)||Date.parse(b.last_push)-Date.parse(a.last_push);
   });
 }
 function ossCard(r){
-  const issues=age(r.issues_checked_at)<=14?(r.issues||[]):[];
+  const issues=currentIssues(r);
   const visible=$('#oss-kind').value==='beginner'?issues.filter(i=>i.beginner):issues;
   const location=r.location||'Location not published';
   return '<article class="contact"><div class="oss-content"><h3><a '+external(r.repo_url)+'>'+esc(r.full_name)+'</a></h3><p>'+esc(r.company_name||r.org_name)+' · '+esc(location)+' · '+esc(r.language||'Language not listed')+'</p><div class="tags"><span class="tag">'+esc(r.license)+'</span><span class="tag">'+(Number(r.stars)||0).toLocaleString()+' stars</span><span class="tag">'+esc(r.source)+'</span>'+(r.bengaluru?'<span class="tag fresh">Bengaluru</span>':r.india_verified?'<span class="tag">India</span>':'<span class="tag review">India link unverified</span>')+'</div><p>'+esc(r.description)+'</p><p>Last pushed '+date(r.last_push)+' · Issue snapshot '+date(r.issues_checked_at)+'</p>'+(r.startup_project?'<p><span class="tag fresh">Startup / product project</span> '+esc(r.product_category||'')+'</p>':'')+(age(r.activity_checked_at)<=14&&age(r.last_merged_pr_at)<=30?'<p>Recent review activity: a merged PR observed within 30 days.</p>':'')+'<h4>Contribution leads</h4>'+(visible.length?visible.slice(0,5).map(i=>'<p><a '+external(i.url)+'>&#35;'+Number(i.number)+' '+esc(i.title)+'</a> '+(i.beginner?'<span class="tag fresh">Beginner label</span>':'')+'<small> · Unassigned at last check · '+date(i.updated_at)+'</small></p>').join(''):'<p>No recent unassigned issues verified. Browse the repository directly.</p>')+'<div class="contact-actions"><a class="button primary" '+external(r.contributing_url||r.repo_url+'/contribute')+'>Start contributing ↗</a><a class="button secondary" '+external(r.company_url||r.org_url)+'>Company / organization ↗</a><a class="button secondary" '+external(r.repo_url+'/issues')+'>All issues ↗</a><a class="button secondary" '+external(r.repo_url+'/pulls')+'>Pull requests ↗</a></div></div></article>';
