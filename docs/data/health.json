@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29T10:59:14.468311+00:00",
-  "companies_total": 1176,
-  "companies_attempted": 36,
-  "companies_reached": 32,
-  "roles_seen": 17,
-  "new_jobs": 1,
+  "generated_at": "2026-11-29T21:56:57.659430+00:00",
+  "companies_total": 1199,
+  "companies_attempted": 39,
+  "companies_reached": 33,
+  "roles_seen": 60,
+  "new_jobs": 0,
   "reopened_jobs": 0,
   "errors": [
     {
@@ -21,17 +21,17 @@
     "peakxv": true,
     "brave": false
   },
-  "new_company_attempts": 36,
+  "new_company_attempts": 23,
   "shared_sources": {
-    "checked_at": "2026-11-29T10:59:14.468311+00:00",
+    "checked_at": "2026-11-29T21:56:57.659430+00:00",
     "sources": [
       {
         "name": "ConorsCode/open-jobs-data",
         "url": "https://github.com/ConorsCode/open-jobs-data",
         "license": "MIT",
         "status": "ok",
-        "snapshot_at": "2026-11-28T14:50:28.364Z",
-        "rows_scanned": 37654,
+        "snapshot_at": "2026-11-29T14:50:39.566Z",
+        "rows_scanned": 37672,
         "accepted": 16,
         "stale_local_rows": 0,
         "malformed_local_rows": 0
@@ -41,19 +41,19 @@
         "url": "https://github.com/elliottdehn/open-jobs",
         "license": "CC0-1.0",
         "status": "ok",
-        "new_board_leads": 6,
+        "new_board_leads": 0,
         "note": "Historical registry; each candidate board is checked live. No frozen jobs imported."
       }
     ],
     "errors": []
   },
-  "companies_with_contacts": 98,
+  "companies_with_contacts": 103,
   "unattempted_companies": 0,
   "discovery_sources": {
     "Peak XV portfolio · India candidate": {
-      "companies": 218,
-      "attempted": 218,
-      "with_contacts": 26
+      "companies": 235,
+      "attempted": 235,
+      "with_contacts": 29
     },
     "YC community directory": {
       "companies": 90,
@@ -63,7 +63,7 @@
     "curated": {
       "companies": 40,
       "attempted": 40,
-      "with_contacts": 10
+      "with_contacts": 11
     },
     "YC India candidate": {
       "companies": 69,
@@ -76,9 +76,9 @@
       "with_contacts": 36
     },
     "Kalaari Capital portfolio candidate": {
-      "companies": 39,
-      "attempted": 39,
-      "with_contacts": 4
+      "companies": 45,
+      "attempted": 45,
+      "with_contacts": 5
     },
     "Together Fund portfolio candidate": {
       "companies": 39,
@@ -94,15 +94,15 @@
   "browser": {
     "enabled": true,
     "available": true,
-    "attempted": 38,
-    "rendered": 33,
-    "failed": 5,
+    "attempted": 31,
+    "rendered": 24,
+    "failed": 7,
     "start_error": null,
     "channel": "chrome",
     "company_gains": {
-      "pages": 25,
+      "pages": 17,
       "jobs": 0,
-      "contacts": 0,
+      "contacts": 1,
       "boards": 0
     }
   }

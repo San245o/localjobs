@@ -8,8 +8,8 @@
       "new_companies": 0
     },
     "directories": {
-      "candidates": 9,
-      "new_companies": 9
+      "candidates": 6,
+      "new_companies": 6
     }
   },
   "directories": {
@@ -183,12 +183,30 @@
           "checked_at": "2026-11-29T10:59:55.806755+00:00",
           "matched": true
         },
-        "https://kalaari.com/portfolio/mettl": {},
-        "https://kalaari.com/portfolio/milkbasket": {},
-        "https://kalaari.com/portfolio/modulus-housing": {},
-        "https://kalaari.com/portfolio/mozark": {},
-        "https://kalaari.com/portfolio/myntra": {},
-        "https://kalaari.com/portfolio/nudgebee": {},
+        "https://kalaari.com/portfolio/mettl": {
+          "checked_at": "2026-11-29T21:57:40.761905+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/milkbasket": {
+          "checked_at": "2026-11-29T21:57:40.761905+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/modulus-housing": {
+          "checked_at": "2026-11-29T21:57:40.761905+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/mozark": {
+          "checked_at": "2026-11-29T21:57:40.761905+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/myntra": {
+          "checked_at": "2026-11-29T21:57:40.761905+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/nudgebee": {
+          "checked_at": "2026-11-29T21:57:40.761905+00:00",
+          "matched": true
+        },
         "https://kalaari.com/portfolio/pascal-ai-labs": {},
         "https://kalaari.com/portfolio/peer-robotics": {},
         "https://kalaari.com/portfolio/portl": {},
@@ -385,12 +403,30 @@
           "checked_at": "2026-11-29T10:59:55.806755+00:00",
           "matched": false
         },
-        "https://www.elevationcapital.com/portfolio/ixigo": {},
-        "https://www.elevationcapital.com/portfolio/jeh-aerospace": {},
-        "https://www.elevationcapital.com/portfolio/jodo": {},
-        "https://www.elevationcapital.com/portfolio/journeyfront": {},
-        "https://www.elevationcapital.com/portfolio/justdial": {},
-        "https://www.elevationcapital.com/portfolio/liminal": {},
+        "https://www.elevationcapital.com/portfolio/ixigo": {
+          "checked_at": "2026-11-29T21:57:40.761905+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/jeh-aerospace": {
+          "checked_at": "2026-11-29T21:57:40.761905+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/jodo": {
+          "checked_at": "2026-11-29T21:57:40.761905+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/journeyfront": {
+          "checked_at": "2026-11-29T21:57:40.761905+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/justdial": {
+          "checked_at": "2026-11-29T21:57:40.761905+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/liminal": {
+          "checked_at": "2026-11-29T21:57:40.761905+00:00",
+          "matched": false
+        },
         "https://www.elevationcapital.com/portfolio/loop-health": {},
         "https://www.elevationcapital.com/portfolio/mahaveer-finance": {},
         "https://www.elevationcapital.com/portfolio/makemytrip": {},

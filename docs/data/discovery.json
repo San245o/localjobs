@@ -1,5 +1,5 @@
 {
-  "next_page": "https://www.peakxv.com/our-companies",
+  "next_page": "https://www.peakxv.com/our-companies?e6a89e8b_page=4",
   "profiles": {
     "https://www.peakxv.com/companies/supabase": {
       "checked_at": "2026-11-28T15:42:15.826077+00:00",
@@ -1561,49 +1561,169 @@
       "checked_at": "2026-11-29T10:59:14.918103+00:00",
       "matched": false
     },
-    "https://www.peakxv.com/companies/bankbazaar": {},
-    "https://www.peakxv.com/companies/beam-check-out": {},
-    "https://www.peakxv.com/companies/bibit": {},
-    "https://www.peakxv.com/companies/citrus-payment": {},
-    "https://www.peakxv.com/companies/cleartax": {},
-    "https://www.peakxv.com/companies/coinswitch": {},
-    "https://www.peakxv.com/companies/drip-capital": {},
-    "https://www.peakxv.com/companies/durianpay": {},
-    "https://www.peakxv.com/companies/fampay": {},
-    "https://www.peakxv.com/companies/finova-capital": {},
-    "https://www.peakxv.com/companies/fintellix": {},
-    "https://www.peakxv.com/companies/flip": {},
-    "https://www.peakxv.com/companies/flobiz": {},
-    "https://www.peakxv.com/companies/funding-societies": {},
-    "https://www.peakxv.com/companies/goodscore": {},
-    "https://www.peakxv.com/companies/happay": {},
-    "https://www.peakxv.com/companies/hubble": {},
-    "https://www.peakxv.com/companies/iimmpact": {},
-    "https://www.peakxv.com/companies/infina": {},
-    "https://www.peakxv.com/companies/khatabook": {},
-    "https://www.peakxv.com/companies/lean-technologies": {},
-    "https://www.peakxv.com/companies/leap-finance": {},
-    "https://www.peakxv.com/companies/metropolitan-stock-exchange-of-india": {},
-    "https://www.peakxv.com/companies/nimbbl": {},
-    "https://www.peakxv.com/companies/payglocal": {},
-    "https://www.peakxv.com/companies/plum": {},
-    "https://www.peakxv.com/companies/progcap": {},
-    "https://www.peakxv.com/companies/rupeek": {},
-    "https://www.peakxv.com/companies/scanpay": {},
-    "https://www.peakxv.com/companies/scapia": {},
-    "https://www.peakxv.com/companies/slice": {},
-    "https://www.peakxv.com/companies/smallcase": {},
-    "https://www.peakxv.com/companies/stashaway": {},
-    "https://www.peakxv.com/companies/tazapay": {},
-    "https://www.peakxv.com/companies/tonik": {},
-    "https://www.peakxv.com/companies/triple-a": {},
-    "https://www.peakxv.com/companies/yubi-fka-credavenue": {},
-    "https://www.peakxv.com/companies/zamp": {},
-    "https://www.peakxv.com/companies/arta": {},
-    "https://www.peakxv.com/companies/blacksmith": {},
+    "https://www.peakxv.com/companies/bankbazaar": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/beam-check-out": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/bibit": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/citrus-payment": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/cleartax": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/coinswitch": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/drip-capital": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/durianpay": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/fampay": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/finova-capital": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/fintellix": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/flip": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/flobiz": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/funding-societies": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/goodscore": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/happay": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/hubble": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/iimmpact": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/infina": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/khatabook": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/lean-technologies": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/leap-finance": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/metropolitan-stock-exchange-of-india": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/nimbbl": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/payglocal": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/plum": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/progcap": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/rupeek": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/scanpay": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/scapia": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/slice": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/smallcase": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/stashaway": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/tazapay": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/tonik": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/triple-a": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/yubi-fka-credavenue": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/zamp": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": true
+    },
+    "https://www.peakxv.com/companies/arta": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": false
+    },
+    "https://www.peakxv.com/companies/blacksmith": {
+      "checked_at": "2026-11-29T21:56:58.164709+00:00",
+      "matched": false
+    },
     "https://www.peakxv.com/companies/paras": {},
     "https://www.peakxv.com/companies/prizm": {}
   },
-  "last_checked": "2026-11-29T10:59:14.918103+00:00",
+  "last_checked": "2026-11-29T21:56:58.164709+00:00",
   "profiles_checked_this_run": 40
 }

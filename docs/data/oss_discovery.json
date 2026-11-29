@@ -1,7 +1,5 @@
 {
   "pending": [
-    "regalium-os",
-    "Trustopay-Innovations-Private-Limited",
     "WyroBase",
     "machanigroup",
     "bengalurutechweek",
@@ -113,7 +111,13 @@
     "spatics": "2026-11-29T11:02:33.650806+00:00",
     "the-detail-department": "2026-11-29T11:02:33.650806+00:00",
     "rankerstory": "2026-11-29T11:02:33.650806+00:00",
-    "kodense-ai": "2026-11-29T11:02:33.650806+00:00"
+    "kodense-ai": "2026-11-29T11:02:33.650806+00:00",
+    "nudgebee": "2026-11-29T22:00:09.652015+00:00",
+    "cleartax": "2026-11-29T22:00:09.652015+00:00",
+    "sarvamai": "2026-11-29T22:00:09.652015+00:00",
+    "razorpay": "2026-11-29T22:00:09.652015+00:00",
+    "regalium-os": "2026-11-29T22:00:09.652015+00:00",
+    "trustopay-innovations-private-limited": "2026-11-29T22:00:09.652015+00:00"
   },
   "finished": {},
   "query_index": 1,
@@ -181,6 +185,34 @@
       "last_seen": "2026-11-29T10:59:14.468311+00:00",
       "company": "Zipstack",
       "website": "https://unstract.com"
+    },
+    "razorpay": {
+      "login": "razorpay",
+      "evidence_url": "https://razorpay.com/careers/",
+      "last_seen": "2026-11-29T21:56:57.659430+00:00",
+      "company": "Razorpay",
+      "website": "https://razorpay.com"
+    },
+    "sarvamai": {
+      "login": "sarvamai",
+      "evidence_url": "https://www.sarvam.ai/careers/jobs/17d13aaa-2faf-40de-82e5-da894ead0856",
+      "last_seen": "2026-11-29T21:56:57.659430+00:00",
+      "company": "Sarvam AI",
+      "website": "https://www.sarvam.ai"
+    },
+    "cleartax": {
+      "login": "ClearTax",
+      "evidence_url": "https://cleartax.in:443/",
+      "last_seen": "2026-11-29T21:56:57.659430+00:00",
+      "company": "ClearTax",
+      "website": "https://www.cleartax.in"
+    },
+    "nudgebee": {
+      "login": "nudgebee",
+      "evidence_url": "https://nudgebee.com/contact",
+      "last_seen": "2026-11-29T21:56:57.659430+00:00",
+      "company": "Subscribe to Kalaari’s Newsletters",
+      "website": "https://nudgebee.com"
     }
   }
 }

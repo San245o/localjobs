@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-11-29T10:59:14.468311+00:00",
+  "checked_at": "2026-11-29T21:56:57.659430+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
       "url": "https://github.com/ConorsCode/open-jobs-data",
       "license": "MIT",
       "status": "ok",
-      "snapshot_at": "2026-11-28T14:50:28.364Z",
-      "rows_scanned": 37654,
+      "snapshot_at": "2026-11-29T14:50:39.566Z",
+      "rows_scanned": 37672,
       "accepted": 16,
       "stale_local_rows": 0,
       "malformed_local_rows": 0
@@ -17,7 +17,7 @@
       "url": "https://github.com/elliottdehn/open-jobs",
       "license": "CC0-1.0",
       "status": "ok",
-      "new_board_leads": 6,
+      "new_board_leads": 0,
       "note": "Historical registry; each candidate board is checked live. No frozen jobs imported."
     }
   ],
