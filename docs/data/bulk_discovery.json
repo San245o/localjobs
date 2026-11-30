@@ -1,11 +1,11 @@
 {
   "dataset": {
-    "offset": 2000
+    "offset": 2500
   },
   "latest": {
     "dataset": {
-      "candidates": 0,
-      "new_companies": 0
+      "candidates": 349,
+      "new_companies": 335
     },
     "directories": {
       "candidates": 6,
@@ -207,12 +207,30 @@
           "checked_at": "2026-11-29T21:57:40.761905+00:00",
           "matched": true
         },
-        "https://kalaari.com/portfolio/pascal-ai-labs": {},
-        "https://kalaari.com/portfolio/peer-robotics": {},
-        "https://kalaari.com/portfolio/portl": {},
-        "https://kalaari.com/portfolio/pype-ai": {},
-        "https://kalaari.com/portfolio/resilience-ai": {},
-        "https://kalaari.com/portfolio/resolve360": {},
+        "https://kalaari.com/portfolio/pascal-ai-labs": {
+          "checked_at": "2026-11-30T12:21:22.876168+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/peer-robotics": {
+          "checked_at": "2026-11-30T12:21:22.876168+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/portl": {
+          "checked_at": "2026-11-30T12:21:22.876168+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/pype-ai": {
+          "checked_at": "2026-11-30T12:21:22.876168+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/resilience-ai": {
+          "checked_at": "2026-11-30T12:21:22.876168+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/resolve360": {
+          "checked_at": "2026-11-30T12:21:22.876168+00:00",
+          "matched": true
+        },
         "https://kalaari.com/portfolio/robosoft": {},
         "https://kalaari.com/portfolio/samosa-party": {},
         "https://kalaari.com/portfolio/shopalyst": {},
@@ -427,12 +445,30 @@
           "checked_at": "2026-11-29T21:57:40.761905+00:00",
           "matched": false
         },
-        "https://www.elevationcapital.com/portfolio/loop-health": {},
-        "https://www.elevationcapital.com/portfolio/mahaveer-finance": {},
-        "https://www.elevationcapital.com/portfolio/makemytrip": {},
-        "https://www.elevationcapital.com/portfolio/maxim": {},
-        "https://www.elevationcapital.com/portfolio/meesho": {},
-        "https://www.elevationcapital.com/portfolio/mesa-school": {},
+        "https://www.elevationcapital.com/portfolio/loop-health": {
+          "checked_at": "2026-11-30T12:21:22.876168+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/mahaveer-finance": {
+          "checked_at": "2026-11-30T12:21:22.876168+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/makemytrip": {
+          "checked_at": "2026-11-30T12:21:22.876168+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/maxim": {
+          "checked_at": "2026-11-30T12:21:22.876168+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/meesho": {
+          "checked_at": "2026-11-30T12:21:22.876168+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/mesa-school": {
+          "checked_at": "2026-11-30T12:21:22.876168+00:00",
+          "matched": false
+        },
         "https://www.elevationcapital.com/portfolio/mintifi": {},
         "https://www.elevationcapital.com/portfolio/moc-cancer-care-and-research-centre": {},
         "https://www.elevationcapital.com/portfolio/mosaic-wellness": {},
