@@ -4,8 +4,8 @@
   },
   "latest": {
     "dataset": {
-      "candidates": 349,
-      "new_companies": 335
+      "candidates": 0,
+      "new_companies": 0
     },
     "directories": {
       "candidates": 6,
@@ -231,12 +231,30 @@
           "checked_at": "2026-11-30T12:21:22.876168+00:00",
           "matched": true
         },
-        "https://kalaari.com/portfolio/robosoft": {},
-        "https://kalaari.com/portfolio/samosa-party": {},
-        "https://kalaari.com/portfolio/shopalyst": {},
-        "https://kalaari.com/portfolio/signzy": {},
-        "https://kalaari.com/portfolio/simplicontract": {},
-        "https://kalaari.com/portfolio/simplilearn": {},
+        "https://kalaari.com/portfolio/robosoft": {
+          "checked_at": "2026-12-01T05:06:25.564571+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/samosa-party": {
+          "checked_at": "2026-12-01T05:06:25.564571+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/shopalyst": {
+          "checked_at": "2026-12-01T05:06:25.564571+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/signzy": {
+          "checked_at": "2026-12-01T05:06:25.564571+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/simplicontract": {
+          "checked_at": "2026-12-01T05:06:25.564571+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/simplilearn": {
+          "checked_at": "2026-12-01T05:06:25.564571+00:00",
+          "matched": true
+        },
         "https://kalaari.com/portfolio/skit-ai": {},
         "https://kalaari.com/portfolio/stanplus-redhealth": {},
         "https://kalaari.com/portfolio/studio-sirah": {},
@@ -469,12 +487,30 @@
           "checked_at": "2026-11-30T12:21:22.876168+00:00",
           "matched": false
         },
-        "https://www.elevationcapital.com/portfolio/mintifi": {},
-        "https://www.elevationcapital.com/portfolio/moc-cancer-care-and-research-centre": {},
-        "https://www.elevationcapital.com/portfolio/mosaic-wellness": {},
-        "https://www.elevationcapital.com/portfolio/murf-ai": {},
-        "https://www.elevationcapital.com/portfolio/nanonets": {},
-        "https://www.elevationcapital.com/portfolio/nobroker": {},
+        "https://www.elevationcapital.com/portfolio/mintifi": {
+          "checked_at": "2026-12-01T05:06:25.564571+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/moc-cancer-care-and-research-centre": {
+          "checked_at": "2026-12-01T05:06:25.564571+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/mosaic-wellness": {
+          "checked_at": "2026-12-01T05:06:25.564571+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/murf-ai": {
+          "checked_at": "2026-12-01T05:06:25.564571+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/nanonets": {
+          "checked_at": "2026-12-01T05:06:25.564571+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/nobroker": {
+          "checked_at": "2026-12-01T05:06:25.564571+00:00",
+          "matched": false
+        },
         "https://www.elevationcapital.com/portfolio/nse": {},
         "https://www.elevationcapital.com/portfolio/paytm": {},
         "https://www.elevationcapital.com/portfolio/piersight": {},

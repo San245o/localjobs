@@ -1,10 +1,5 @@
 {
   "pending": [
-    "ramsio-digital",
-    "Novalabs-in",
-    "T25Apps",
-    "tunnelapi",
-    "Supersek-Labs",
     "chaturyatech",
     "redanttechnology",
     "Digi9-Reach-Info-Systems-Pvt-LTD",
@@ -118,7 +113,13 @@
     "machanigroup": "2026-11-30T12:24:58.644175+00:00",
     "bengalurutechweek": "2026-11-30T12:24:58.644175+00:00",
     "deplexo": "2026-11-30T12:24:58.644175+00:00",
-    "mithtech-bengaluru": "2026-11-30T12:24:58.644175+00:00"
+    "mithtech-bengaluru": "2026-11-30T12:24:58.644175+00:00",
+    "technobyte-in": "2026-12-01T05:09:34.261356+00:00",
+    "ramsio-digital": "2026-12-01T05:09:34.261356+00:00",
+    "novalabs-in": "2026-12-01T05:09:34.261356+00:00",
+    "t25apps": "2026-12-01T05:09:34.261356+00:00",
+    "tunnelapi": "2026-12-01T05:09:34.261356+00:00",
+    "supersek-labs": "2026-12-01T05:09:34.261356+00:00"
   },
   "finished": {},
   "query_index": 1,
@@ -190,14 +191,14 @@
     "razorpay": {
       "login": "razorpay",
       "evidence_url": "https://razorpay.com/careers/",
-      "last_seen": "2026-11-29T21:56:57.659430+00:00",
+      "last_seen": "2026-12-01T05:06:08.287114+00:00",
       "company": "Razorpay",
       "website": "https://razorpay.com"
     },
     "sarvamai": {
       "login": "sarvamai",
-      "evidence_url": "https://www.sarvam.ai/careers/jobs/17d13aaa-2faf-40de-82e5-da894ead0856",
-      "last_seen": "2026-11-29T21:56:57.659430+00:00",
+      "evidence_url": "https://www.sarvam.ai/careers/jobs/12fddb90-b98a-44bd-b9a0-76d679391618",
+      "last_seen": "2026-12-01T05:06:08.287114+00:00",
       "company": "Sarvam AI",
       "website": "https://www.sarvam.ai"
     },
@@ -221,6 +222,13 @@
       "last_seen": "2026-11-30T12:20:48.979482+00:00",
       "company": "Composio",
       "website": "https://composio.dev"
+    },
+    "technobyte-in": {
+      "login": "technobyte-in",
+      "evidence_url": "https://technobyte.in/contact/",
+      "last_seen": "2026-12-01T05:06:08.287114+00:00",
+      "company": "TECHNOBYTE INFO SERVICES PRIVATE LIMITED",
+      "website": "https://www.technobyte.in"
     }
   }
 }
