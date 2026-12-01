@@ -1,5 +1,31 @@
 # localjobs
 
+## Direct hiring-board watch and discovery counters
+
+The independent **Watch Bengaluru hiring boards** workflow runs every three
+hours (`17 */3 * * *` UTC, subject to GitHub scheduling delays). It reads the
+licensed ConorsCode registry to identify companies with Bengaluru roles at any
+seniority, then reads their complete supported public ATS boards for internships
+and entry-level openings. It also monitors boards already known to localjobs.
+This operates independently of the slower company-homepage discovery schedule.
+At most 100 boards are checked per run, with four workers and rotation through
+older unchecked targets. Known targets survive upstream feed outages. Failed
+boards do not count as complete snapshots and never close prior listings.
+
+Run `python -m collector.fast_watch` for this focused refresh. The full collector
+also performs this watch. Results join `jobs.json` through the existing stable-ID
+merge; applied history is retained. `board_watch.json` records target state and
+`fast_watch_health.json` reports reachability, role observations and newly found
+counts. A successful request does not guarantee a new matching role.
+
+**Found today** means first discovered by localjobs today, in India time.
+**Posted today** means the employer's supplied publication date is today.
+They are separate counters and views. Found today can include older or undated
+postings, which are explicitly labelled. The default jobs view still requires
+an employer date within seven days. Clear filters or Show all open roles exposes
+older/undated listings without presenting them as recently posted. Sidebar views
+can be bookmarked with hashes, for example `#found`, `#new`, or `#oss`.
+
 ## Startup contribution radar
 
 Open Source defaults to the **Startup / product projects** filter. The curated

@@ -2,7 +2,7 @@ localjobs shared data sources
 
 ConorsCode/open-jobs-data
 https://github.com/ConorsCode/open-jobs-data
-Data subset normalized from the public jobs CSV. Filtered for Bengaluru and
+Data subset normalized from the public jobs CSV and company board registry. Filtered for Bengaluru and
 early-career titles; combined with independently collected records. No job
 descriptions or hiring email addresses are imported from this dataset.
 

@@ -211,7 +211,7 @@ def discover(old, enabled=True, browser=None):
     return list(companies.values()), errors
 
 
-def ats_jobs(board, company):
+def ats_jobs(board, company, local_only=False):
     kind, slug = board["kind"], quote(board["slug"], safe="")
     source = kind + ":" + board["slug"]
     jobs, descriptions = [], []
@@ -284,19 +284,22 @@ def ats_jobs(board, company):
             if CITY.search(loc):
                 detail, _ = fetch(f"https://api.smartrecruiters.com/v1/companies/{slug}/postings/{row['id']}", as_json=True)
                 desc = " ".join(x.get("text", "") for x in detail.get("jobAd", {}).get("sections", {}).values())
+        if local_only and not CITY.search(loc):
+            continue
         j = make_job(company, row.get("id") or row.get("shortcode") or canonical(url), title, loc, plain(desc), url, source, posted,
                      row.get("employment_type", "") if kind == "pinpoint" else "",
                      row.get("deadline_at") if kind == "pinpoint" else None)
         if j:
-            j["emails"] = extract_emails(desc, url, company["website"])
+            j["emails"] = list(company.get("emails", [])) if local_only else extract_emails(desc, url, company["website"])
             j["review_required"] = bool(board.get("registry_lead"))
             j["verification"] = "community board lead" if board.get("registry_lead") else "company source"
             if board.get("registry_lead"):
-                j["upstream_source"] = {"name": "open-jobs board registry", "url": "https://github.com/elliottdehn/open-jobs",
-                                        "license": "CC0-1.0", "note": "Board association matched by name and website brand; confirm employer identity."}
+                j["upstream_source"] = {"name": "Community board registry", "url": board.get("evidence_url", "https://github.com/elliottdehn/open-jobs"),
+                                        "license": board.get("registry_license", "CC0-1.0"), "note": "Community board association; confirm employer identity."}
             jobs.append(j)
         # Hiring contact may be published in a non-junior role, still a valid company contact.
-        descriptions.extend(extract_emails(desc, url, company["website"]))
+        if not local_only:
+            descriptions.extend(extract_emails(desc, url, company["website"]))
     return jobs, descriptions, source, len(rows)
 
 
@@ -469,7 +472,12 @@ def _run(limit=None, discovery=True, browser=None):
     complete_shared = set()
     if SETTINGS.get("shared_sources", True) and discovery:
         previous_report = read_json(DATA / "shared_sources.json", {})
-        shared_jobs, shared_report = collect_shared(fetch, companies, now, SETTINGS)
+        shared_jobs, shared_report = collect_shared(fetch, companies, now, SETTINGS, board_reader=lambda b,c: ats_jobs(b,c,local_only=True),
+                                                   watch_state=read_json(DATA / 'board_watch.json', {}))
+        watch_state = shared_report.pop('_watch_state', None)
+        complete_shared |= {tuple(s) for s in shared_report.pop('_watch_complete', [])}
+        if watch_state is not None:
+            save_json(DATA / 'board_watch.json', watch_state)
         errors.extend(shared_report.get("errors", []))
         old_snapshots = {s["name"]: s.get("snapshot_at") for s in previous_report.get("sources", [])}
         for source in shared_report.get("sources", []):

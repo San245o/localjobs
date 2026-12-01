@@ -6,8 +6,8 @@
   <meta name="description" content="A daily radar for Bengaluru startup internships and early-career roles. Company sources, published hiring emails, and your personal application tracker.">
   <title>localjobs — Your next start, closer.</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=e91a28f39d84">
-  <script src="app.js?v=c606aebff4da" defer></script>
+  <link rel="stylesheet" href="style.css?v=6906fa5b94f8">
+  <script src="app.js?v=f18b53f8b627" defer></script>
 </head>
 <body>
   <aside class="sidebar">
@@ -16,6 +16,7 @@
     <p class="nav-caption">DISCOVER</p>
     <nav aria-label="Main navigation">
       <button class="nav-item active" data-view="all"><span>▤</span>All opportunities<b id="nav-all">0</b></button>
+      <button class="nav-item" data-view="found"><span>⊕</span>Found today<b id="nav-found">0</b></button>
       <button class="nav-item" data-view="new"><span>✧</span>Posted today<b id="nav-new">0</b></button>
       <button class="nav-item" data-view="saved"><span>◇</span>Saved<b id="nav-saved">0</b></button>
       <button class="nav-item" data-view="applied"><span>☑</span>Applied<b id="nav-applied">0</b></button>
@@ -30,14 +31,14 @@
     <div class="content">
       <section class="hero"><div class="hero-copy"><div class="eyebrow"><span></span> BENGALURU · INTERNS & EARLY CAREERS</div><h1>Your next start,<br><em>closer than you think.</em></h1><p>Fresh opportunities from company career pages.<br>Real sources. Published emails. Your progress, in one place.</p><div class="hero-foot"><span class="hero-pill">↻ Daily discovery</span><span>No account needed</span></div></div><div class="radar-art" aria-hidden="true"><div class="orbit outer"></div><div class="orbit middle"></div><div class="orbit inner"></div><div class="axis x"></div><div class="axis y"></div><div class="radar-sweep"></div><div class="radar-center">BLR</div><span class="blip b1"></span><span class="blip b2"></span><span class="blip b3"></span><div class="floating-note"><span>✦</span><div>Your next opportunity<small>Somewhere around here.</small></div></div><span class="coordinates">12.9716° N &nbsp; 77.5946° E</span></div></section>
       <section class="stats" aria-label="Opportunity statistics">
-        <div><span class="stat-icon green">▤</span><div><span class="stat-label">Posted this week</span><strong id="stat-open">—</strong></div></div>
+        <div><span class="stat-icon green">▤</span><div><span class="stat-label">Found today</span><strong id="stat-open">—</strong></div></div>
         <div><span class="stat-icon lime">✧</span><div><span class="stat-label">Posted today</span><strong id="stat-new">—</strong></div></div>
         <div><span class="stat-icon blue">＠</span><div><span class="stat-label">Published hiring emails</span><strong id="stat-emails">—</strong></div></div>
         <div><span class="stat-icon purple">☑</span><div><span class="stat-label">Your applications</span><strong id="stat-applied">—</strong></div></div>
       </section>
       <div id="stale-warning" class="notice" hidden></div>
       <section class="board">
-        <div class="section-heading"><div><h2 id="view-title">Find your next opportunity</h2><p id="view-subtitle">A growing list. A fresh start every day.</p></div><button id="export-list" class="button secondary">↓ Export list</button></div>
+        <div class="section-heading"><div><h2 id="view-title">Find your next opportunity</h2><p id="view-subtitle">A growing list. A fresh start every day.</p></div><button id="reset-filters" class="button secondary">Clear filters</button><button id="export-list" class="button secondary">↓ Export list</button></div>
         <div class="toolbar"><label class="search"><span>⌕</span><input type="search" id="search" placeholder="Search roles, companies, skills…" aria-label="Search roles, companies, skills"></label><select id="oss-project" aria-label="Project type" hidden><option value="product">Startup / product projects</option><option value="company">Company-linked projects</option><option value="">All organizations</option></select><select id="oss-location" aria-label="Organization location" hidden><option value="">All discovery leads</option><option value="bengaluru">Bengaluru / Karnataka</option><option value="india">India confirmed in profile</option></select><select id="oss-language" aria-label="Repository language" hidden><option value="">All languages</option></select><select id="oss-kind" aria-label="Contribution opportunities" hidden><option value="">All active repositories</option><option value="beginner">Beginner-labeled issues</option><option value="issues">Recent unassigned issues</option></select><select id="level" aria-label="Experience level"><option value="">All early careers</option value="Internship">Internships</option><option value="0–1">0–1 year eligible</option><option value="Early">Check requirements</option></select><select id="sort" aria-label="Sort opportunities"><option value="newest">Newest discovered</option><option value="posted">Employer posting date</option><option value="company">Company A–Z</option></select></div>
         <div class="filter-row"><div class="filter-chips"><button class="chip active" data-filter="open">Open</button><button class="chip active" data-filter="recent">Posted last 7 days</button><button class="chip" data-filter="week">Added this week</button><button class="chip" data-filter="email">With email</button><button class="chip" data-filter="tech">Tech roles</button><button class="chip" data-filter="archive">Include archive</button></div><span id="result-count" aria-live="polite">Loading…</span></div>
         <div id="list" aria-live="polite"><div class="empty">Gathering opportunities…</div></div>

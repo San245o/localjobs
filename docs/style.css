@@ -4,3 +4,5 @@
 .oss-content{min-width:0;width:100%}.oss-content .contact-actions{flex-wrap:wrap}.oss-content h3{overflow-wrap:anywhere}
 .stat-label,.section-heading p,.toolbar select,.button,.search input,.job-meta,.applied-control{font-size:14px}.job-date,.tag,.filter-row>span,.chip{font-size:12px}.sidebar-bottom p{font-size:14px;line-height:1.6}.update{font-size:12px}.health-row,.health-summary{font-size:14px}.health-row small,.health-errors{font-size:12px}
 @media(max-width:600px){.nav-item{width:36px}.nav-item[data-view="sources"]{display:flex}.stat-label{font-size:12px}.toolbar select,.button,.job-meta,.applied-control{font-size:13px}.job-date,.tag,.chip{font-size:12px}.top-actions .button{font-size:12px}.job-actions .button{font-size:13px}.section-heading p{font-size:13px}.job-title{font-size:16px}}
+
+.section-heading{flex-wrap:wrap}.section-heading>div{flex:1 1 250px;min-width:0}.sidebar{overflow-y:auto}

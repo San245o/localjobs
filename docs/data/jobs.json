@@ -1,7 +1,400 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T05:06:08.287114+00:00",
+  "generated_at": "2026-12-01T16:11:37.283130+00:00",
   "jobs": [
+    {
+      "id": "d111bd904c8e259b9c39",
+      "company_id": "2b67439c892321a5b5b3",
+      "company": "Bosch Group",
+      "title": "System integration exhaust treatment",
+      "location": "{\"city\": \"Bengaluru\", \"country\": \"in\", \"address\": \"Gate 4, Bosch Limited\", \"remote\": false, \"hybrid\": false, \"fullLocation\": \"Bengaluru, , India\"}",
+      "level": "0–1 year eligible",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161773044",
+      "source": "smartrecruiters:BoschGroup",
+      "posted_at": "2026-11-16T10:35:52.307Z",
+      "employment_type": "",
+      "excerpt": "In India, Bosch is a leading supplier of technology and services in the areas of Mobility Solutions, Industrial Technology, Consumer Goods, and Energy and Building Technology. Additionally, Bosch has in India the largest development center outside Germany, for end-to-end engineering and technology solutions. The Bosch Group operates in India through twelve companies: Bosch Limited – the flagship company of the Bosch Group in India – Bosch Chassis Systems India Private Limited, Bosch Rexroth (India) Private Limited, Bosch Global Software Technologies, Bosch Automotive Electronics India Private Limited, Bosch Electrical Drives India Private Limited, BSH Home Appliances Private Limited, ETAS Automotive India Private Limited, Robert Bosch Automotive Steering Private Limited, Automobility Servi",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "verification": "community board lead",
+      "upstream_source": {
+        "name": "Community board registry",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "note": "Community board association; confirm employer identity."
+      },
+      "first_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "a9644322bb431b5efec5",
+      "company_id": "2b67439c892321a5b5b3",
+      "company": "Bosch Group",
+      "title": "IN_RBAI_Software Automation expert_IN",
+      "location": "{\"city\": \"Bengaluru\", \"region\": \"KA\", \"country\": \"in\", \"address\": \"Naganathapura Main Road\", \"postalCode\": \"560100\", \"remote\": false, \"hybrid\": false, \"latitude\": \"12.8721602\", \"longitude\": \"77.6673187\", \"fullLocation\": \"Bengaluru, KA, India\"}",
+      "level": "0–1 year eligible",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163090169",
+      "source": "smartrecruiters:BoschGroup",
+      "posted_at": "2026-11-22T07:33:06.429Z",
+      "employment_type": "",
+      "excerpt": "In India, Bosch is a leading supplier of technology and services in the areas of Mobility Solutions, Industrial Technology, Consumer Goods, and Energy and Building Technology. Additionally, Bosch has in India the largest development center outside Germany, for end to end engineering and technology solutions. The Bosch Group operates in India through twelve companies with a combined strength of over 31,500 associates which includes around 15,650 research and development associates. Bosch Automotive Electronics India Pvt. Ltd. (RBAI) is a 100% subsidiary of Robert Bosch GmbH . Established in 2009, in Naganathapura - Bengaluru, RBAI is primarily focused in manufacturing electronic products for the automotive sector. RBAI has consistently added an average of one product every year resulting in",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "verification": "community board lead",
+      "upstream_source": {
+        "name": "Community board registry",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "note": "Community board association; confirm employer identity."
+      },
+      "first_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "7785074982e2149d6922",
+      "company_id": "2b67439c892321a5b5b3",
+      "company": "Bosch Group",
+      "title": "HiL Test Engineer",
+      "location": "{\"city\": \"bengaluru\", \"country\": \"in\", \"address\": \"no.123  industrial layout  hosur road  koramangala,\", \"postalCode\": \"560095\", \"remote\": false, \"hybrid\": false, \"fullLocation\": \"bengaluru, , India\"}",
+      "level": "0–1 year eligible",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000154983622",
+      "source": "smartrecruiters:BoschGroup",
+      "posted_at": "2026-10-12T10:44:23.527Z",
+      "employment_type": "",
+      "excerpt": "Bosch Global Software Technologies Private Limited is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it’s the largest software development center of Bosch, outside Germany, indicating that it is the Technology Powerhouse of Bosch in India with a global footprint and presence in the US, Europe and the Asia Pacific region. Roles & Responsibilities : Job Description: ( Important skills: ECU test scripting (Provetech, CANape), HIL testing) 1) Exp in integration HIL testing (MUST) 2. Strong analytical skill to diagnose and resolve issues observed during testing. 3. Good knowledge on dSpace Control desk , dSpace configuration desk , Matla",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "verification": "community board lead",
+      "upstream_source": {
+        "name": "Community board registry",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "note": "Community board association; confirm employer identity."
+      },
+      "first_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "05675a1232cf9027e28d",
+      "company_id": "2b67439c892321a5b5b3",
+      "company": "Bosch Group",
+      "title": "Process Associate",
+      "location": "{\"city\": \"bangalore\", \"country\": \"in\", \"address\": \"building 601 & 602, p.b.3000, adugodi. hosur road,\", \"postalCode\": \"560030\", \"remote\": false, \"hybrid\": false, \"fullLocation\": \"bangalore, , India\"}",
+      "level": "0–1 year eligible",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163855169",
+      "source": "smartrecruiters:BoschGroup",
+      "posted_at": "2026-11-26T11:22:53.605Z",
+      "employment_type": "",
+      "excerpt": "Bosch Global Software Technologies Private Limited is a 100% owned subsidiary of Robert Bosch GmbH, one of the world's leading global supplier of technology and services, offering end-to-end Engineering, IT and Business Solutions. With over 27,000+ associates, it’s the largest software development center of Bosch, outside Germany, indicating that it is the Technology Powerhouse of Bosch in India with a global footprint and presence in the US, Europe and the Asia Pacific region. Roles & Responsibilities : Join a critical and time-sensitive emergency support service that handles both inbound and outbound calls. We are looking for : Freshers with good language competency or a Minimum 1year experience in any customer service domain with multi-lingual voice campaigns. Adaptive to the project en",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "verification": "community board lead",
+      "upstream_source": {
+        "name": "Community board registry",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "note": "Community board association; confirm employer identity."
+      },
+      "first_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "f90cd59a59d1f9218cbe",
+      "company_id": "48925bf3ac500aeb696f",
+      "company": "Glean",
+      "title": "Accountant",
+      "location": "Bangalore, India",
+      "level": "0–1 year eligible",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4739201005",
+      "source": "greenhouse:gleanwork",
+      "posted_at": "2026-10-07T01:13:53-04:00",
+      "employment_type": "",
+      "excerpt": "About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizations the infrastructure to govern, scale, and customize AI across their entire business - without vendor lock-in or costly implementation cycles. At its core, Glean is redefining how enterprises find, use, and act on knowledge. Its Enterprise Graph and Personal Knowledge Graph map the relationships between people, content, and activity, delivering deeply personalized, context-aware responses for every ",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "verification": "community board lead",
+      "upstream_source": {
+        "name": "Community board registry",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "note": "Community board association; confirm employer identity."
+      },
+      "first_seen": "2026-12-01T15:57:19.233689+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "dda7677df19a0140a4b2",
+      "company_id": "d328b0e88a926539e4d3",
+      "company": "Instawork",
+      "title": "Data Collector & Annotator — Morning / Evening Shift",
+      "location": "Bengaluru, Karnataka, India",
+      "level": "0–1 year eligible",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4682996006",
+      "source": "greenhouse:instawork",
+      "posted_at": "2026-05-29T03:57:00-04:00",
+      "employment_type": "",
+      "excerpt": "Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of robotics and AI. Backed by world-class investors like Benchmark, Spark Capital, Craft Ventures, Greylock, Y Combinator, and others, we’re looking for exceptional talent to reimagine the way the world works. Be part of a cutting-edge AI data collection project, capturing real-world actions and annotating video footage to train next-generation robotics. 📍Location: Marathalli, Bengaluru 📍 Shift: Morning: 6:00 AM– 2:30 PM | 📍Evening: 1:00 PM – 8:00 PM 📍 Salary: ₹25,000/month +Incentives 📍 Work Location: Airbnb / Kitchen Setup About th",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "verification": "community board lead",
+      "upstream_source": {
+        "name": "Community board registry",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "note": "Community board association; confirm employer identity."
+      },
+      "first_seen": "2026-12-01T15:57:19.233689+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "cf5b292ca4b12b80ee55",
+      "company_id": "d328b0e88a926539e4d3",
+      "company": "Instawork",
+      "title": "Shift Supervisor",
+      "location": "Bengaluru, Karnataka, India",
+      "level": "0–1 year eligible",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4689263006",
+      "source": "greenhouse:instawork",
+      "posted_at": "2026-06-14T23:48:38-04:00",
+      "employment_type": "",
+      "excerpt": "Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of robotics and AI. Backed by world-class investors like Benchmark, Spark Capital, Craft Ventures, Greylock, Y Combinator, and others, we’re looking for exceptional talent to reimagine the way the world works. About the Role We are looking for experienced Shift Supervisors to oversee evening and night shift operations across our Airbnb, kitchen, and in-office data collection locations in Marathalli. As a Supervisor, you will manage a team of Data Collectors, ensure shift productivity and quality targets are met, and submit all requir",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "verification": "community board lead",
+      "upstream_source": {
+        "name": "Community board registry",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "note": "Community board association; confirm employer identity."
+      },
+      "first_seen": "2026-12-01T15:57:19.233689+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "c22d8f4462a85c85970e",
+      "company_id": "9f103ede02c1f2eec84c",
+      "company": "OneTrust",
+      "title": "Implementation Consultant",
+      "location": "Bengaluru, India",
+      "level": "0–1 year eligible",
+      "url": "https://job-boards.greenhouse.io/onetrust/jobs/8282514",
+      "source": "greenhouse:onetrust",
+      "posted_at": "2026-10-22T05:09:36-04:00",
+      "employment_type": "",
+      "excerpt": "Strength in Trust OneTrust’s mission is to enable innovation through the responsible use of data and AI. We believe that ensuring data is trusted shouldn’t slow teams down—it should accelerate what’s possible. This led us to develop the first technology platform for responsible data use in 2016. Today, with AI representing the latest and most impactful expansion of data yet, OneTrust is once again redefining what responsible innovation looks like. OneTrust, the AI‑Ready Governance Platform™, unifies regulatory intelligence, automation, and connected governance workflows so businesses can continue to move at the speed of AI while ensuring good governance to prevent data misuse at scale. Trusted by thousands of organizations worldwide, OneTrust is shaping the future where trusted data become",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "verification": "community board lead",
+      "upstream_source": {
+        "name": "Community board registry",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "note": "Community board association; confirm employer identity."
+      },
+      "first_seen": "2026-12-01T15:57:19.233689+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "a5ae68198841b4ef8399",
+      "company_id": "95853edee546e6d30464",
+      "company": "Sigmoid Analytics",
+      "title": "Travel Executive",
+      "location": "Bengaluru, Karnataka, India",
+      "level": "0–1 year eligible",
+      "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8923238002",
+      "source": "greenhouse:sigmoid",
+      "posted_at": "2026-11-02T02:45:57-05:00",
+      "employment_type": "",
+      "excerpt": "JOB DESCRIPTION TRAVEL EXECUTIVE ROLE OVERVIEW - The Travel & Visa Executive will be responsible for managing end-to-end domestic and international travel arrangements, visa processing, compliance and traveller support while ensuring adherence to company policy and cost optimization standards. KEY RESPONSIBILITIES Travel Coordination Coordinate domestic and international travel for employees. Book cost-effective flights, hotels and ground transportation in compliance with company policy. Manage complex and multi-city itineraries with accuracy and efficiency. Ensure advance planning to optimize travel costs. Visa Processing Stay updated on global visa regulations and documentation requirements. Assist employees with visa applications, documentation and submissions. Liaise with embassies, co",
+      "emails": [],
+      "status": "open",
+      "review_required": false,
+      "verification": "company source",
+      "first_seen": "2026-12-01T15:57:19.233689+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "645ebf8d55b9f07d4802",
+      "company_id": "d328b0e88a926539e4d3",
+      "company": "Instawork",
+      "title": "Field Operations Executive",
+      "location": "Bengaluru, Karnataka, India",
+      "level": "0–1 year eligible",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4625772006",
+      "source": "greenhouse:instawork",
+      "posted_at": "2025-12-14T23:25:45-05:00",
+      "employment_type": "",
+      "excerpt": "Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of robotics and AI. Backed by world-class investors like Benchmark, Spark Capital, Craft Ventures, Greylock, Y Combinator, and others, we’re looking for exceptional talent to reimagine the way the world works. About IRL Researchers at UC Berkeley have identified a “100,000-year data gap” - the gulf between what trained AI language models and what physical robots actually have to learn from. Closing that gap is the defining infrastructure challenge of the physical AI era. IRL is Instawork’s answer to it. We deploy skilled workers into",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "verification": "community board lead",
+      "upstream_source": {
+        "name": "Community board registry",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "note": "Community board association; confirm employer identity."
+      },
+      "first_seen": "2026-12-01T15:57:19.233689+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "5c3330c0188c0cec1bf1",
+      "company_id": "01e9559c4a8f5edaf2ca",
+      "company": "Razorpay",
+      "title": "Analyst, Financial Operations",
+      "location": "Bengaluru",
+      "level": "0–1 year eligible",
+      "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759115005",
+      "source": "greenhouse:razorpaysoftwareprivatelimited",
+      "posted_at": "2026-12-01T00:28:39-05:00",
+      "employment_type": "",
+      "excerpt": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with eco",
+      "emails": [],
+      "status": "open",
+      "review_required": false,
+      "verification": "company source",
+      "first_seen": "2026-12-01T15:57:19.233689+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "5795becf7c0d93a11d78",
+      "company_id": "48925bf3ac500aeb696f",
+      "company": "Glean",
+      "title": "General Accountant",
+      "location": "Bangalore, India",
+      "level": "0–1 year eligible",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4755669005",
+      "source": "greenhouse:gleanwork",
+      "posted_at": "2026-11-23T00:06:14-05:00",
+      "employment_type": "",
+      "excerpt": "About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizations the infrastructure to govern, scale, and customize AI across their entire business - without vendor lock-in or costly implementation cycles. At its core, Glean is redefining how enterprises find, use, and act on knowledge. Its Enterprise Graph and Personal Knowledge Graph map the relationships between people, content, and activity, delivering deeply personalized, context-aware responses for every ",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "verification": "community board lead",
+      "upstream_source": {
+        "name": "Community board registry",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "note": "Community board association; confirm employer identity."
+      },
+      "first_seen": "2026-12-01T15:57:19.233689+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "1d73bee0061e8cbb5a97",
+      "company_id": "d328b0e88a926539e4d3",
+      "company": "Instawork",
+      "title": "Field Engineering Technician",
+      "location": "Bengaluru, Karnataka, India",
+      "level": "0–1 year eligible",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4676145006",
+      "source": "greenhouse:instawork",
+      "posted_at": "2026-04-23T23:32:52-04:00",
+      "employment_type": "",
+      "excerpt": "Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of robotics and AI. Backed by world-class investors like Benchmark, Spark Capital, Craft Ventures, Greylock, Y Combinator, and others, we’re looking for exceptional talent to reimagine the way the world works. Instawork’s on-demand labor marketplace is uniquely valuable for robotics and physical AI. We’re working with leading frontier labs to create the highest-quality, highest-diversity datasets for training robotics foundation models. Instawork Robotics is the human advantage in the robotics revolution. We are seeking a highly skil",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "verification": "community board lead",
+      "upstream_source": {
+        "name": "Community board registry",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "note": "Community board association; confirm employer identity."
+      },
+      "first_seen": "2026-12-01T15:57:19.233689+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "0d7e50cba06e33b60134",
+      "company_id": "d328b0e88a926539e4d3",
+      "company": "Instawork",
+      "title": "Data Collector & Annotator - Night Shift",
+      "location": "Bengaluru, Karnataka, India",
+      "level": "0–1 year eligible",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4682997006",
+      "source": "greenhouse:instawork",
+      "posted_at": "2026-05-29T03:57:19-04:00",
+      "employment_type": "",
+      "excerpt": "Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of robotics and AI. Backed by world-class investors like Benchmark, Spark Capital, Craft Ventures, Greylock, Y Combinator, and others, we’re looking for exceptional talent to reimagine the way the world works. Be part of a cutting-edge AI data collection project, capturing real-world actions and annotating video footage to train next-generation robotics. 📍 Location: Marathalli, Bengaluru 📍Shift: Night Shift Options: 8:30 PM – 3:00 AM | 9:00 PM – 6:00 AM 📍 Salary: ₹27,000/month + Incentives 📍 Work Location: Kitchen / In-Office Setup A",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "verification": "community board lead",
+      "upstream_source": {
+        "name": "Community board registry",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "note": "Community board association; confirm employer identity."
+      },
+      "first_seen": "2026-12-01T15:57:19.233689+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "0d61998aeaae6e16d286",
+      "company_id": "e3514bc78881acb9eca2",
+      "company": "JFrog",
+      "title": "Business Development Representative",
+      "location": "Bengaluru",
+      "level": "0–1 year eligible",
+      "url": "https://join.jfrog.com/job/?job=8418558&gh_jid=8418558",
+      "source": "greenhouse:jfrog",
+      "posted_at": "2026-11-26T22:50:15-05:00",
+      "employment_type": "",
+      "excerpt": "At JFrog, we’re reinventing DevOps to help the world’s greatest companies innovate -- and we want you along for the ride. This is a special place with a unique combination of brilliance, spirit and just all-around great people. Here, if you’re willing to do more, your career can take off. And since software plays a central role in everyone’s lives, you’ll be part of an important mission. Thousands of customers, including the majority of the Fortune 100, trust JFrog to manage, accelerate, and secure their software delivery from code to production -- a concept we call “liquid software.” Wouldn't it be amazing if you could join us in our journey? If you are looking for a successful company to build your sales or marketing career, JFrog is the place for you. We are looking for a driven Busines",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "verification": "community board lead",
+      "upstream_source": {
+        "name": "Community board registry",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "note": "Community board association; confirm employer identity."
+      },
+      "first_seen": "2026-12-01T15:57:19.233689+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 0
+    },
     {
       "id": "225ba4b26d0ea4d76681",
       "company_id": "edfce79b6f36fca63a48",
@@ -14,22 +407,13 @@
       "posted_at": "2026-09-21T08:05:56.138000+00:00",
       "employment_type": "",
       "excerpt": "What you’ll own as Associate SDE at Hevo: . Implement SaaS connectors for assigned applications, learning application specific nuances like basic auth and data extraction. . Assist in building simple REST API components, focusing on clean implementation and testing. . Debug and optimize code for data pipeline efficiency under mentorship. . Contribute to feature breakdown, coding, and documentation for smaller tasks. . Apply logical thinking to solve integration issues and improve component quality. .Build internal tools with AI for business teams to run their functions What you’ll bring to the table: . Basic object-oriented programming skills and familiarity with design principles. . Exposure to data pipelines or APIs; eagerness to learn concurrency and performance basics. . Foundational k",
-      "emails": [
-        {
-          "address": "careers@hevodata.com",
-          "source_url": "https://hevodata.com/careers/",
-          "evidence": "Think you're a good fit but can't find the role you're looking for? Drop us a note on careers@hevodata.com .",
-          "purpose": "applications",
-          "last_verified": "2026-11-30T12:20:48.979482+00:00",
-          "first_seen": "2026-11-29T10:59:14.468311+00:00"
-        }
-      ],
+      "emails": [],
       "status": "open",
       "review_required": false,
       "verification": "company source",
       "first_seen": "2026-11-29T10:59:14.468311+00:00",
-      "last_seen": "2026-11-30T12:20:48.979482+00:00",
-      "last_checked": "2026-11-30T12:20:48.979482+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -216,26 +600,24 @@
       "location": "Bengaluru, Karnataka, India",
       "level": "Internship",
       "url": "https://job-boards.greenhouse.io/instawork/jobs/4706444006",
-      "source": "community:conors",
+      "source": "greenhouse:instawork",
       "posted_at": "2026-08-19T02:00:51-04:00",
       "employment_type": "",
-      "excerpt": "Community feed lists this role in Bengaluru. Full requirements are not included in the feed. Check the employer's posting for experience, student status and availability before applying.",
+      "excerpt": "Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of robotics and AI. Backed by world-class investors like Benchmark, Spark Capital, Craft Ventures, Greylock, Y Combinator, and others, we’re looking for exceptional talent to reimagine the way the world works. Instawork Robotics Labs (IRL India) · Bengaluru · Internship (Full-time, On-site) Build the hardware that teaches robots about the real world Robots learn from data — and the best data comes from the real world, captured at scale. At IRL India, we’re building Instacore, our proprietary 5-camera + IMU wearable capture rig that r",
       "emails": [],
       "status": "open",
       "review_required": true,
-      "verification": "community snapshot",
+      "verification": "community board lead",
       "observed_at": "2026-11-30T17:55:34.805Z",
       "upstream_source": {
-        "name": "ConorsCode/open-jobs-data",
+        "name": "Community board registry",
         "url": "https://github.com/ConorsCode/open-jobs-data",
         "license": "MIT",
-        "platform": "greenhouse",
-        "job_id": "4706444006",
-        "observed_at": "2026-11-30T17:55:34.805Z"
+        "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -264,8 +646,8 @@
         "observed_at": "2026-11-30T17:55:59.959Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -276,26 +658,24 @@
       "location": "Bengaluru, Karnataka, India",
       "level": "Internship",
       "url": "https://job-boards.greenhouse.io/instawork/jobs/4651150006",
-      "source": "community:conors",
+      "source": "greenhouse:instawork",
       "posted_at": "2026-02-04T04:35:48-05:00",
       "employment_type": "",
-      "excerpt": "Community feed lists this role in Bengaluru. Full requirements are not included in the feed. Check the employer's posting for experience, student status and availability before applying.",
+      "excerpt": "Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of robotics and AI. Backed by world-class investors like Benchmark, Spark Capital, Craft Ventures, Greylock, Y Combinator, and others, we’re looking for exceptional talent to reimagine the way the world works. Role Type: Contract / Internship (High-Commitment) Location: Bengaluru (On-site) Travel: Extensive travel across India Duration: 6 Months Working Hours: 6 days/week | Project-dependent hours Role Overview We are looking for a Trainer (Intern) to support the onboarding, training, assessment, and certification of Field Operators ",
       "emails": [],
       "status": "open",
       "review_required": true,
-      "verification": "community snapshot",
+      "verification": "community board lead",
       "observed_at": "2026-11-30T17:55:34.805Z",
       "upstream_source": {
-        "name": "ConorsCode/open-jobs-data",
+        "name": "Community board registry",
         "url": "https://github.com/ConorsCode/open-jobs-data",
         "license": "MIT",
-        "platform": "greenhouse",
-        "job_id": "4651150006",
-        "observed_at": "2026-11-30T17:55:34.805Z"
+        "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -324,8 +704,8 @@
         "observed_at": "2026-11-30T17:55:27.876Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -354,8 +734,8 @@
         "observed_at": "2026-11-30T17:55:25.990Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -366,26 +746,24 @@
       "location": "Bangalore",
       "level": "Internship",
       "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
-      "source": "community:conors",
+      "source": "greenhouse:rubrik",
       "posted_at": "2026-11-04T02:36:47-05:00",
       "employment_type": "",
-      "excerpt": "Community feed lists this role in Bengaluru. Full requirements are not included in the feed. Check the employer's posting for experience, student status and availability before applying.",
+      "excerpt": "Product Management Intern – Identity Resilience About the Team & Role The Product Management team at Rubrik drives forward our vision of delivering a market-leading platform that addresses the world’s most critical cyber resilience and data security challenges. The Identity Resilience team is Rubrik’s fastest-growing business unit, operating with a high-velocity \"0-to-1\" charter. Today, modern cyberattacks almost exclusively weaponize identity systems. When identity fails, the entire enterprise halts. Our mission is to ensure enterprise identity environments are secure, observable, compliant, and instantly recoverable. We are looking for a strategically sharp, technical, and execution-minded Product Management Intern for a high-impact 2-month internship based in Bengaluru. As an intern, yo",
       "emails": [],
       "status": "open",
       "review_required": true,
-      "verification": "community snapshot",
+      "verification": "community board lead",
       "observed_at": "2026-11-30T17:55:25.990Z",
       "upstream_source": {
-        "name": "ConorsCode/open-jobs-data",
+        "name": "Community board registry",
         "url": "https://github.com/ConorsCode/open-jobs-data",
         "license": "MIT",
-        "platform": "greenhouse",
-        "job_id": "8345283",
-        "observed_at": "2026-11-30T17:55:25.990Z"
+        "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -405,14 +783,14 @@
       "review_required": true,
       "verification": "community board lead",
       "upstream_source": {
-        "name": "open-jobs board registry",
-        "url": "https://github.com/elliottdehn/open-jobs",
+        "name": "Community board registry",
+        "url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
         "license": "CC0-1.0",
-        "note": "Board association matched by name and website brand; confirm employer identity."
+        "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-30T12:20:48.979482+00:00",
-      "last_checked": "2026-11-30T12:20:48.979482+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -423,25 +801,23 @@
       "location": "Onsite in Bangalore",
       "level": "Internship",
       "url": "https://job-boards.greenhouse.io/hackerrank/jobs/8229735",
-      "source": "community:conors",
+      "source": "greenhouse:hackerrank",
       "posted_at": "2026-10-01T05:54:08-04:00",
       "employment_type": "",
-      "excerpt": "Community feed lists this role in Bengaluru. Full requirements are not included in the feed. Check the employer's posting for experience, student status and availability before applying.",
+      "excerpt": "HackerRank helps companies like NVIDIA, Amazon, and Microsoft hire and upskill the next generation of developers based on skills, not pedigree. Our platform is trusted by over 2,500 of the world’s most innovative companies to build strong engineering teams ready for what’s next. Software has entered an era where humans and AI build side by side. As this shift accelerates, the definition of strong technical talent is changing. We give companies better ways to identify and invest in next-generation skills. People at HackerRank care deeply about the impact of their work and sweat the small details so our customers can be wildly successful with products they genuinely love to use. We move with urgency and believe great outcomes come from high standards. This is a 6-month full-time onsite inter",
       "emails": [],
       "status": "open",
       "review_required": true,
-      "verification": "community snapshot",
+      "verification": "community board lead",
       "upstream_source": {
-        "name": "ConorsCode/open-jobs-data",
-        "url": "https://github.com/ConorsCode/open-jobs-data",
-        "license": "MIT",
-        "platform": "greenhouse",
-        "job_id": "8229735",
-        "observed_at": "2026-11-30T17:55:27.876Z"
+        "name": "Community board registry",
+        "url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "license": "CC0-1.0",
+        "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0,
       "observed_at": "2026-11-30T17:55:27.876Z"
     },
@@ -462,8 +838,8 @@
       "review_required": false,
       "verification": "company source",
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-30T12:20:48.979482+00:00",
-      "last_checked": "2026-11-30T12:20:48.979482+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -474,26 +850,24 @@
       "location": "Bengaluru, Karnataka, India",
       "level": "Internship",
       "url": "https://job-boards.greenhouse.io/instawork/jobs/4686783006",
-      "source": "community:conors",
+      "source": "greenhouse:instawork",
       "posted_at": "2026-06-04T09:41:25-04:00",
       "employment_type": "",
-      "excerpt": "Community feed lists this role in Bengaluru. Full requirements are not included in the feed. Check the employer's posting for experience, student status and availability before applying.",
+      "excerpt": "Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of robotics and AI. Backed by world-class investors like Benchmark, Spark Capital, Craft Ventures, Greylock, Y Combinator, and others, we’re looking for exceptional talent to reimagine the way the world works. 📍 Location: Koramangala, Bangalore 🕒 Working Days: 6 days/week, 1 rotational weekly off ⏰ Shift Timings: 9:00 AM – 7:00 PM (Standard office hours) 💼 Experience: Fresher (0–1 year) 📅 Contract Duration: 3 Months About the Role We are looking for a highly motivated and highly organized Talent Acquisition Intern to join our team at",
       "emails": [],
       "status": "open",
       "review_required": true,
-      "verification": "community snapshot",
+      "verification": "community board lead",
       "observed_at": "2026-11-30T17:55:34.805Z",
       "upstream_source": {
-        "name": "ConorsCode/open-jobs-data",
+        "name": "Community board registry",
         "url": "https://github.com/ConorsCode/open-jobs-data",
         "license": "MIT",
-        "platform": "greenhouse",
-        "job_id": "4686783006",
-        "observed_at": "2026-11-30T17:55:34.805Z"
+        "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -513,14 +887,14 @@
       "review_required": true,
       "verification": "community board lead",
       "upstream_source": {
-        "name": "open-jobs board registry",
-        "url": "https://github.com/elliottdehn/open-jobs",
+        "name": "Community board registry",
+        "url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
         "license": "CC0-1.0",
-        "note": "Board association matched by name and website brand; confirm employer identity."
+        "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-30T12:20:48.979482+00:00",
-      "last_checked": "2026-11-30T12:20:48.979482+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -531,26 +905,24 @@
       "location": "Bengaluru, Karnataka, India",
       "level": "Internship",
       "url": "https://job-boards.greenhouse.io/instawork/jobs/4618554006",
-      "source": "community:conors",
+      "source": "greenhouse:instawork",
       "posted_at": "2025-11-15T00:40:52-05:00",
       "employment_type": "",
-      "excerpt": "Community feed lists this role in Bengaluru. Full requirements are not included in the feed. Check the employer's posting for experience, student status and availability before applying.",
+      "excerpt": "Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of robotics and AI. Backed by world-class investors like Benchmark, Spark Capital, Craft Ventures, Greylock, Y Combinator, and others, we’re looking for exceptional talent to reimagine the way the world works. Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of robotics and AI. Backed by world-class investors like Benchmark, ",
       "emails": [],
       "status": "open",
       "review_required": true,
-      "verification": "community snapshot",
+      "verification": "community board lead",
       "observed_at": "2026-11-30T17:55:34.805Z",
       "upstream_source": {
-        "name": "ConorsCode/open-jobs-data",
+        "name": "Community board registry",
         "url": "https://github.com/ConorsCode/open-jobs-data",
         "license": "MIT",
-        "platform": "greenhouse",
-        "job_id": "4618554006",
-        "observed_at": "2026-11-30T17:55:34.805Z"
+        "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -570,14 +942,14 @@
       "review_required": true,
       "verification": "community board lead",
       "upstream_source": {
-        "name": "open-jobs board registry",
-        "url": "https://github.com/elliottdehn/open-jobs",
+        "name": "Community board registry",
+        "url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
         "license": "CC0-1.0",
-        "note": "Board association matched by name and website brand; confirm employer identity."
+        "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-30T12:20:48.979482+00:00",
-      "last_checked": "2026-11-30T12:20:48.979482+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -588,26 +960,24 @@
       "location": "Bengaluru, Karnataka, India",
       "level": "Internship",
       "url": "https://job-boards.greenhouse.io/instawork/jobs/4646670006",
-      "source": "community:conors",
+      "source": "greenhouse:instawork",
       "posted_at": "2026-01-21T09:20:04-05:00",
       "employment_type": "",
-      "excerpt": "Community feed lists this role in Bengaluru. Full requirements are not included in the feed. Check the employer's posting for experience, student status and availability before applying.",
+      "excerpt": "Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of robotics and AI. Backed by world-class investors like Benchmark, Spark Capital, Craft Ventures, Greylock, Y Combinator, and others, we’re looking for exceptional talent to reimagine the way the world works. Rig / Productivity Team - Intern Function: Operations – Rig Data Processing & Productivity Work Mode: On-site Shift: 9:00 AM to 6:00 PM Role Overview The Rig / Productivity Team is responsible for ensuring that recorded field data is uploaded, reconciled, validated, and made ready for reuse. The role combines two critical funct",
       "emails": [],
       "status": "open",
       "review_required": true,
-      "verification": "community snapshot",
+      "verification": "community board lead",
       "observed_at": "2026-11-30T17:55:34.805Z",
       "upstream_source": {
-        "name": "ConorsCode/open-jobs-data",
+        "name": "Community board registry",
         "url": "https://github.com/ConorsCode/open-jobs-data",
         "license": "MIT",
-        "platform": "greenhouse",
-        "job_id": "4646670006",
-        "observed_at": "2026-11-30T17:55:34.805Z"
+        "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -618,26 +988,24 @@
       "location": "Bengaluru, Karnataka, India",
       "level": "Internship",
       "url": "https://job-boards.greenhouse.io/instawork/jobs/4712960006",
-      "source": "community:conors",
+      "source": "greenhouse:instawork",
       "posted_at": "2026-09-15T00:07:25-04:00",
       "employment_type": "",
-      "excerpt": "Community feed lists this role in Bengaluru. Full requirements are not included in the feed. Check the employer's posting for experience, student status and availability before applying.",
+      "excerpt": "Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of robotics and AI. Backed by world-class investors like Benchmark, Spark Capital, Craft Ventures, Greylock, Y Combinator, and others, we’re looking for exceptional talent to reimagine the way the world works. Quality Control Intern – Hardware Bengaluru, Karnataka, India Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of rob",
       "emails": [],
       "status": "open",
       "review_required": true,
-      "verification": "community snapshot",
+      "verification": "community board lead",
       "observed_at": "2026-11-30T17:55:34.805Z",
       "upstream_source": {
-        "name": "ConorsCode/open-jobs-data",
+        "name": "Community board registry",
         "url": "https://github.com/ConorsCode/open-jobs-data",
         "license": "MIT",
-        "platform": "greenhouse",
-        "job_id": "4712960006",
-        "observed_at": "2026-11-30T17:55:34.805Z"
+        "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -657,14 +1025,14 @@
       "review_required": true,
       "verification": "community board lead",
       "upstream_source": {
-        "name": "open-jobs board registry",
-        "url": "https://github.com/elliottdehn/open-jobs",
+        "name": "Community board registry",
+        "url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
         "license": "CC0-1.0",
-        "note": "Board association matched by name and website brand; confirm employer identity."
+        "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-30T12:20:48.979482+00:00",
-      "last_checked": "2026-11-30T12:20:48.979482+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -693,8 +1061,8 @@
         "observed_at": "2026-11-30T17:56:07.223Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -710,7 +1078,7 @@
       "employment_type": "",
       "excerpt": "About this Role We've got your back if you've got ours! We take our internship program very seriously and hope to get our future team members from among our interns. You can take up as challenging a work as you are capable of. Our backend team is very strong, and you will get to learn a lot while helping us advance our backend systems. We are looking for interns of the 1st order, those who get a rush from creating things from scratch and take pleasure in watching users try to tear it apart through sheer volume and strange, unthinkable use cases. And when it breaks, you are to the Fam's rescue! Make everything smooth, secure, and stronger than ever! If you inhale resilience and exhale code, apply now! Note: This is an onsite internship at Fam HQ, Bangalore. Curious to know about FamPay's te",
       "emails": [],
-      "status": "open",
+      "status": "closed",
       "review_required": true,
       "verification": "community board lead",
       "upstream_source": {
@@ -721,8 +1089,9 @@
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
       "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-11-30T12:20:48.979482+00:00",
-      "missing_checks": 1
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 3,
+      "closed_at": "2026-12-01T15:57:19.233689+00:00"
     },
     {
       "id": "37575c0185c114b637d5",
@@ -750,8 +1119,8 @@
         "observed_at": "2026-11-30T17:55:25.990Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -762,26 +1131,24 @@
       "location": "Bangalore",
       "level": "Early career · check requirements",
       "url": "https://www.rubrik.com/company/careers/departments/job.8305308?gh_jid=8305308",
-      "source": "community:conors",
+      "source": "greenhouse:rubrik",
       "posted_at": "2026-10-25T23:53:36-04:00",
       "employment_type": "",
-      "excerpt": "Community feed lists this role in Bengaluru. Full requirements are not included in the feed. Check the employer's posting for experience, student status and availability before applying.",
+      "excerpt": "A Payroll Intern – will be learning the payroll activities phase wise and while the role is responsible for supporting Payroll team members with assigned payroll tasks, employee supports (answering emails, filing, collecting data, Payroll Validation and forms collection), and support to maintaining accurate payroll records. Here's a more detailed breakdown of the role: Key Learnings and Responsibilities: Basic activities of Payroll: This Role will start understanding the Payroll Activities from the Basics to Statutory compliance. Support on Payroll Activities for North America (US and Canada) Key Responsibilities Data Collection and Verification: Collect New hires data, payroll required forms, and other relevant information from New Hires. Verify all information for new hires are correctly",
       "emails": [],
       "status": "open",
       "review_required": true,
-      "verification": "community snapshot",
+      "verification": "community board lead",
       "observed_at": "2026-11-30T17:55:25.990Z",
       "upstream_source": {
-        "name": "ConorsCode/open-jobs-data",
+        "name": "Community board registry",
         "url": "https://github.com/ConorsCode/open-jobs-data",
         "license": "MIT",
-        "platform": "greenhouse",
-        "job_id": "8305308",
-        "observed_at": "2026-11-30T17:55:25.990Z"
+        "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -801,14 +1168,14 @@
       "review_required": true,
       "verification": "community board lead",
       "upstream_source": {
-        "name": "open-jobs board registry",
-        "url": "https://github.com/elliottdehn/open-jobs",
+        "name": "Community board registry",
+        "url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
         "license": "CC0-1.0",
-        "note": "Board association matched by name and website brand; confirm employer identity."
+        "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-11-30T12:20:48.979482+00:00",
-      "last_checked": "2026-11-30T12:20:48.979482+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -819,26 +1186,24 @@
       "location": "Bangalore",
       "level": "Internship",
       "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
-      "source": "community:conors",
+      "source": "greenhouse:rubrik",
       "posted_at": "2026-11-26T03:53:02-05:00",
       "employment_type": "",
-      "excerpt": "Community feed lists this role in Bengaluru. Full requirements are not included in the feed. Check the employer's posting for experience, student status and availability before applying.",
+      "excerpt": "About Company Rubrik (NYSE: RBRK) is on a mission to secure the world’s data. With Zero Trust Data Security™, we help organizations achieve business resilience against cyberattacks, malicious insiders, and operational disruptions. Rubrik Security Cloud, powered by advanced AI and machine learning, secures data across enterprise, cloud, and SaaS applications - combining cyber resilience with generative AI to automate threat hunting, accelerate cyber recovery, and surface real-time data insights. We help organizations uphold data integrity, deliver data availability that withstands adverse conditions, continuously monitor data risks and threats, and restore businesses with their data when infrastructure is attacked. Our Technology Overview of our technology from our Co-founder Soham Mazumdar",
       "emails": [],
       "status": "open",
       "review_required": true,
-      "verification": "community snapshot",
+      "verification": "community board lead",
       "observed_at": "2026-11-30T17:55:25.990Z",
       "upstream_source": {
-        "name": "ConorsCode/open-jobs-data",
+        "name": "Community board registry",
         "url": "https://github.com/ConorsCode/open-jobs-data",
         "license": "MIT",
-        "platform": "greenhouse",
-        "job_id": "8413157",
-        "observed_at": "2026-11-30T17:55:25.990Z"
+        "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -849,26 +1214,24 @@
       "location": "Bengaluru, Karnataka, India",
       "level": "Internship",
       "url": "https://job-boards.greenhouse.io/instawork/jobs/4646658006",
-      "source": "community:conors",
+      "source": "greenhouse:instawork",
       "posted_at": "2026-01-21T09:06:31-05:00",
       "employment_type": "",
-      "excerpt": "Community feed lists this role in Bengaluru. Full requirements are not included in the feed. Check the employer's posting for experience, student status and availability before applying.",
+      "excerpt": "Instawork is on a mission to create meaningful economic opportunities for skilled hourly professionals in communities around the globe. Our AI-powered labor marketplace helps local businesses scale, and enables global technology companies to push the frontiers of robotics and AI. Backed by world-class investors like Benchmark, Spark Capital, Craft Ventures, Greylock, Y Combinator, and others, we’re looking for exceptional talent to reimagine the way the world works. Inventory Manager – High Value Devices Function: Operations – Asset & Inventory Control Inventory Type: High-Value Electronic Assets Tools Used: Manual Registers & Google Sheets Work Mode: On-site Role Overview The Inventory Manager will be responsible for end-to-end custody, tracking, and reconciliation of high-value inventory",
       "emails": [],
       "status": "open",
       "review_required": true,
-      "verification": "community snapshot",
+      "verification": "community board lead",
       "observed_at": "2026-11-30T17:55:34.805Z",
       "upstream_source": {
-        "name": "ConorsCode/open-jobs-data",
+        "name": "Community board registry",
         "url": "https://github.com/ConorsCode/open-jobs-data",
         "license": "MIT",
-        "platform": "greenhouse",
-        "job_id": "4646658006",
-        "observed_at": "2026-11-30T17:55:34.805Z"
+        "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0
     },
     {
@@ -1010,20 +1373,11 @@
       "posted_at": "2026-10-30T10:20:45.898+00:00",
       "employment_type": "",
       "excerpt": "Who are we? At Composio, we are building infrastructure that allows agents to communicate with the tools you use for work including Github, Gmail, Notion, Salesforce, etc. We are a small team of engineers wrangling problems from context to search, that help us provide the most capable bridge between your agents and your tools. We raised a $25M Series A from Lightspeed with some incredible angels like Guillermo Rauch (CEO of Vercel), Dharmesh Shah (CTO of Hubspot), Gokul Rajaram. Beginning of this year we 3x our ARR, our customer range from your friends in the YC batch to Wabi, Glean, Zoom and many more. What will you do? Building Agents Write down the manual playbook as you run it, then work out what a person should never have to touch again Build AI agents that watch inboxes, send the fol",
-      "emails": [
-        {
-          "address": "hiring@composio.dev",
-          "source_url": "https://jobs.ashbyhq.com/composio/2c05146b-f700-4e08-ab32-82289c09fa21",
-          "evidence": "Email hiring@composio.dev with your resume and a short note on a product decision you owned that a customer disagreed with.",
-          "purpose": "applications",
-          "last_verified": "2026-11-30T12:20:48.979482+00:00",
-          "first_seen": "2026-11-29T05:05:55.129792+00:00"
-        }
-      ],
+      "emails": [],
       "status": "open",
       "first_seen": "2026-11-29T05:05:55.129792+00:00",
-      "last_seen": "2026-11-30T12:20:48.979482+00:00",
-      "last_checked": "2026-11-30T12:20:48.979482+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0,
       "review_required": false,
       "verification": "company source"
@@ -1408,8 +1762,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:42:15.655479+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0,
       "review_required": false,
       "verification": "company source"
@@ -1429,8 +1783,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:42:15.655479+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0,
       "review_required": false,
       "verification": "company source"
@@ -1593,13 +1947,14 @@
       "employment_type": "",
       "excerpt": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with eco",
       "emails": [],
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
       "last_seen": "2026-11-29T21:56:57.659430+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
-      "missing_checks": 1,
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 3,
       "review_required": false,
-      "verification": "company source"
+      "verification": "company source",
+      "closed_at": "2026-12-01T15:57:19.233689+00:00"
     },
     {
       "id": "cb7f263d7f72ab26224b",
@@ -2228,20 +2583,11 @@
       "posted_at": "2026-10-23T10:47:51.171+00:00",
       "employment_type": "",
       "excerpt": "About Sarvam Sarvam is building the bedrock of Sovereign AI for India, a full-stack sovereign AI platform spanning research, models, infrastructure, and applications, with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. We partner with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC. About the Role We are looking for a sharp, high-ownership Marketing Intern to act as the primary story-builder and content engine across Sarvam’s marketing channels. This is not a passive internship focused on surface-level social updates. You will translate complex frontier AI capabilities like our Vision APIs, Document Intelligence models, and voice pl",
-      "emails": [
-        {
-          "address": "careers@sarvam.ai",
-          "source_url": "https://jobs.ashbyhq.com/sarvam/9f15eec1-96c9-440f-8baf-dcb8b3d55568",
-          "evidence": "careers@sarvam.ai · sarvam.ai",
-          "purpose": "applications",
-          "last_verified": "2026-12-01T05:06:08.287114+00:00",
-          "first_seen": "2026-11-28T15:33:09.584238+00:00"
-        }
-      ],
+      "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-01T16:11:37.283130+00:00",
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
       "missing_checks": 0,
       "review_required": false,
       "verification": "company source"
@@ -2297,13 +2643,14 @@
       "employment_type": "",
       "excerpt": "Razorpay is one of India’s leading full-stack financial technology companies, powering the way businesses move, manage, and grow money. Founded in 2014 by Harshil Mathur and Shashank Kumar with a simple vision - to simplify payments for Indian businesses - we’ve since grown into a fintech powerhouse driving India’s digital payment revolution. Razorpay powers millions of businesses with a smarter, scalable stack that goes beyond transactions to help them truly build and grow. From building AI-native agentic payments, to AI-assisted fraud detection and real-time risk intelligence to automated reconciliation, smart payouts, and predictive financial insights, we are embedding intelligence across our stack to make money movement faster, safer, and more efficient. In close collaboration with eco",
       "emails": [],
-      "status": "open",
+      "status": "closed",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
       "last_seen": "2026-11-29T21:56:57.659430+00:00",
-      "last_checked": "2026-12-01T05:06:08.287114+00:00",
-      "missing_checks": 1,
+      "last_checked": "2026-12-01T16:11:37.283130+00:00",
+      "missing_checks": 3,
       "review_required": false,
-      "verification": "company source"
+      "verification": "company source",
+      "closed_at": "2026-12-01T15:57:19.233689+00:00"
     },
     {
       "id": "13aec6ef62f842949a8b",
@@ -2325,6 +2672,11 @@
       "missing_checks": 0
     }
   ],
-  "latest_new_ids": [],
+  "latest_new_ids": [
+    "05675a1232cf9027e28d",
+    "a9644322bb431b5efec5",
+    "d111bd904c8e259b9c39",
+    "7785074982e2149d6922"
+  ],
   "latest_reopened_ids": []
 }

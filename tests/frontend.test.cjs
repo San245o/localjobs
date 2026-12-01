@@ -93,3 +93,11 @@ test('an old issue stays hidden even when its repository snapshot is fresh',()=>
   const a=app();
   assert.equal(a.run(`currentIssues({issues_checked_at:new Date().toISOString(),issues:[{updated_at:'2020-01-01'}]}).length`),0);
 });
+
+test('found today and employer-posted today are separate facts',()=>{
+  const a=app();a.run(`jobs=[{id:'discovered',company:'A',title:'Intern',level:'Internship',status:'open',last_seen:new Date().toISOString(),first_seen:new Date().toISOString(),posted_at:'2020-01-01'}];view='found'`);
+  assert.equal(a.run('foundToday(jobs[0])'),true);
+  assert.equal(a.run('fresh(jobs[0])'),false);
+  assert.equal(a.run('filteredJobs().length'),1);
+  a.run(`view='new'`);assert.equal(a.run('filteredJobs().length'),0);
+});

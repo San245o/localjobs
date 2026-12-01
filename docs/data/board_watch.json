@@ -1,0 +1,1501 @@
+{
+  "targets": {
+    "greenhouse:stripe": {
+      "company": "Stripe",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "stripe",
+        "url": "https://boards.greenhouse.io/stripe",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 766,
+      "matching_roles": 0
+    },
+    "greenhouse:airbnb": {
+      "company": "Airbnb",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "airbnb",
+        "url": "https://boards.greenhouse.io/airbnb",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 191,
+      "matching_roles": 0
+    },
+    "greenhouse:figma": {
+      "company": "Figma",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "figma",
+        "url": "https://boards.greenhouse.io/figma",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 138,
+      "matching_roles": 0
+    },
+    "greenhouse:datadog": {
+      "company": "Datadog",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "datadog",
+        "url": "https://boards.greenhouse.io/datadog",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 389,
+      "matching_roles": 0
+    },
+    "greenhouse:gitlab": {
+      "company": "GitLab",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "gitlab",
+        "url": "https://boards.greenhouse.io/gitlab",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 240,
+      "matching_roles": 0
+    },
+    "greenhouse:anthropic": {
+      "company": "Anthropic",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "anthropic",
+        "url": "https://boards.greenhouse.io/anthropic",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 631,
+      "matching_roles": 0
+    },
+    "greenhouse:databricks": {
+      "company": "Databricks",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "databricks",
+        "url": "https://boards.greenhouse.io/databricks",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 884,
+      "matching_roles": 0
+    },
+    "greenhouse:samsara": {
+      "company": "Samsara",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "samsara",
+        "url": "https://boards.greenhouse.io/samsara",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 302,
+      "matching_roles": 0
+    },
+    "greenhouse:okta": {
+      "company": "Okta",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "okta",
+        "url": "https://boards.greenhouse.io/okta",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 362,
+      "matching_roles": 0
+    },
+    "greenhouse:elastic": {
+      "company": "Elastic",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "elastic",
+        "url": "https://boards.greenhouse.io/elastic",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 364,
+      "matching_roles": 0
+    },
+    "greenhouse:mongodb": {
+      "company": "MongoDB",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "mongodb",
+        "url": "https://boards.greenhouse.io/mongodb",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 422,
+      "matching_roles": 0
+    },
+    "greenhouse:zscaler": {
+      "company": "Zscaler",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "zscaler",
+        "url": "https://boards.greenhouse.io/zscaler",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 389,
+      "matching_roles": 0
+    },
+    "greenhouse:duolingo": {
+      "company": "Duolingo",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "duolingo",
+        "url": "https://boards.greenhouse.io/duolingo",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 54,
+      "matching_roles": 0
+    },
+    "greenhouse:mixpanel": {
+      "company": "Mixpanel",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "mixpanel",
+        "url": "https://boards.greenhouse.io/mixpanel",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 39,
+      "matching_roles": 0
+    },
+    "greenhouse:toast": {
+      "company": "Toast",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "toast",
+        "url": "https://boards.greenhouse.io/toast",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 282,
+      "matching_roles": 0
+    },
+    "greenhouse:smartsheet": {
+      "company": "Smartsheet",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "smartsheet",
+        "url": "https://boards.greenhouse.io/smartsheet",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 77,
+      "matching_roles": 0
+    },
+    "greenhouse:fastly": {
+      "company": "Fastly",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "fastly",
+        "url": "https://boards.greenhouse.io/fastly",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 50,
+      "matching_roles": 0
+    },
+    "greenhouse:togetherai": {
+      "company": "Together AI",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "togetherai",
+        "url": "https://boards.greenhouse.io/togetherai",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 81,
+      "matching_roles": 0
+    },
+    "greenhouse:gleanwork": {
+      "company": "Glean",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "gleanwork",
+        "url": "https://boards.greenhouse.io/gleanwork",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 119,
+      "matching_roles": 2
+    },
+    "greenhouse:stockx": {
+      "company": "StockX",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "stockx",
+        "url": "https://boards.greenhouse.io/stockx",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 22,
+      "matching_roles": 0
+    },
+    "greenhouse:wizinc": {
+      "company": "Wiz",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "wizinc",
+        "url": "https://boards.greenhouse.io/wizinc",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 98,
+      "matching_roles": 0
+    },
+    "greenhouse:jfrog": {
+      "company": "JFrog",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "jfrog",
+        "url": "https://boards.greenhouse.io/jfrog",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 85,
+      "matching_roles": 1
+    },
+    "greenhouse:rubrik": {
+      "company": "Rubrik",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "rubrik",
+        "url": "https://boards.greenhouse.io/rubrik",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 234,
+      "matching_roles": 3
+    },
+    "greenhouse:sambanovasystems": {
+      "company": "SambaNova Systems",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "sambanovasystems",
+        "url": "https://boards.greenhouse.io/sambanovasystems",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 90,
+      "matching_roles": 0
+    },
+    "greenhouse:gomotive": {
+      "company": "Motive",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "gomotive",
+        "url": "https://boards.greenhouse.io/gomotive",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 192,
+      "matching_roles": 0
+    },
+    "greenhouse:tripactions": {
+      "company": "TripActions",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "tripactions",
+        "url": "https://boards.greenhouse.io/tripactions",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 230,
+      "matching_roles": 0
+    },
+    "greenhouse:project44": {
+      "company": "project",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "project44",
+        "url": "https://boards.greenhouse.io/project44",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 14,
+      "matching_roles": 0
+    },
+    "greenhouse:seekout": {
+      "company": "SeekOut",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "seekout",
+        "url": "https://boards.greenhouse.io/seekout",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 4,
+      "matching_roles": 0
+    },
+    "greenhouse:hackerrank": {
+      "company": "HackerRank",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "hackerrank",
+        "url": "https://boards.greenhouse.io/hackerrank",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "company_id": "d79ea9a4334d809c2ccd",
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 33,
+      "matching_roles": 1
+    },
+    "greenhouse:karat": {
+      "company": "Karat",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "karat",
+        "url": "https://boards.greenhouse.io/karat",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 11,
+      "matching_roles": 0
+    },
+    "greenhouse:netskope": {
+      "company": "Netskope",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "netskope",
+        "url": "https://boards.greenhouse.io/netskope",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 123,
+      "matching_roles": 0
+    },
+    "greenhouse:abnormalsecurity": {
+      "company": "Abnormal Security",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "abnormalsecurity",
+        "url": "https://boards.greenhouse.io/abnormalsecurity",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 86,
+      "matching_roles": 0
+    },
+    "greenhouse:knowbe4": {
+      "company": "KnowBe",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "knowbe4",
+        "url": "https://boards.greenhouse.io/knowbe4",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 54,
+      "matching_roles": 0
+    },
+    "greenhouse:recordedfuture": {
+      "company": "Recorded Future",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "recordedfuture",
+        "url": "https://boards.greenhouse.io/recordedfuture",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 56,
+      "matching_roles": 0
+    },
+    "greenhouse:onetrust": {
+      "company": "OneTrust",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "onetrust",
+        "url": "https://boards.greenhouse.io/onetrust",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 96,
+      "matching_roles": 1
+    },
+    "greenhouse:starburst": {
+      "company": "Starburst",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "starburst",
+        "url": "https://boards.greenhouse.io/starburst",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 36,
+      "matching_roles": 0
+    },
+    "greenhouse:newrelic": {
+      "company": "New Relic",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "newrelic",
+        "url": "https://boards.greenhouse.io/newrelic",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 39,
+      "matching_roles": 0
+    },
+    "greenhouse:sumologic": {
+      "company": "Sumo Logic",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "sumologic",
+        "url": "https://boards.greenhouse.io/sumologic",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 26,
+      "matching_roles": 0
+    },
+    "greenhouse:scopely": {
+      "company": "Scopely",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "scopely",
+        "url": "https://boards.greenhouse.io/scopely",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 165,
+      "matching_roles": 0
+    },
+    "greenhouse:earnin": {
+      "company": "Earnin",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "earnin",
+        "url": "https://boards.greenhouse.io/earnin",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 27,
+      "matching_roles": 0
+    },
+    "greenhouse:instawork": {
+      "company": "Instawork",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "instawork",
+        "url": "https://boards.greenhouse.io/instawork",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 53,
+      "matching_roles": 12
+    },
+    "greenhouse:turing": {
+      "company": "Turing",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "turing",
+        "url": "https://boards.greenhouse.io/turing",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 30,
+      "matching_roles": 0
+    },
+    "greenhouse:wrike": {
+      "company": "Wrike",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "wrike",
+        "url": "https://boards.greenhouse.io/wrike",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 58,
+      "matching_roles": 0
+    },
+    "greenhouse:backblaze": {
+      "company": "Backblaze",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "backblaze",
+        "url": "https://boards.greenhouse.io/backblaze",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 33,
+      "matching_roles": 0
+    },
+    "greenhouse:minio": {
+      "company": "MinIO",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "minio",
+        "url": "https://boards.greenhouse.io/minio",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 47,
+      "matching_roles": 0
+    },
+    "greenhouse:observeai": {
+      "company": "Observe.AI",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "observeai",
+        "url": "https://boards.greenhouse.io/observeai",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 10,
+      "matching_roles": 0
+    },
+    "greenhouse:6sense": {
+      "company": "6sense",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "6sense",
+        "url": "https://boards.greenhouse.io/6sense",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 36,
+      "matching_roles": 0
+    },
+    "greenhouse:zoominfo": {
+      "company": "ZoomInfo",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "zoominfo",
+        "url": "https://boards.greenhouse.io/zoominfo",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 90,
+      "matching_roles": 0
+    },
+    "greenhouse:apolloio": {
+      "company": "Apollo.io",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "apolloio",
+        "url": "https://boards.greenhouse.io/apolloio",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 40,
+      "matching_roles": 0
+    },
+    "lever:veeva": {
+      "company": "Veeva Systems",
+      "board": {
+        "kind": "lever",
+        "slug": "veeva",
+        "url": "https://jobs.lever.co/veeva",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "error": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)"
+    },
+    "ashby:openai": {
+      "company": "OpenAI",
+      "board": {
+        "kind": "ashby",
+        "slug": "openai",
+        "url": "https://jobs.ashbyhq.com/openai",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 858,
+      "matching_roles": 0
+    },
+    "ashby:cursor": {
+      "company": "Cursor (Anysphere)",
+      "board": {
+        "kind": "ashby",
+        "slug": "cursor",
+        "url": "https://jobs.ashbyhq.com/cursor",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor"
+    },
+    "ashby:harvey": {
+      "company": "Harvey",
+      "board": {
+        "kind": "ashby",
+        "slug": "harvey",
+        "url": "https://jobs.ashbyhq.com/harvey",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 378,
+      "matching_roles": 0
+    },
+    "ashby:snowflake": {
+      "company": "Snowflake",
+      "board": {
+        "kind": "ashby",
+        "slug": "snowflake",
+        "url": "https://jobs.ashbyhq.com/snowflake",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 382,
+      "matching_roles": 0
+    },
+    "smartrecruiters:version1": {
+      "company": "Version 1",
+      "board": {
+        "kind": "smartrecruiters",
+        "slug": "Version1",
+        "url": "https://careers.smartrecruiters.com/Version1",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 164,
+      "matching_roles": 0
+    },
+    "smartrecruiters:boschgroup": {
+      "company": "Bosch Group",
+      "board": {
+        "kind": "smartrecruiters",
+        "slug": "BoschGroup",
+        "url": "https://careers.smartrecruiters.com/BoschGroup",
+        "registry_lead": true,
+        "evidence_url": "https://github.com/ConorsCode/open-jobs-data",
+        "registry_license": "MIT"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 5169,
+      "matching_roles": 4
+    },
+    "greenhouse:atomicwork": {
+      "company": "Atomicwork",
+      "company_id": "e2b2d24ebf6148a18945",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "atomicwork",
+        "url": "https://boards.greenhouse.io/atomicwork",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/atomicwork/jobs?content=true"
+    },
+    "greenhouse:twinhealth": {
+      "company": "Twin Health",
+      "company_id": "35ff7e9c88f6843f8c6b",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "twinhealth",
+        "url": "https://boards.greenhouse.io/twinhealth",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 40,
+      "matching_roles": 0
+    },
+    "ashby:volopay": {
+      "company": "Volopay",
+      "company_id": "f178a2b87e8bc84d8e64",
+      "board": {
+        "kind": "ashby",
+        "slug": "volopay",
+        "url": "https://jobs.ashbyhq.com/volopay",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/volopay"
+    },
+    "greenhouse:groww": {
+      "company": "Groww",
+      "company_id": "c72f539592b0af2f94e8",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "groww",
+        "url": "https://boards.greenhouse.io/groww",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 9,
+      "matching_roles": 1
+    },
+    "greenhouse:phonepe": {
+      "company": "PhonePe",
+      "company_id": "575febebbaa089094091",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "phonepe",
+        "url": "https://boards.greenhouse.io/phonepe",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/phonepe/jobs?content=true"
+    },
+    "greenhouse:postman": {
+      "company": "Postman",
+      "company_id": "668fe961a8207b26eba6",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "postman",
+        "url": "https://boards.greenhouse.io/postman",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true"
+    },
+    "workable:postman": {
+      "company": "Postman",
+      "company_id": "668fe961a8207b26eba6",
+      "board": {
+        "kind": "workable",
+        "slug": "postman",
+        "url": "https://apply.workable.com/postman",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 0,
+      "matching_roles": 0
+    },
+    "greenhouse:razorpaysoftwareprivatelimited": {
+      "company": "Razorpay",
+      "company_id": "01e9559c4a8f5edaf2ca",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "razorpaysoftwareprivatelimited",
+        "evidence_url": "https://razorpay.com/careers/",
+        "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 21,
+      "matching_roles": 1
+    },
+    "ashby:sarvam": {
+      "company": "Sarvam AI",
+      "company_id": "d3646f0e25cee1dfbdb9",
+      "board": {
+        "kind": "ashby",
+        "slug": "sarvam",
+        "evidence_url": "https://www.sarvam.ai/careers/jobs/12fddb90-b98a-44bd-b9a0-76d679391618",
+        "url": "https://jobs.ashbyhq.com/sarvam"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 38,
+      "matching_roles": 1
+    },
+    "lever:sprinto": {
+      "company": "Sprinto",
+      "company_id": "81ad3deb09e614d81d40",
+      "board": {
+        "kind": "lever",
+        "slug": "Sprinto",
+        "url": "https://jobs.lever.co/Sprinto",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 29,
+      "matching_roles": 2
+    },
+    "workable:unacademy": {
+      "company": "Unacademy",
+      "company_id": "5165f562ae762fb2674e",
+      "board": {
+        "kind": "workable",
+        "slug": "unacademy",
+        "url": "https://apply.workable.com/unacademy",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T15:57:19.233689+00:00",
+      "last_success": "2026-12-01T15:57:19.233689+00:00",
+      "total_roles": 0,
+      "matching_roles": 0
+    },
+    "greenhouse:bluestone": {
+      "company": "Bluestone",
+      "company_id": "ed143aeeb279e1a1dfd7",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "bluestone",
+        "url": "https://boards.greenhouse.io/bluestone",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 36,
+      "matching_roles": 0
+    },
+    "ashby:bolna": {
+      "company": "Bolna AI",
+      "company_id": "0ae9538d59dcd7b8148a",
+      "board": {
+        "kind": "ashby",
+        "slug": "bolna",
+        "evidence_url": "https://www.bolna.ai/book-demo",
+        "url": "https://jobs.ashbyhq.com/bolna"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 9,
+      "matching_roles": 0
+    },
+    "lever:cred": {
+      "company": "CRED",
+      "company_id": "2984c5a7dec7945f4455",
+      "board": {
+        "kind": "lever",
+        "slug": "cred",
+        "evidence_url": "https://careers.cred.club/openings",
+        "url": "https://jobs.lever.co/cred"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 12,
+      "matching_roles": 2
+    },
+    "ashby:cardboard": {
+      "company": "Cardboard",
+      "company_id": "3073879fa5160cc5ba7b",
+      "board": {
+        "kind": "ashby",
+        "slug": "cardboard",
+        "evidence_url": "https://www.cardboard.ai/careers/senior-applied-ml-engineer-evals-and-data",
+        "url": "https://jobs.ashbyhq.com/cardboard"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 7,
+      "matching_roles": 0
+    },
+    "workable:cars24": {
+      "company": "Cars24",
+      "company_id": "454cad104fca10b63deb",
+      "board": {
+        "kind": "workable",
+        "slug": "cars24",
+        "url": "https://apply.workable.com/cars24",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 0,
+      "matching_roles": 0
+    },
+    "greenhouse:clear": {
+      "company": "Clear",
+      "company_id": "ad6d34134ecb769449fd",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "clear",
+        "url": "https://boards.greenhouse.io/clear",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 59,
+      "matching_roles": 0
+    },
+    "ashby:clueso": {
+      "company": "Clueso",
+      "company_id": "d6c6906d77983d2b4de8",
+      "board": {
+        "kind": "ashby",
+        "slug": "clueso",
+        "evidence_url": "https://www.clueso.io/careers/senior-product-designer",
+        "url": "https://jobs.ashbyhq.com/clueso"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 3,
+      "matching_roles": 0
+    },
+    "lever:fampay": {
+      "company": "FamPay",
+      "company_id": "8930922453c13335020d",
+      "board": {
+        "kind": "lever",
+        "slug": "fampay",
+        "url": "https://jobs.lever.co/fampay",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 12,
+      "matching_roles": 2
+    },
+    "smartrecruiters:freshworks": {
+      "company": "Freshworks",
+      "company_id": "2ae835063866a2e53eb3",
+      "board": {
+        "kind": "smartrecruiters",
+        "slug": "Freshworks",
+        "url": "https://careers.smartrecruiters.com/Freshworks",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 118,
+      "matching_roles": 0
+    },
+    "smartrecruiters:ixigo": {
+      "company": "Ixigo",
+      "company_id": "44569939d12e7ac7d3a1",
+      "board": {
+        "kind": "smartrecruiters",
+        "slug": "ixigo",
+        "url": "https://careers.smartrecruiters.com/ixigo",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 7,
+      "matching_roles": 0
+    },
+    "greenhouse:truecaller": {
+      "company": "Truecaller",
+      "company_id": "66012e72acbd4f81c3f1",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "truecaller",
+        "url": "https://boards.greenhouse.io/truecaller",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 33,
+      "matching_roles": 0
+    },
+    "workable:writesonic": {
+      "company": "Writesonic",
+      "company_id": "2a1214f6f91524934309",
+      "board": {
+        "kind": "workable",
+        "slug": "writesonic",
+        "evidence_url": "https://writesonic.com/careers",
+        "url": "https://apply.workable.com/writesonic"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 2,
+      "matching_roles": 0
+    },
+    "workable:j": {
+      "company": "Writesonic",
+      "company_id": "2a1214f6f91524934309",
+      "board": {
+        "kind": "workable",
+        "slug": "j",
+        "evidence_url": "https://writesonic.com/careers",
+        "url": "https://apply.workable.com/j"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j?details=true"
+    },
+    "ashby:alteon": {
+      "company": "Alteon",
+      "company_id": "5397550282a65f1d7479",
+      "board": {
+        "kind": "ashby",
+        "slug": "Alteon",
+        "evidence_url": "https://www.alteonenergy.co/careers",
+        "url": "https://jobs.ashbyhq.com/Alteon"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 12,
+      "matching_roles": 0
+    },
+    "ashby:architect": {
+      "company": "Architectlabs",
+      "company_id": "b846cd694fd47a49c21d",
+      "board": {
+        "kind": "ashby",
+        "slug": "architect",
+        "evidence_url": "https://architectlabs.com/careers",
+        "url": "https://jobs.ashbyhq.com/architect"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 24,
+      "matching_roles": 0
+    },
+    "ashby:composio": {
+      "company": "Composio",
+      "company_id": "c3b22b51ed2ea655e088",
+      "board": {
+        "kind": "ashby",
+        "slug": "composio",
+        "evidence_url": "https://composio.dev/toolkits/job_search/framework/atomic-agent",
+        "url": "https://jobs.ashbyhq.com/composio"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 29,
+      "matching_roles": 1
+    },
+    "ashby:confido": {
+      "company": "Confido",
+      "company_id": "16f9d583f3fd1bf7aa90",
+      "board": {
+        "kind": "ashby",
+        "slug": "confido",
+        "url": "https://jobs.ashbyhq.com/confido",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 35,
+      "matching_roles": 0
+    },
+    "lever:zanskar": {
+      "company": "Zanskar",
+      "company_id": "5d43b716fb5af03756ca",
+      "board": {
+        "kind": "lever",
+        "slug": "Zanskar",
+        "url": "https://jobs.lever.co/Zanskar",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 12,
+      "matching_roles": 0
+    },
+    "ashby:jupiter": {
+      "company": "Jupiter",
+      "company_id": "b0acd6b6e06ef66d19b2",
+      "board": {
+        "kind": "ashby",
+        "slug": "jupiter",
+        "url": "https://jobs.ashbyhq.com/jupiter",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/jupiter"
+    },
+    "ashby:atlys": {
+      "company": "Atlys",
+      "company_id": "65e97e294983072a2ba0",
+      "board": {
+        "kind": "ashby",
+        "slug": "atlys",
+        "evidence_url": "https://careers.atlys.com",
+        "url": "https://jobs.ashbyhq.com/atlys"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 29,
+      "matching_roles": 0
+    },
+    "workable:charlotte-tilbury": {
+      "company": "Charlotte Tilbury",
+      "company_id": "a3ae208c70c15e060cfb",
+      "board": {
+        "kind": "workable",
+        "slug": "charlotte-tilbury",
+        "evidence_url": "https://help.charlottetilbury.com/hc/en-us/articles/360011259578-Careers",
+        "url": "https://apply.workable.com/charlotte-tilbury"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 193,
+      "matching_roles": 0
+    },
+    "workable:agrevolution": {
+      "company": "DeHaat",
+      "company_id": "9655c52f2384b4dd408d",
+      "board": {
+        "kind": "workable",
+        "slug": "agrevolution",
+        "evidence_url": "https://www.agrevolution.in",
+        "url": "https://apply.workable.com/agrevolution"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 0,
+      "matching_roles": 0
+    },
+    "ashby:metaforms": {
+      "company": "Metaforms",
+      "company_id": "5722418bc0ba5c8c21d9",
+      "board": {
+        "kind": "ashby",
+        "slug": "metaforms",
+        "evidence_url": "https://www.metaforms.ai/careers",
+        "url": "https://jobs.ashbyhq.com/metaforms"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 10,
+      "matching_roles": 1
+    },
+    "ashby:pear-vc": {
+      "company": "Optexity",
+      "company_id": "9d1fe1313b7866648ddd",
+      "board": {
+        "kind": "ashby",
+        "slug": "Pear-VC",
+        "evidence_url": "https://optexity.com/",
+        "url": "https://jobs.ashbyhq.com/Pear-VC"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 110,
+      "matching_roles": 0
+    },
+    "pinpoint:hiverhq": {
+      "company": "Subscribe to Kalaari’s Newsletters",
+      "company_id": "1ebb67383816def1bcde",
+      "board": {
+        "kind": "pinpoint",
+        "slug": "hiverhq",
+        "evidence_url": "https://hiverhq.com/careers",
+        "url": "https://hiverhq.pinpointhq.com"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 9,
+      "matching_roles": 0
+    },
+    "ashby:sentra": {
+      "company": "Sentra",
+      "company_id": "b8e8b14bd64f8fcbaf01",
+      "board": {
+        "kind": "ashby",
+        "slug": "sentra",
+        "evidence_url": "https://www.sentra.app/careers",
+        "url": "https://jobs.ashbyhq.com/sentra"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 3,
+      "matching_roles": 0
+    },
+    "lever:atlan": {
+      "company": "Atlan",
+      "company_id": "65503f138dada1e64578",
+      "board": {
+        "kind": "lever",
+        "slug": "atlan",
+        "url": "https://jobs.lever.co/atlan",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/atlan?mode=json&limit=100&skip=0"
+    },
+    "ashby:atlan": {
+      "company": "Atlan",
+      "company_id": "65503f138dada1e64578",
+      "board": {
+        "kind": "ashby",
+        "slug": "atlan",
+        "url": "https://jobs.ashbyhq.com/atlan",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 8,
+      "matching_roles": 0
+    },
+    "ashby:clarisights": {
+      "company": "Clarisights",
+      "company_id": "f87b34cef85daa77ff32",
+      "board": {
+        "kind": "ashby",
+        "slug": "clarisights",
+        "url": "https://jobs.ashbyhq.com/clarisights",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/clarisights"
+    },
+    "lever:clevertap": {
+      "company": "CleverTap",
+      "company_id": "24621fc49f04abacaa68",
+      "board": {
+        "kind": "lever",
+        "slug": "clevertap",
+        "url": "https://jobs.lever.co/clevertap",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/clevertap?mode=json&limit=100&skip=0"
+    },
+    "lever:hevodata": {
+      "company": "Hevo Data",
+      "company_id": "edfce79b6f36fca63a48",
+      "board": {
+        "kind": "lever",
+        "slug": "hevodata",
+        "evidence_url": "https://hevodata.com/careers/",
+        "url": "https://jobs.lever.co/hevodata"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 42,
+      "matching_roles": 1
+    },
+    "greenhouse:sigmoid": {
+      "company": "Sigmoid Analytics",
+      "company_id": "95853edee546e6d30464",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "sigmoid",
+        "evidence_url": "https://www.sigmoid.com/careers/current-openings/",
+        "url": "https://job-boards.greenhouse.io/sigmoid"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 44,
+      "matching_roles": 1
+    },
+    "ashby:wispr-flow": {
+      "company": "Wispr Flow",
+      "company_id": "4e3c4ab81d1eec416ce3",
+      "board": {
+        "kind": "ashby",
+        "slug": "wispr-flow",
+        "evidence_url": "https://wisprflow.ai/careers",
+        "url": "https://jobs.ashbyhq.com/wispr-flow"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 30,
+      "matching_roles": 0
+    },
+    "greenhouse:netradyne": {
+      "company": "Netradyne",
+      "company_id": "8956b5c74ea66c2a49ee",
+      "board": {
+        "kind": "greenhouse",
+        "slug": "netradyne",
+        "url": "https://boards.greenhouse.io/netradyne",
+        "evidence_url": "https://raw.githubusercontent.com/elliottdehn/open-jobs/main/backend/src/boards.json",
+        "registry_lead": true,
+        "registry_license": "CC0-1.0"
+      },
+      "checked_at": "2026-12-01T16:11:37.283130+00:00",
+      "last_success": "2026-12-01T16:11:37.283130+00:00",
+      "total_roles": 37,
+      "matching_roles": 0
+    }
+  }
+}

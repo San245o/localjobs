@@ -124,9 +124,10 @@ def board_leads(companies, registry):
     return additions
 
 
-def collect(fetch, companies, now, settings):
+def collect(fetch, companies, now, settings, board_reader=None, watch_state=None):
     report = {"checked_at": now, "sources": [], "errors": []}
     jobs = []
+    body = ''
     try:
         summary, _ = fetch(SUMMARY_URL, as_json=True)
         if not fresh_timestamp(summary.get("generatedAt"), now, settings.get("shared_feed_max_age_hours", 72)):
@@ -147,4 +148,20 @@ def collect(fetch, companies, now, settings):
                                   "note": "Historical registry; each candidate board is checked live. No frozen jobs imported."})
     except Exception as e:
         report["errors"].append({"source": "open-jobs board registry", "error": str(e)[:200]})
+    if board_reader:
+        from .board_watch import collect as watch
+        descriptors = []
+        try:
+            descriptors, _ = fetch('https://raw.githubusercontent.com/ConorsCode/open-jobs-data/main/companies.json', as_json=True)
+            if not isinstance(descriptors,list):
+                raise ValueError('Invalid shared company registry')
+        except Exception as e:
+            report['errors'].append({'source':'Board-watch registry','error':str(e)[:180]})
+            descriptors=[]
+        found,complete,state,watch_report=watch(board_reader,companies,body,descriptors,now,watch_state,
+                                              settings.get('board_watch_budget',100))
+        jobs.extend(found)
+        report['sources'].append(watch_report)
+        report['_watch_state']=state
+        report['_watch_complete']=list(complete)
     return jobs, report

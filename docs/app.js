@@ -14,6 +14,7 @@ const date = value => {if(!value || !Number.isFinite(Date.parse(value))) return 
 const age = value => value ? (Date.now()-Date.parse(value))/86400000 : Infinity;
 const recentPosting = j => Number.isFinite(Date.parse(j.posted_at)) && age(j.posted_at)>=0 && age(j.posted_at)<=7;
 const fresh = j => recentPosting(j) && dayOf(j.posted_at) === today();
+const foundToday = j => dayOf(j.first_seen) === today();
 const stale = j => j.verification==='community snapshot' ? age(j.upstream_source?.observed_at)>3 : age(j.last_seen)>7;
 const available = j => j.status === 'open' && !stale(j);
 const validEmail = s => /^[A-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i.test(s);
@@ -39,12 +40,13 @@ function contactRows(){return companies.filter(c=>!c.excluded).flatMap(c=>(c.ema
 function counts(){
   const newCount=jobs.filter(j=>fresh(j)&&available(j)).length;
   const appliedCount=Object.values(progress).filter(p=>p.applied).length;
-  $('#stat-open').textContent=jobs.filter(j=>available(j)&&recentPosting(j)).length;
+  $('#stat-open').textContent=jobs.filter(j=>available(j)&&foundToday(j)).length;
   $('#stat-new').textContent=newCount;
   $('#stat-emails').textContent=new Set(contactRows().map(e=>e.address)).size;
   $('#stat-applied').textContent=appliedCount;
   $('#nav-all').textContent=jobs.length;
   $('#nav-new').textContent=newCount;
+  $('#nav-found').textContent=jobs.filter(j=>available(j)&&foundToday(j)).length;
   $('#nav-saved').textContent=Object.values(progress).filter(p=>p.saved).length;
   $('#nav-applied').textContent=appliedCount;
   $('#nav-oss').textContent=new Set((oss.repositories||[]).map(r=>r.organization.toLowerCase())).size;
@@ -54,10 +56,11 @@ function filteredJobs(){
   return jobs.filter(j=>{
     const p=progress[j.id]||{};
     if(view==='new'&&!fresh(j))return false;
+    if(view==='found'&&!foundToday(j))return false;
     if(view==='saved'&&!p.saved)return false;
     if(view==='applied'&&!p.applied)return false;
     if(filters.has('open')&&!filters.has('archive')&&!['applied','saved'].includes(view)&&!available(j))return false;
-    if(filters.has('recent')&&!['applied','saved'].includes(view)&&!recentPosting(j))return false;
+    if(filters.has('recent')&&!['applied','saved','found'].includes(view)&&!recentPosting(j))return false;
     if(filters.has('week')&&age(j.first_seen)>7)return false;
     if(filters.has('email')&&!(j.emails||[]).length)return false;
     if(filters.has('tech')&&!/engineer|developer|software|data|machine learning|ai\b|qa\b|design|product|security|devops|research/i.test(j.title))return false;
@@ -70,6 +73,8 @@ function jobCard(j,index){
   const p=progress[j.id]||{}, palette=colors[j.company.charCodeAt(0)%colors.length];
   const tags=[`<span class="tag">${esc(j.level)}</span>`];
   if(j.upstream_source)tags.push(`<span class="tag review">${j.verification==='community snapshot'?'Community feed · check requirements':j.verification==='community board lead'?'Registry board · check employer':'Community discovery'}</span>`);
+  if(!j.posted_at)tags.push('<span class="tag review">Posting date unknown</span>');
+  else if(age(j.posted_at)>7)tags.push('<span class="tag">Posted over 7 days ago</span>');
   if(j.emails?.length) tags.push('<span class="tag email">＠ Hiring email</span>');
   if(j.review_required)tags.push('<span class="tag review">Confirm on career page</span>');
   if(j.status==='closed')tags.push(`<span class="tag closed">${j.exclusion_reason?'Source excluded':'Archived'}</span>`);
@@ -113,7 +118,7 @@ function renderOSS(){
 
 function render(){
   counts();
-  const titles={all:['Find your next opportunity','Defaults to employer-posted in the last 7 days. Turn off that filter to browse older or undated roles.'],new:['Posted by employers today','Employer posting date is today in India time. Discovery date is shown separately.'],saved:['Worth a closer look','Your shortlist, ready when you are.'],applied:['Every application is a step forward','Your application history, including archived opportunities.'],contacts:['A more direct connection','Company-published hiring contacts. Check evidence and follow the employer’s instructions.'],oss:['Build in the open','Discover active engineering organizations, licensed repositories and unassigned contribution leads.'],sources:['Know where it comes from','Discovery coverage, successful checks, and sources that need attention.']};
+  const titles={found:['First discovered today','New to this tracker today. Employer posting dates may be earlier or unknown; check each date label.'],all:['Find your next opportunity','Defaults to employer-posted in the last 7 days. Turn off that filter to browse older or undated roles.'],new:['Posted by employers today','Employer posting date is today in India time. Discovery date is shown separately.'],saved:['Worth a closer look','Your shortlist, ready when you are.'],applied:['Every application is a step forward','Your application history, including archived opportunities.'],contacts:['A more direct connection','Company-published hiring contacts. Check evidence and follow the employer’s instructions.'],oss:['Build in the open','Discover active engineering organizations, licensed repositories and unassigned contribution leads.'],sources:['Know where it comes from','Discovery coverage, successful checks, and sources that need attention.']};
   $('#view-title').textContent=titles[view][0];$('#view-subtitle').textContent=titles[view][1];$('#breadcrumb-view').textContent=view==='all'?'Opportunities':view[0].toUpperCase()+view.slice(1);
   $$('.nav-item').forEach(b=>{b.classList.toggle('active',b.dataset.view===view);b.setAttribute('aria-current',b.dataset.view===view?'page':'false');});
   $$('.chip').forEach(b=>{b.classList.toggle('active',filters.has(b.dataset.filter));b.setAttribute('aria-pressed',filters.has(b.dataset.filter));});
@@ -132,12 +137,14 @@ function render(){
     $('#list').innerHTML=`<div class="health-summary"><strong>Scheduled for 8:17 AM, 2:17 PM and 8:17 PM IST.</strong> GitHub may delay a scheduled run.<br>Latest attempt: ${date(health.generated_at)} · ${health.companies_reached||0}/${health.companies_attempted||0} companies reached · ${health.new_jobs||0} newly discovered roles.<br>Discovery: curated company sites + YC community directory${health.discovery?.peakxv?' + Peak XV portfolio':''}${health.discovery?.brave?' + Brave search':''}. <a href="https://github.com/San245o/localjobs/actions" target="_blank" rel="noopener noreferrer">View Actions runs ↗</a>${(health.errors||[]).map(e=>`<p>${esc(e.source)}: ${esc(e.error)}</p>`).join('')}</div>`+rows.map(c=>`<div class="health-row"><div><strong><a ${external(c.website)}>${esc(c.name)}</a></strong><small>${esc(c.discovery_source)} · Last success ${date(c.last_success)}</small></div><span class="health-status ${esc(c.crawl_status||'failed')}">${esc(c.crawl_status||'queued')}</span><div class="health-errors">${c.pages_checked||0} pages · ${(c.boards||[]).length} supported boards · ${(c.emails||[]).length} contacts${(c.errors||[]).slice(0,2).map(e=>`<div>${esc(e.error)}</div>`).join('')}</div></div>`).join('');
     if(health.shared_sources){
       const shared=health.shared_sources;
+      const watch=shared.sources?.find(s=>s.name==='Live Bengaluru hiring-board watch');
+      if(watch)$('#list').insertAdjacentHTML('afterbegin',`<div class="health-summary"><strong>Hiring boards: every 3 hours.</strong> GitHub may delay runs.<br>Last board refresh: ${date(shared.checked_at)} · ${Number(watch.boards_reached)||0}/${Number(watch.boards_checked)||0} boards reached · ${Number(watch.targets)||0} targets watched.<br>Found in this sweep: ${Number(shared.new_jobs)||0} previously unseen roles. Publication dates are shown separately.${(watch.failures||[]).length?'<br>'+Number(watch.failures.length)+' boards failed; their prior listings were retained.':''}</div>`);
       $('#list').insertAdjacentHTML('afterbegin','<div class="health-summary"><strong>Shared open-data sources</strong><br>'+(shared.sources||[]).map(s=>'<a '+external(s.url)+'>'+esc(s.name)+'</a> · '+esc(s.license)+' · '+esc(s.status)+(s.snapshot_at?' · Snapshot '+date(s.snapshot_at):'')+(s.accepted!==undefined?' · '+Number(s.accepted)+' matching roles':'')+(s.new_board_leads!==undefined?' · '+Number(s.new_board_leads)+' new board leads':'')+(s.note?'<br>'+esc(s.note):'')).join('<br>')+'</div>');
     }
     filtered=rows;
   }else{
     filtered=filteredJobs();$('#result-count').textContent=`${filtered.length} opportunities`;
-    $('#list').innerHTML=filtered.length?filtered.slice(0,limit).map(jobCard).join(''):`<div class="empty"><strong>${view==='new'?'No employer-dated openings posted today yet.':view==='applied'?'Your first step starts here.':'No matches just yet.'}</strong>${view==='applied'?'Tick “Applied” on a role to track it here.':'Try fewer filters or return after the next refresh.'}</div>`;
+    $('#list').innerHTML=filtered.length?filtered.slice(0,limit).map(jobCard).join(''):`<div class="empty"><strong>${view==='new'?'No employer-dated openings posted today yet.':view==='applied'?'Your first step starts here.':'No matches just yet.'}</strong>${view==='applied'?'Tick “Applied” on a role to track it here.':'No roles match these filters. Older and undated roles may still be available.'}<p><button class="button secondary" id="show-open">Show all open roles</button></p></div>`;
     $('#load-more').hidden=filtered.length<=limit;
   }
 }
@@ -154,7 +161,8 @@ function exportList(){
   download(`localjobs-${view}-${today()}.csv`,'\ufeff'+csv,'text/csv;charset=utf-8');
 }
 document.addEventListener('click',async e=>{
-  const nav=e.target.closest('[data-view]');if(nav){view=nav.dataset.view;limit=30;render();}
+  const nav=e.target.closest('[data-view]');if(nav){view=nav.dataset.view;limit=30;window.history?.replaceState(null,'','#'+view);render();}
+  if(e.target.closest('#reset-filters')||e.target.closest('#show-open')){if(e.target.closest('#show-open')){view='all';window.history?.replaceState(null,'','#all');}filters=new Set(['open']);$('#search').value='';$('#level').value='';if(view==='oss')for(const id of ['#oss-project','#oss-location','#oss-language','#oss-kind'])$(id).value='';limit=30;render();}
   const filter=e.target.closest('[data-filter]');if(filter){const f=filter.dataset.filter;if(filters.has(f))filters.delete(f);else filters.add(f);if(f==='archive'&&filters.has(f))filters.delete('open');if(f==='open'&&filters.has(f))filters.delete('archive');limit=30;render();}
   const save=e.target.closest('[data-save]');if(save){const id=save.dataset.save;updateProgress(id,{saved:!progress[id]?.saved});if($('#detail').open){$('#detail').close();detail(id);}toast(progress[id].saved?'Added to your shortlist.':'Removed from saved roles.');}
   const role=e.target.closest('[data-detail]');if(role)detail(role.dataset.detail);
@@ -172,6 +180,7 @@ $('#about-button').onclick=()=>$('#about').showModal();
 window.addEventListener('storage',e=>{if(e.key===KEY){readProgress();render();}});
 async function init(){
   readProgress();
+  const requested=window.location?.hash?.slice(1);if(['all','found','new','saved','applied','contacts','oss','sources'].includes(requested))view=requested;
   try{
     const paths=['jobs','companies','health'];const responses=await Promise.all(paths.map(async p=>{const r=await fetch(`data/${p}.json`,{cache:'no-cache'});if(!r.ok)throw new Error(p+' data unavailable');return r.json();}));
     jobs=responses[0].jobs||[];companies=responses[1].companies||[];health=responses[2];
