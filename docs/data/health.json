@@ -23,7 +23,7 @@
   },
   "new_company_attempts": 142,
   "shared_sources": {
-    "checked_at": "2026-12-01T16:11:37.283130+00:00",
+    "checked_at": "2026-12-01T16:16:25.653972+00:00",
     "sources": [
       {
         "name": "ConorsCode/open-jobs-data",
@@ -59,12 +59,12 @@
             "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/clarisights"
           },
           {
-            "board": "ashby:jupiter",
-            "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/jupiter"
-          },
-          {
             "board": "ashby:cursor",
             "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor"
+          },
+          {
+            "board": "ashby:jupiter",
+            "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/jupiter"
           },
           {
             "board": "ashby:volopay",
@@ -103,7 +103,7 @@
       }
     ],
     "errors": [],
-    "new_jobs": 4,
+    "new_jobs": 0,
     "reopened_jobs": 0
   },
   "companies_with_contacts": 117,
@@ -165,9 +165,9 @@
       "boards": 0
     }
   },
-  "job_refresh_at": "2026-12-01T16:11:37.283130+00:00",
+  "job_refresh_at": "2026-12-01T16:16:25.653972+00:00",
   "fast_watch": {
-    "checked_at": "2026-12-01T16:11:37.283130+00:00",
+    "checked_at": "2026-12-01T16:16:25.653972+00:00",
     "sources": [
       {
         "name": "ConorsCode/open-jobs-data",
@@ -203,12 +203,12 @@
             "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/clarisights"
           },
           {
-            "board": "ashby:jupiter",
-            "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/jupiter"
-          },
-          {
             "board": "ashby:cursor",
             "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor"
+          },
+          {
+            "board": "ashby:jupiter",
+            "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/jupiter"
           },
           {
             "board": "ashby:volopay",
@@ -247,7 +247,7 @@
       }
     ],
     "errors": [],
-    "new_jobs": 4,
+    "new_jobs": 0,
     "reopened_jobs": 0
   }
 }
