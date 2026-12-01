@@ -25,6 +25,8 @@ postings, which are explicitly labelled. The default jobs view still requires
 an employer date within seven days. Clear filters or Show all open roles exposes
 older/undated listings without presenting them as recently posted. Sidebar views
 can be bookmarked with hashes, for example `#found`, `#new`, or `#oss`.
+An open dashboard reloads its data every 15 minutes and when the tab becomes
+visible, retaining its current view and saved application progress.
 
 ## Startup contribution radar
 

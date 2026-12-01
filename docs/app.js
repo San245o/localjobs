@@ -187,9 +187,12 @@ async function init(){
     try{const r=await fetch('data/oss.json',{cache:'no-cache'});if(r.ok)oss=await r.json();}catch{}
     $('#oss-language').innerHTML='<option value="">All languages</option>'+[...new Set((oss.repositories||[]).map(r=>r.language).filter(Boolean))].sort().map(s=>'<option value="'+esc(s)+'">'+esc(s)+'</option>').join('');
     $('#updated').textContent='Last refresh '+date(responses[0].generated_at);
+    $('#stale-warning').hidden=true;
     if(age(responses[0].generated_at)>2){$('#stale-warning').hidden=false;$('#stale-warning').textContent='The job data is more than two days old. Check Sources & health or the GitHub Actions run.';}
     if(!storageOK){$('#stale-warning').hidden=false;$('#stale-warning').textContent='Browser storage is unavailable or your saved data could not be read. Export progress before leaving.';}
     render();
   }catch(err){$('#list').innerHTML='<div class="empty"><strong>Couldn’t load the radar.</strong>Refresh the page. If this is a local copy, serve the docs folder with an HTTP server.</div>';$('#updated').textContent='Data unavailable';$('#result-count').textContent='';console.error(err);}
 }
+if(typeof window.setInterval==='function')window.setInterval(init,15*60*1000);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')init();});
 init();
