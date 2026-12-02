@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-01T16:16:25.653972+00:00",
+  "checked_at": "2026-12-02T06:09:08.780175+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
       "url": "https://github.com/ConorsCode/open-jobs-data",
       "license": "MIT",
       "status": "ok",
-      "snapshot_at": "2026-11-30T17:57:25.606Z",
-      "rows_scanned": 34892,
-      "accepted": 16,
+      "snapshot_at": "2026-12-02T00:49:21.259Z",
+      "rows_scanned": 33556,
+      "accepted": 12,
       "stale_local_rows": 0,
       "malformed_local_rows": 0
     },
@@ -25,9 +25,9 @@
       "url": "https://github.com/ConorsCode/open-jobs-data",
       "license": "MIT registry; live employer postings",
       "status": "ok",
-      "targets": 101,
+      "targets": 102,
       "boards_checked": 100,
-      "boards_reached": 89,
+      "boards_reached": 90,
       "accepted": 37,
       "failures": [
         {
@@ -59,26 +59,20 @@
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true"
         },
         {
-          "board": "lever:atlan",
-          "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/atlan?mode=json&limit=100&skip=0"
-        },
-        {
           "board": "lever:clevertap",
           "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/clevertap?mode=json&limit=100&skip=0"
         },
         {
-          "board": "workable:j",
-          "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j?details=true"
+          "board": "lever:atlan",
+          "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/atlan?mode=json&limit=100&skip=0"
         },
         {
-          "board": "lever:veeva",
-          "error": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)"
+          "board": "workable:j",
+          "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j?details=true"
         }
       ],
       "note": "Direct board refresh, independent of the slower company website schedule. A new discovery can have an older posting date."
     }
   ],
-  "errors": [],
-  "new_jobs": 0,
-  "reopened_jobs": 0
+  "errors": []
 }

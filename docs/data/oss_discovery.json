@@ -1,10 +1,5 @@
 {
   "pending": [
-    "chaturyatech",
-    "redanttechnology",
-    "Digi9-Reach-Info-Systems-Pvt-LTD",
-    "OpenGittr",
-    "sand-hut",
     "gattyworks",
     "bryantapps",
     "spurringventures",
@@ -119,7 +114,13 @@
     "novalabs-in": "2026-12-01T05:09:34.261356+00:00",
     "t25apps": "2026-12-01T05:09:34.261356+00:00",
     "tunnelapi": "2026-12-01T05:09:34.261356+00:00",
-    "supersek-labs": "2026-12-01T05:09:34.261356+00:00"
+    "supersek-labs": "2026-12-01T05:09:34.261356+00:00",
+    "vobiz-ai": "2026-12-02T06:15:05.633420+00:00",
+    "chaturyatech": "2026-12-02T06:15:05.633420+00:00",
+    "redanttechnology": "2026-12-02T06:15:05.633420+00:00",
+    "digi9-reach-info-systems-pvt-ltd": "2026-12-02T06:15:05.633420+00:00",
+    "opengittr": "2026-12-02T06:15:05.633420+00:00",
+    "sand-hut": "2026-12-02T06:15:05.633420+00:00"
   },
   "finished": {},
   "query_index": 1,
@@ -191,14 +192,14 @@
     "razorpay": {
       "login": "razorpay",
       "evidence_url": "https://razorpay.com/careers/",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-02T06:09:08.780175+00:00",
       "company": "Razorpay",
       "website": "https://razorpay.com"
     },
     "sarvamai": {
       "login": "sarvamai",
       "evidence_url": "https://www.sarvam.ai/careers/jobs/12fddb90-b98a-44bd-b9a0-76d679391618",
-      "last_seen": "2026-12-01T05:06:08.287114+00:00",
+      "last_seen": "2026-12-02T06:09:08.780175+00:00",
       "company": "Sarvam AI",
       "website": "https://www.sarvam.ai"
     },
@@ -219,7 +220,7 @@
     "composiohq": {
       "login": "composiohq",
       "evidence_url": "https://composio.dev/toolkits/job_search/framework/atomic-agent",
-      "last_seen": "2026-11-30T12:20:48.979482+00:00",
+      "last_seen": "2026-12-02T06:09:08.780175+00:00",
       "company": "Composio",
       "website": "https://composio.dev"
     },
@@ -229,6 +230,13 @@
       "last_seen": "2026-12-01T05:06:08.287114+00:00",
       "company": "TECHNOBYTE INFO SERVICES PRIVATE LIMITED",
       "website": "https://www.technobyte.in"
+    },
+    "vobiz-ai": {
+      "login": "vobiz-ai",
+      "evidence_url": "https://www.vobiz.ai/docs/blogs/what-is-contact-center-software",
+      "last_seen": "2026-12-02T06:09:08.780175+00:00",
+      "company": "Vobiz",
+      "website": "https://www.vobiz.ai"
     }
   }
 }
