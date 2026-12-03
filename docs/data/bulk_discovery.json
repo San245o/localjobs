@@ -8,8 +8,8 @@
       "new_companies": 0
     },
     "directories": {
-      "candidates": 6,
-      "new_companies": 6
+      "candidates": 5,
+      "new_companies": 5
     }
   },
   "directories": {
@@ -279,11 +279,26 @@
           "checked_at": "2026-12-02T06:09:26.070054+00:00",
           "matched": true
         },
-        "https://kalaari.com/portfolio/triple-tap": {},
-        "https://kalaari.com/portfolio/werize": {},
-        "https://kalaari.com/portfolio/yourstory": {},
-        "https://kalaari.com/portfolio/zluri": {},
-        "https://kalaari.com/portfolio/zocket": {}
+        "https://kalaari.com/portfolio/triple-tap": {
+          "checked_at": "2026-12-03T10:40:46.204911+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/werize": {
+          "checked_at": "2026-12-03T10:40:46.204911+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/yourstory": {
+          "checked_at": "2026-12-03T10:40:46.204911+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/zluri": {
+          "checked_at": "2026-12-03T10:40:46.204911+00:00",
+          "matched": true
+        },
+        "https://kalaari.com/portfolio/zocket": {
+          "checked_at": "2026-12-03T10:40:46.204911+00:00",
+          "matched": true
+        }
       },
       "index_checked": "2026-11-28T16:43:17.004285+00:00"
     },
@@ -553,12 +568,30 @@
           "checked_at": "2026-12-02T06:09:26.070054+00:00",
           "matched": false
         },
-        "https://www.elevationcapital.com/portfolio/polymerize": {},
-        "https://www.elevationcapital.com/portfolio/presolv360": {},
-        "https://www.elevationcapital.com/portfolio/profit-co": {},
-        "https://www.elevationcapital.com/portfolio/rigi": {},
-        "https://www.elevationcapital.com/portfolio/rupeek": {},
-        "https://www.elevationcapital.com/portfolio/sahi": {},
+        "https://www.elevationcapital.com/portfolio/polymerize": {
+          "checked_at": "2026-12-03T10:40:46.204911+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/presolv360": {
+          "checked_at": "2026-12-03T10:40:46.204911+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/profit-co": {
+          "checked_at": "2026-12-03T10:40:46.204911+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/rigi": {
+          "checked_at": "2026-12-03T10:40:46.204911+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/rupeek": {
+          "checked_at": "2026-12-03T10:40:46.204911+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/sahi": {
+          "checked_at": "2026-12-03T10:40:46.204911+00:00",
+          "matched": false
+        },
         "https://www.elevationcapital.com/portfolio/sarvagram": {},
         "https://www.elevationcapital.com/portfolio/scapia": {},
         "https://www.elevationcapital.com/portfolio/schmooze": {},
