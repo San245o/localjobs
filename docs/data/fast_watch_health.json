@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-02T15:09:03.277134+00:00",
+  "checked_at": "2026-12-03T17:19:37.195201+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
       "url": "https://github.com/ConorsCode/open-jobs-data",
       "license": "MIT",
       "status": "ok",
-      "snapshot_at": "2026-12-02T00:49:21.259Z",
-      "rows_scanned": 33556,
-      "accepted": 12,
+      "snapshot_at": "2026-12-03T05:58:44.809Z",
+      "rows_scanned": 33595,
+      "accepted": 13,
       "stale_local_rows": 0,
       "malformed_local_rows": 0
     },
@@ -27,8 +27,8 @@
       "status": "ok",
       "targets": 102,
       "boards_checked": 100,
-      "boards_reached": 90,
-      "accepted": 35,
+      "boards_reached": 89,
+      "accepted": 36,
       "failures": [
         {
           "board": "ashby:clarisights",
@@ -45,6 +45,10 @@
         {
           "board": "ashby:volopay",
           "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/volopay"
+        },
+        {
+          "board": "greenhouse:apolloio",
+          "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/apolloio/jobs?content=true"
         },
         {
           "board": "greenhouse:atomicwork",
@@ -75,6 +79,6 @@
     }
   ],
   "errors": [],
-  "new_jobs": 1,
+  "new_jobs": 0,
   "reopened_jobs": 0
 }
