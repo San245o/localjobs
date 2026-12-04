@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T09:41:32.253334+00:00",
+  "checked_at": "2026-12-04T17:26:29.748759+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
@@ -27,9 +27,13 @@
       "status": "ok",
       "targets": 102,
       "boards_checked": 100,
-      "boards_reached": 90,
-      "accepted": 36,
+      "boards_reached": 88,
+      "accepted": 37,
       "failures": [
+        {
+          "board": "workable:j",
+          "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j?details=true"
+        },
         {
           "board": "ashby:clarisights",
           "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/clarisights"
@@ -47,6 +51,10 @@
           "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/volopay"
         },
         {
+          "board": "greenhouse:abnormalsecurity",
+          "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true"
+        },
+        {
           "board": "greenhouse:apolloio",
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/apolloio/jobs?content=true"
         },
@@ -55,12 +63,12 @@
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/atomicwork/jobs?content=true"
         },
         {
-          "board": "greenhouse:phonepe",
-          "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/phonepe/jobs?content=true"
-        },
-        {
           "board": "greenhouse:postman",
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true"
+        },
+        {
+          "board": "greenhouse:phonepe",
+          "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/phonepe/jobs?content=true"
         },
         {
           "board": "lever:atlan",
@@ -74,7 +82,5 @@
       "note": "Direct board refresh, independent of the slower company website schedule. A new discovery can have an older posting date."
     }
   ],
-  "errors": [],
-  "new_jobs": 0,
-  "reopened_jobs": 0
+  "errors": []
 }
