@@ -8,8 +8,8 @@
       "new_companies": 0
     },
     "directories": {
-      "candidates": 5,
-      "new_companies": 5
+      "candidates": 0,
+      "new_companies": 0
     }
   },
   "directories": {
@@ -592,12 +592,30 @@
           "checked_at": "2026-12-03T10:40:46.204911+00:00",
           "matched": false
         },
-        "https://www.elevationcapital.com/portfolio/sarvagram": {},
-        "https://www.elevationcapital.com/portfolio/scapia": {},
-        "https://www.elevationcapital.com/portfolio/schmooze": {},
-        "https://www.elevationcapital.com/portfolio/seekho": {},
-        "https://www.elevationcapital.com/portfolio/sharechat": {},
-        "https://www.elevationcapital.com/portfolio/shopdeck": {},
+        "https://www.elevationcapital.com/portfolio/sarvagram": {
+          "checked_at": "2026-12-04T08:42:01.261518+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/scapia": {
+          "checked_at": "2026-12-04T08:42:01.261518+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/schmooze": {
+          "checked_at": "2026-12-04T08:42:01.261518+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/seekho": {
+          "checked_at": "2026-12-04T08:42:01.261518+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/sharechat": {
+          "checked_at": "2026-12-04T08:42:01.261518+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/shopdeck": {
+          "checked_at": "2026-12-04T08:42:01.261518+00:00",
+          "matched": false
+        },
         "https://www.elevationcapital.com/portfolio/skydo": {},
         "https://www.elevationcapital.com/portfolio/snabbit": {},
         "https://www.elevationcapital.com/portfolio/solarsquare": {},
