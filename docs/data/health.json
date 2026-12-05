@@ -23,7 +23,7 @@
   },
   "new_company_attempts": 0,
   "shared_sources": {
-    "checked_at": "2026-12-04T20:52:19.877197+00:00",
+    "checked_at": "2026-12-05T02:55:40.210009+00:00",
     "sources": [
       {
         "name": "ConorsCode/open-jobs-data",
@@ -51,9 +51,13 @@
         "status": "ok",
         "targets": 102,
         "boards_checked": 100,
-        "boards_reached": 89,
+        "boards_reached": 87,
         "accepted": 37,
         "failures": [
+          {
+            "board": "workable:j",
+            "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j?details=true"
+          },
           {
             "board": "ashby:clarisights",
             "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/clarisights"
@@ -97,6 +101,10 @@
           {
             "board": "lever:atlan",
             "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/atlan?mode=json&limit=100&skip=0"
+          },
+          {
+            "board": "lever:veeva",
+            "error": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)"
           }
         ],
         "note": "Direct board refresh, independent of the slower company website schedule. A new discovery can have an older posting date."
@@ -170,9 +178,9 @@
       "boards": 0
     }
   },
-  "job_refresh_at": "2026-12-04T20:52:19.877197+00:00",
+  "job_refresh_at": "2026-12-05T02:55:40.210009+00:00",
   "fast_watch": {
-    "checked_at": "2026-12-04T20:52:19.877197+00:00",
+    "checked_at": "2026-12-05T02:55:40.210009+00:00",
     "sources": [
       {
         "name": "ConorsCode/open-jobs-data",
@@ -200,9 +208,13 @@
         "status": "ok",
         "targets": 102,
         "boards_checked": 100,
-        "boards_reached": 89,
+        "boards_reached": 87,
         "accepted": 37,
         "failures": [
+          {
+            "board": "workable:j",
+            "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j?details=true"
+          },
           {
             "board": "ashby:clarisights",
             "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/clarisights"
@@ -246,6 +258,10 @@
           {
             "board": "lever:atlan",
             "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/atlan?mode=json&limit=100&skip=0"
+          },
+          {
+            "board": "lever:veeva",
+            "error": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)"
           }
         ],
         "note": "Direct board refresh, independent of the slower company website schedule. A new discovery can have an older posting date."
