@@ -1,11 +1,12 @@
 {
   "dataset": {
-    "offset": 2500
+    "offset": 2928,
+    "complete_at": "2026-12-05T22:00:54.960601+00:00"
   },
   "latest": {
     "dataset": {
-      "candidates": 0,
-      "new_companies": 0
+      "candidates": 289,
+      "new_companies": 285
     },
     "directories": {
       "candidates": 0,
@@ -300,7 +301,7 @@
           "matched": true
         }
       },
-      "index_checked": "2026-11-28T16:43:17.004285+00:00"
+      "index_checked": "2026-12-05T22:00:57.231848+00:00"
     },
     "Elevation Capital": {
       "profiles": {
@@ -664,12 +665,30 @@
           "checked_at": "2026-12-05T11:11:59.343421+00:00",
           "matched": false
         },
-        "https://www.elevationcapital.com/portfolio/tanx": {},
-        "https://www.elevationcapital.com/portfolio/toppr": {},
-        "https://www.elevationcapital.com/portfolio/tracxn": {},
-        "https://www.elevationcapital.com/portfolio/treebo": {},
-        "https://www.elevationcapital.com/portfolio/turnip": {},
-        "https://www.elevationcapital.com/portfolio/unacademy": {},
+        "https://www.elevationcapital.com/portfolio/tanx": {
+          "checked_at": "2026-12-05T22:00:57.231848+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/toppr": {
+          "checked_at": "2026-12-05T22:00:57.231848+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/tracxn": {
+          "checked_at": "2026-12-05T22:00:57.231848+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/treebo": {
+          "checked_at": "2026-12-05T22:00:57.231848+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/turnip": {
+          "checked_at": "2026-12-05T22:00:57.231848+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/unacademy": {
+          "checked_at": "2026-12-05T22:00:57.231848+00:00",
+          "matched": false
+        },
         "https://www.elevationcapital.com/portfolio/uni": {},
         "https://www.elevationcapital.com/portfolio/unifyapps": {},
         "https://www.elevationcapital.com/portfolio/urban-company": {},
@@ -688,7 +707,7 @@
         "https://www.elevationcapital.com/portfolio/zomentum": {},
         "https://www.elevationcapital.com/portfolio/zopper": {}
       },
-      "index_checked": "2026-11-28T16:43:17.004285+00:00"
+      "index_checked": "2026-12-05T22:00:57.231848+00:00"
     },
     "Together Fund": {
       "profiles": {
@@ -853,7 +872,7 @@
           "matched": true
         }
       },
-      "index_checked": "2026-11-28T16:43:17.004285+00:00"
+      "index_checked": "2026-12-05T22:00:57.231848+00:00"
     },
     "NSRCEL": {
       "profiles": {}

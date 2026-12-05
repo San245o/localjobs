@@ -1,8 +1,5 @@
 {
   "pending": [
-    "Doc-Analytica",
-    "Nulsoft",
-    "PBRitsolutions",
     "nagu-code",
     "yellowsense",
     "nullpointer-analytics",
@@ -120,7 +117,13 @@
     "isometrikai": "2026-12-05T11:17:23.210393+00:00",
     "aadviklabs": "2026-12-05T11:17:23.210393+00:00",
     "vittsaathi": "2026-12-05T11:17:23.210393+00:00",
-    "higotenda": "2026-12-05T11:17:23.210393+00:00"
+    "higotenda": "2026-12-05T11:17:23.210393+00:00",
+    "reclaimprotocol": "2026-12-05T22:07:33.388058+00:00",
+    "bolna-ai": "2026-12-05T22:07:33.388058+00:00",
+    "qureai": "2026-12-05T22:07:33.388058+00:00",
+    "doc-analytica": "2026-12-05T22:07:33.388058+00:00",
+    "nulsoft": "2026-12-05T22:07:33.388058+00:00",
+    "pbritsolutions": "2026-12-05T22:07:33.388058+00:00"
   },
   "finished": {},
   "query_index": 1,
@@ -192,7 +195,7 @@
     "razorpay": {
       "login": "razorpay",
       "evidence_url": "https://razorpay.com/careers/",
-      "last_seen": "2026-12-04T17:26:29.748759+00:00",
+      "last_seen": "2026-12-05T22:00:52.297443+00:00",
       "company": "Razorpay",
       "website": "https://razorpay.com"
     },
@@ -220,7 +223,7 @@
     "composiohq": {
       "login": "composiohq",
       "evidence_url": "https://composio.dev/contact?cta_placement=toolkit-job_search-hero-demo&subject=Demo+request%3A+Job+Search+integration",
-      "last_seen": "2026-12-04T17:26:29.748759+00:00",
+      "last_seen": "2026-12-05T22:00:52.297443+00:00",
       "company": "Composio",
       "website": "https://composio.dev"
     },
@@ -237,6 +240,27 @@
       "last_seen": "2026-12-05T11:11:41.640110+00:00",
       "company": "Vobiz",
       "website": "https://www.vobiz.ai"
+    },
+    "qureai": {
+      "login": "qureai",
+      "evidence_url": "https://www.qure.ai/us/contact-us",
+      "last_seen": "2026-12-05T22:00:52.297443+00:00",
+      "company": "Qure.ai",
+      "website": "https://www.qure.ai"
+    },
+    "bolna-ai": {
+      "login": "bolna-ai",
+      "evidence_url": "https://www.bolna.ai/docs/agent-templates/recruitment-agent",
+      "last_seen": "2026-12-05T22:00:52.297443+00:00",
+      "company": "Bolna AI",
+      "website": "https://bolna.ai"
+    },
+    "reclaimprotocol": {
+      "login": "reclaimprotocol",
+      "evidence_url": "https://www.reclaimprotocol.org/solutions/hiring?vertical=hiring",
+      "last_seen": "2026-12-05T22:00:52.297443+00:00",
+      "company": "Reclaim Protocol",
+      "website": "https://reclaimprotocol.org"
     }
   }
 }
