@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:56:31.215377+00:00",
+  "generated_at": "2026-12-06T20:32:22.272140+00:00",
   "companies": [
     {
       "id": "c7aa29c0742b2ca42b0d",
@@ -58913,6 +58913,15 @@
       "board_roles": 0,
       "crawl_status": "partial",
       "last_success": "2026-12-05T22:00:52.297443+00:00"
+    },
+    {
+      "id": "91772b9fb56b2f4d6f91",
+      "name": "Stripe",
+      "website": "https://boards.greenhouse.io/stripe",
+      "feed_only": true,
+      "crawl_status": "board only",
+      "discovery_source": "Live board watch · employer website unresolved",
+      "discovery_url": "https://github.com/ConorsCode/open-jobs-data"
     }
   ]
 }
