@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T20:32:22.272140+00:00",
+  "checked_at": "2026-12-06T22:04:17.729547+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
@@ -30,10 +30,6 @@
       "boards_reached": 88,
       "accepted": 38,
       "failures": [
-        {
-          "board": "workable:j",
-          "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j?details=true"
-        },
         {
           "board": "ashby:clarisights",
           "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/clarisights"
@@ -77,12 +73,14 @@
         {
           "board": "lever:clevertap",
           "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/clevertap?mode=json&limit=100&skip=0"
+        },
+        {
+          "board": "lever:veeva",
+          "error": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)"
         }
       ],
       "note": "Direct board refresh, independent of the slower company website schedule. A new discovery can have an older posting date."
     }
   ],
-  "errors": [],
-  "new_jobs": 1,
-  "reopened_jobs": 1
+  "errors": []
 }

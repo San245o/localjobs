@@ -1,9 +1,5 @@
 {
   "pending": [
-    "techprogeny",
-    "Peptle",
-    "NIJA-WORLD",
-    "archivesatncbs",
     "eripcompany",
     "ShadoWxShinigamI",
     "wundrsight",
@@ -124,7 +120,13 @@
     "yellowsense": "2026-12-06T11:00:15.668349+00:00",
     "nullpointer-analytics": "2026-12-06T11:00:15.668349+00:00",
     "scaibu": "2026-12-06T11:00:15.668349+00:00",
-    "goldilockzone": "2026-12-06T11:00:15.668349+00:00"
+    "goldilockzone": "2026-12-06T11:00:15.668349+00:00",
+    "eclatian": "2026-12-06T22:20:42.148320+00:00",
+    "bytebeamio": "2026-12-06T22:20:42.148320+00:00",
+    "techprogeny": "2026-12-06T22:20:42.148320+00:00",
+    "peptle": "2026-12-06T22:20:42.148320+00:00",
+    "nija-world": "2026-12-06T22:20:42.148320+00:00",
+    "archivesatncbs": "2026-12-06T22:20:42.148320+00:00"
   },
   "finished": {},
   "query_index": 1,
@@ -161,7 +163,7 @@
     "tunerlabs": {
       "login": "tunerlabs",
       "evidence_url": "https://www.tunerlabs.com/contact-us",
-      "last_seen": "2026-12-03T10:40:28.617465+00:00",
+      "last_seen": "2026-12-06T22:04:17.729547+00:00",
       "company": "TUNERLABS CONSULTING PRIVATE LIMITED",
       "website": "https://www.tunerlabs.com"
     },
@@ -203,7 +205,7 @@
     "sarvamai": {
       "login": "sarvamai",
       "evidence_url": "https://www.sarvam.ai/careers/jobs/12fddb90-b98a-44bd-b9a0-76d679391618",
-      "last_seen": "2026-12-03T10:40:28.617465+00:00",
+      "last_seen": "2026-12-06T22:04:17.729547+00:00",
       "company": "Sarvam AI",
       "website": "https://www.sarvam.ai"
     },
@@ -269,6 +271,20 @@
       "last_seen": "2026-12-06T10:54:10.950229+00:00",
       "company": "DrDroid",
       "website": "https://drdroid.io/"
+    },
+    "bytebeamio": {
+      "login": "bytebeamio",
+      "evidence_url": "https://www.bytebeam.io",
+      "last_seen": "2026-12-06T22:04:17.729547+00:00",
+      "company": "Bytebeam",
+      "website": "https://www.bytebeam.io"
+    },
+    "eclatian": {
+      "login": "eclatian",
+      "evidence_url": "https://eclatian.com/contact/",
+      "last_seen": "2026-12-06T22:04:17.729547+00:00",
+      "company": "ECLATIAN TECHNOLOGIES PRIVATE LIMITED",
+      "website": "https://eclatian.com"
     }
   }
 }
