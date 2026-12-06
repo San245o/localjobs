@@ -5,8 +5,8 @@
   },
   "latest": {
     "dataset": {
-      "candidates": 289,
-      "new_companies": 285
+      "candidates": 0,
+      "new_companies": 0
     },
     "directories": {
       "candidates": 0,
@@ -689,12 +689,30 @@
           "checked_at": "2026-12-05T22:00:57.231848+00:00",
           "matched": false
         },
-        "https://www.elevationcapital.com/portfolio/uni": {},
-        "https://www.elevationcapital.com/portfolio/unifyapps": {},
-        "https://www.elevationcapital.com/portfolio/urban-company": {},
-        "https://www.elevationcapital.com/portfolio/vegapay": {},
-        "https://www.elevationcapital.com/portfolio/vegrow": {},
-        "https://www.elevationcapital.com/portfolio/virbhumi": {},
+        "https://www.elevationcapital.com/portfolio/uni": {
+          "checked_at": "2026-12-06T10:54:12.469150+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/unifyapps": {
+          "checked_at": "2026-12-06T10:54:12.469150+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/urban-company": {
+          "checked_at": "2026-12-06T10:54:12.469150+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/vegapay": {
+          "checked_at": "2026-12-06T10:54:12.469150+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/vegrow": {
+          "checked_at": "2026-12-06T10:54:12.469150+00:00",
+          "matched": false
+        },
+        "https://www.elevationcapital.com/portfolio/virbhumi": {
+          "checked_at": "2026-12-06T10:54:12.469150+00:00",
+          "matched": false
+        },
         "https://www.elevationcapital.com/portfolio/vridhi-home-finance": {},
         "https://www.elevationcapital.com/portfolio/wakefit": {},
         "https://www.elevationcapital.com/portfolio/wishlink": {},

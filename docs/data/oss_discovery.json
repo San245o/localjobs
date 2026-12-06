@@ -1,10 +1,5 @@
 {
   "pending": [
-    "nagu-code",
-    "yellowsense",
-    "nullpointer-analytics",
-    "Scaibu",
-    "goldilockzone",
     "techprogeny",
     "Peptle",
     "NIJA-WORLD",
@@ -123,7 +118,13 @@
     "qureai": "2026-12-05T22:07:33.388058+00:00",
     "doc-analytica": "2026-12-05T22:07:33.388058+00:00",
     "nulsoft": "2026-12-05T22:07:33.388058+00:00",
-    "pbritsolutions": "2026-12-05T22:07:33.388058+00:00"
+    "pbritsolutions": "2026-12-05T22:07:33.388058+00:00",
+    "drdroidlab": "2026-12-06T11:00:15.668349+00:00",
+    "nagu-code": "2026-12-06T11:00:15.668349+00:00",
+    "yellowsense": "2026-12-06T11:00:15.668349+00:00",
+    "nullpointer-analytics": "2026-12-06T11:00:15.668349+00:00",
+    "scaibu": "2026-12-06T11:00:15.668349+00:00",
+    "goldilockzone": "2026-12-06T11:00:15.668349+00:00"
   },
   "finished": {},
   "query_index": 1,
@@ -261,6 +262,13 @@
       "last_seen": "2026-12-05T22:00:52.297443+00:00",
       "company": "Reclaim Protocol",
       "website": "https://reclaimprotocol.org"
+    },
+    "drdroidlab": {
+      "login": "DrDroidLab",
+      "evidence_url": "https://drdroid.io/contact-us",
+      "last_seen": "2026-12-06T10:54:10.950229+00:00",
+      "company": "DrDroid",
+      "website": "https://drdroid.io/"
     }
   }
 }
