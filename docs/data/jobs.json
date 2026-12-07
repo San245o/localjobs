@@ -1,7 +1,122 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T02:34:10.577657+00:00",
+  "generated_at": "2026-12-07T12:07:57.030913+00:00",
   "jobs": [
+    {
+      "id": "ed5b3b645701b8ebdcba",
+      "company_id": "3a225b012abaac239b8c",
+      "company": "Scopely",
+      "title": "Intern - Game Design (Slot) - Royal Lounge Casino",
+      "location": "IN - Bangalore, India",
+      "level": "Internship",
+      "url": "https://job-boards.greenhouse.io/scopely/jobs/5256167008?gh_jid=5256167008",
+      "source": "greenhouse:scopely",
+      "posted_at": "2026-06-29T00:31:04-04:00",
+      "employment_type": "",
+      "excerpt": "Scopely is looking for a Game Design (Intern) to join our Royal Lounge Casino team in Bangalore on a hybrid basis! At Scopely, we care deeply about what we do and want to inspire play, every day - whether in our work environments alongside our talented colleagues, or through our deep connections with our communities of players. We are a global team of game lovers who are developing, publishing and innovating the mobile games industry, connecting millions of people around the world daily. With 30M+ downloads, Royal Lounge Casino is home to slots, bingo, cards, and more! Team members are distributed across the globe with hubs in Bengaluru, Tel Aviv, Barcelona, among others What You Will Do Contribute to Core Design: Participate in the conceptualization, design, and optimization of new and ex",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "verification": "community board lead",
+      "upstream_source": {
+        "name": "Community board registry",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "note": "Community board association; confirm employer identity."
+      },
+      "first_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "9499e9dc9f70d991ace7",
+      "company_id": "031eb94c239d1519ce9b",
+      "company": "Version 1",
+      "title": "HR Administrator",
+      "location": "{\"city\": \"Bengaluru\", \"region\": \"KA\", \"country\": \"in\", \"remote\": false, \"hybrid\": false, \"latitude\": \"12.9628957\", \"longitude\": \"77.57754\", \"fullLocation\": \"Bengaluru, KA, India\"}",
+      "level": "0–1 year eligible",
+      "url": "https://jobs.smartrecruiters.com/Version1/744000165726579",
+      "source": "smartrecruiters:Version1",
+      "posted_at": "2026-12-07T10:58:18.632Z",
+      "employment_type": "",
+      "excerpt": "Version 1 has celebrated 30 years in business and continues to be trusted by global brands to deliver technology and transformation solutions that drive customer success. Our deep expertise enables our customers to navigate the rapidly evolving technology landscape. We foster strong partnerships with global technology leaders including Anthropic, Microsoft, AWS, Oracle, Red Hat, OutSystems, Snowflake, ensuring that our customers are provided with the highest quality solutions and services. We’re an award-winning employer reflecting how our employees are at the very heart of  what we do: UK & Ireland's premier AWS, Microsoft & Oracle partner 4000+ strong, €450/£400m revenue business 10+ years as a Great Place to Work in Ireland & UK Best Workplace for Women in the UK & Ireland by GPTW Best ",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "verification": "community board lead",
+      "upstream_source": {
+        "name": "Community board registry",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "note": "Community board association; confirm employer identity."
+      },
+      "first_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "3f60713fceda1f2753a3",
+      "company_id": "6e49dc6c84a3494a1074",
+      "company": "Subscribe to Kalaari’s Newsletters",
+      "title": "Software Engineering Intern",
+      "location": "Bengaluru",
+      "level": "Internship",
+      "url": "https://articulussurgicalcareer.fillout.com/t/pe7qP4zNeMus",
+      "source": "website",
+      "posted_at": null,
+      "employment_type": "",
+      "excerpt": "Go back Robotics & Software Systems Software Engineering Intern Location Bengaluru, India Role type Full time Date of posting Nov 30, 2026 Apply here Job description We are seeking a motivated Software Engineering Intern to assist the software engineering team in developing, testing, debugging, and integrating software modules for a robotic surgical system. The role primarily focuses on the development and maintenance of the main software, with opportunities to work on embedded software, system integration, real-time operations, and software validation in a medical robotics environment. What You'll Work On Assist in the development, maintenance, and optimization of the main software for the robotic surgical system. Develop, debug, and maintain software modules using C/C++. Perform unit tes",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "first_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "06d1ffe0e2514524bb8b",
+      "company_id": "6e49dc6c84a3494a1074",
+      "company": "Subscribe to Kalaari’s Newsletters",
+      "title": "Mechanical Engineering Intern",
+      "location": "Bengaluru",
+      "level": "Internship",
+      "url": "https://articulussurgicalcareer.fillout.com/t/cBiaUVkLBDus",
+      "source": "website",
+      "posted_at": null,
+      "employment_type": "",
+      "excerpt": "Go back Product Engineering R&D Mechanical Engineering Intern Location Bengaluru, India Role type Full time Date of posting Nov 30, 2026 Apply here Job description We are looking for a motivated Mechanical Engineering Intern to support the design and development of precision mechanical components for advanced surgical robotic platforms. The role involves CAD modeling, engineering documentation, prototype support, and cross-functional collaboration, offering hands-on exposure to real-world product development. What You'll Work On Create and modify 3D models, assemblies, and detailed engineering drawings as per design requirements. Assist in design and development of mechanical components for surgical robotic systems. Participate in design reviews, documentation, and version control of engin",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "first_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
+      "missing_checks": 0
+    },
+    {
+      "id": "0622a25df41817548e7c",
+      "company_id": "95853edee546e6d30464",
+      "company": "Sigmoid Analytics",
+      "title": "Talent Acquisition Intern",
+      "location": "Bangalore, Karnataka, India",
+      "level": "Internship",
+      "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8974090002",
+      "source": "greenhouse:sigmoid",
+      "posted_at": "2026-12-07T07:04:38-05:00",
+      "employment_type": "",
+      "excerpt": "Talent Acquisition (TA) Trainee – Job Description About Sigmoid Sigmoid enables business transformation using data and analytics, leveraging real-time decisions through insights, by building modern data architectures using cloud and open source. Some of the world’s largest Fortune 1000 data producers engage with Sigmoid to solve complex business problems. Sigmoid brings deep expertise in data engineering, predictive analytics, AI/ML, and DataOps. About the Role We are seeking an enthusiastic and proactive Talent Acquisition (TA) Trainee to join our team. As a TA Trainee, you will play a vital role in supporting the end-to-end recruitment process. This is an excellent opportunity to kickstart your career in HR and talent acquisition, with structured training and hands-on experience. Upon su",
+      "emails": [],
+      "status": "open",
+      "review_required": false,
+      "verification": "company source",
+      "first_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
+      "missing_checks": 0
+    },
     {
       "id": "b7fea5884bc9f1020d28",
       "company_id": "7ab45caec47e0d50c626",
@@ -45,8 +160,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-06T20:32:22.272140+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -187,7 +302,7 @@
           "source_url": "https://algoshack.com/contact-us",
           "evidence": "Recruitment Open roles, applications and campus hiring across both offices. recruitment@algoshack.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-12-05T22:00:52.297443+00:00"
         },
         {
@@ -195,14 +310,14 @@
           "source_url": "https://algoshack.com/contact-us",
           "evidence": "People & HR Current employees, contractors, benefits and policy questions. hr@algoshack.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-12-05T22:00:52.297443+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -223,7 +338,7 @@
           "source_url": "https://algoshack.com/contact-us",
           "evidence": "Recruitment Open roles, applications and campus hiring across both offices. recruitment@algoshack.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-12-05T22:00:52.297443+00:00"
         },
         {
@@ -231,14 +346,14 @@
           "source_url": "https://algoshack.com/contact-us",
           "evidence": "People & HR Current employees, contractors, benefits and policy questions. hr@algoshack.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-12-05T22:00:52.297443+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -259,7 +374,7 @@
           "source_url": "https://algoshack.com/contact-us",
           "evidence": "Recruitment Open roles, applications and campus hiring across both offices. recruitment@algoshack.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-12-05T22:00:52.297443+00:00"
         },
         {
@@ -267,14 +382,14 @@
           "source_url": "https://algoshack.com/contact-us",
           "evidence": "People & HR Current employees, contractors, benefits and policy questions. hr@algoshack.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-12-05T22:00:52.297443+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -293,8 +408,8 @@
       "status": "open",
       "review_required": true,
       "first_seen": "2026-12-04T17:26:29.748759+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -320,8 +435,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-04T17:26:29.748759+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -339,8 +454,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-12-04T17:26:29.748759+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -366,8 +481,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-04T08:41:44.214611+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -388,15 +503,15 @@
           "source_url": "https://zethic.com/contact-us/",
           "evidence": "Want to join our growing team? We'd love to meet you careers@zethic.com +91 90369 10024",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T16:06:19.733704+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-12-03T10:40:28.617465+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -417,8 +532,8 @@
       "verification": "company source",
       "first_seen": "2026-12-03T10:40:28.617465+00:00",
       "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
-      "missing_checks": 0
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
+      "missing_checks": 1
     },
     {
       "id": "6620433ae672a690f21e",
@@ -443,8 +558,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-02T15:09:03.277134+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -470,8 +585,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-02T06:09:08.780175+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -497,8 +612,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T16:11:37.283130+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -524,8 +639,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T16:11:37.283130+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -552,8 +667,8 @@
       },
       "first_seen": "2026-12-01T16:11:37.283130+00:00",
       "last_seen": "2026-12-02T06:09:08.780175+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
-      "missing_checks": 18,
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
+      "missing_checks": 19,
       "closed_at": "2026-12-03T10:40:28.617465+00:00"
     },
     {
@@ -580,8 +695,8 @@
       },
       "first_seen": "2026-12-01T16:11:37.283130+00:00",
       "last_seen": "2026-12-01T16:16:25.653972+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
-      "missing_checks": 19,
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
+      "missing_checks": 20,
       "closed_at": "2026-12-02T15:09:03.277134+00:00"
     },
     {
@@ -607,8 +722,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -634,8 +749,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -661,8 +776,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -688,8 +803,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -710,8 +825,8 @@
       "verification": "company source",
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
       "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
-      "missing_checks": 0
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
+      "missing_checks": 1
     },
     {
       "id": "645ebf8d55b9f07d4802",
@@ -736,8 +851,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -758,8 +873,8 @@
       "verification": "company source",
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
       "last_seen": "2026-12-02T06:09:08.780175+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
-      "missing_checks": 18,
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
+      "missing_checks": 19,
       "closed_at": "2026-12-03T10:40:28.617465+00:00"
     },
     {
@@ -785,8 +900,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -812,8 +927,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -839,8 +954,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -866,8 +981,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -888,7 +1003,7 @@
           "source_url": "https://hevodata.com/careers/",
           "evidence": "Think you're a good fit but can't find the role you're looking for? Drop us a note on careers@hevodata.com .",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-29T10:59:14.468311+00:00"
         }
       ],
@@ -896,8 +1011,8 @@
       "review_required": false,
       "verification": "company source",
       "first_seen": "2026-11-29T10:59:14.468311+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -916,8 +1031,8 @@
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -938,15 +1053,15 @@
           "source_url": "https://nemmadi.in/careers/",
           "evidence": "Your details & resume are sent securely to hr@nemmadi.in .",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-29T06:13:16.580680+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -965,8 +1080,8 @@
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -987,15 +1102,15 @@
           "source_url": "https://nemmadi.in/careers/",
           "evidence": "Your details & resume are sent securely to hr@nemmadi.in .",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-29T06:13:16.580680+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1014,8 +1129,8 @@
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1036,15 +1151,15 @@
           "source_url": "https://nemmadi.in/careers/",
           "evidence": "Your details & resume are sent securely to hr@nemmadi.in .",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-29T06:13:16.580680+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1065,15 +1180,15 @@
           "source_url": "https://runable.com/careers/product-engineer-payments",
           "evidence": "Role details Department Engineering Location Bangalore Work type On-site Employment Full time Experience Evidence of shipping and owning production products Skills Product engineering TypeScript payment integrations distributed systems Postgres observability Apply for this role",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-29T06:04:50.454363+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-29T06:04:50.454363+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1100,8 +1215,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1159,8 +1274,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1189,8 +1304,8 @@
         "observed_at": "2026-12-06T14:56:54.882Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1248,8 +1363,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1275,8 +1390,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1302,8 +1417,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0,
       "observed_at": "2026-11-30T17:55:27.876Z"
     },
@@ -1325,8 +1440,8 @@
       "verification": "company source",
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
       "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
-      "missing_checks": 0
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
+      "missing_checks": 1
     },
     {
       "id": "9666a2cd50e728e36377",
@@ -1352,8 +1467,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1379,8 +1494,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1407,8 +1522,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1434,8 +1549,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1462,8 +1577,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1490,8 +1605,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1517,8 +1632,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1547,8 +1662,8 @@
         "observed_at": "2026-12-06T14:57:13.266Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0,
       "closed_at": "2026-12-03T10:40:28.617465+00:00",
       "reopened_at": "2026-12-06T20:32:22.272140+00:00"
@@ -1577,8 +1692,8 @@
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
       "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
-      "missing_checks": 23,
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
+      "missing_checks": 24,
       "closed_at": "2026-12-01T15:57:19.233689+00:00"
     },
     {
@@ -1637,8 +1752,8 @@
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
       "last_seen": "2026-12-03T17:19:37.195201+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
-      "missing_checks": 15,
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
+      "missing_checks": 16,
       "closed_at": "2026-12-04T09:41:32.253334+00:00"
     },
     {
@@ -1664,8 +1779,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1692,8 +1807,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1720,8 +1835,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1739,18 +1854,18 @@
       "emails": [
         {
           "address": "careers@twidpay.com",
-          "source_url": "https://twidpay.com/careers-details/junior-data-scientist",
+          "source_url": "https://twidpay.com/careers-details/manager%E2%80%93issuer-success",
           "evidence": "Apply",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-29T05:10:37.493784+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-29T05:10:37.493784+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1769,8 +1884,8 @@
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-29T05:10:37.493784+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1791,15 +1906,15 @@
           "source_url": "https://www.varistor.in/jobs/digital-marketing-intern/",
           "evidence": "Apply Now by sending your resume and a brief cover letter to hr@varistor.in with the subject line: “Application for Digital Marketing Intern – Varistor Technologies”.",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-29T05:05:55.129792+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-29T05:05:55.129792+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1809,7 +1924,7 @@
       "title": "Internship & Career Launchpad",
       "location": "Bengaluru",
       "level": "Internship",
-      "url": "https://qutrix.io/internship-career-launchpad/",
+      "url": "https://www.qutrix.io/internship-career-launchpad/",
       "source": "website",
       "posted_at": null,
       "employment_type": "",
@@ -1818,8 +1933,8 @@
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-29T05:05:55.129792+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1840,15 +1955,15 @@
           "source_url": "https://www.varistor.in/jobs/digital-marketing-intern/",
           "evidence": "Apply Now by sending your resume and a brief cover letter to hr@varistor.in with the subject line: “Application for Digital Marketing Intern – Varistor Technologies”.",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-29T05:05:55.129792+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-29T05:05:55.129792+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1869,14 +1984,14 @@
           "source_url": "https://jobs.ashbyhq.com/composio/2c05146b-f700-4e08-ab32-82289c09fa21",
           "evidence": "Email hiring@composio.dev with your resume and a short note on a product decision you owned that a customer disagreed with.",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-29T05:05:55.129792+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-29T05:05:55.129792+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0,
       "review_required": false,
       "verification": "company source"
@@ -1919,8 +2034,8 @@
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T16:42:48.925821+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -1939,8 +2054,8 @@
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T16:42:48.925821+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2077,14 +2192,14 @@
           "source_url": "https://brixi.ai/careers/founders-office-executive",
           "evidence": "How to apply Send your application to us. Email the following to careers@brixi.ai . Your resume The job title: Founder's Office Executive A brief introduction about yourself Email your application Role details Location Remote / Bengaluru Type Full-time Experience 1–5 years Reports to Founder & CEO",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2105,14 +2220,14 @@
           "source_url": "https://www.valliio.com/careers",
           "evidence": "Don't see the right role? We're always looking for exceptional people. Reach out and tell us what you'd bring to the team. careers@valliio.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-29T21:56:57.659430+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2153,15 +2268,15 @@
           "source_url": "https://zethic.com/contact-us/",
           "evidence": "Want to join our growing team? We'd love to meet you careers@zethic.com +91 90369 10024",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T16:06:19.733704+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2204,14 +2319,14 @@
           "source_url": "https://brixi.ai/careers/founders-office-executive",
           "evidence": "How to apply Send your application to us. Email the following to careers@brixi.ai . Your resume The job title: Founder's Office Executive A brief introduction about yourself Email your application Role details Location Remote / Bengaluru Type Full-time Experience 1–5 years Reports to Founder & CEO",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2232,14 +2347,14 @@
           "source_url": "https://www.valliio.com/careers",
           "evidence": "Don't see the right role? We're always looking for exceptional people. Reach out and tell us what you'd bring to the team. careers@valliio.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-29T21:56:57.659430+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T16:06:19.733704+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2279,8 +2394,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:42:15.655479+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0,
       "review_required": false,
       "verification": "company source"
@@ -2300,8 +2415,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:42:15.655479+00:00",
-      "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0,
       "review_required": false,
       "verification": "company source"
@@ -2324,15 +2439,15 @@
           "source_url": "https://sammelan.co/careers/business-development-executive",
           "evidence": "How to apply Email hello@sammelan.co with Application: Business development executive as the subject. We read every application and reply to each one. Include Your CV or LinkedIn profile A few lines on a deal you closed and how When you could start Apply now",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:36:32.516131+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2353,15 +2468,15 @@
           "source_url": "https://sammelan.co/careers/business-development-executive",
           "evidence": "How to apply Email hello@sammelan.co with Application: Business development executive as the subject. We read every application and reply to each one. Include Your CV or LinkedIn profile A few lines on a deal you closed and how When you could start Apply now",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:36:32.516131+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2382,15 +2497,15 @@
           "source_url": "https://www.greyquill.io/careers/",
           "evidence": "Nothing here that fits? Write to us anyway. Tell us what you have built and what you want to work on next. We keep what you send and come back to you when a role opens. careers@greyquill.io →",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:36:32.516131+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2411,15 +2526,15 @@
           "source_url": "https://polarisk.ai/careers/",
           "evidence": "AI/ML Intern Open 6 months · On-site, Whitefield, Bengaluru · 2 openings Polarisk builds AI for financial crime compliance at banks. Two problems drive the work. Compliance teams spend most of their time reviewing alerts that turn out to be legitimate activity, and improving a risk control takes months of back-and-forth between risk owners, analysts and model teams. What we are building Scenario S",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:36:32.516131+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2440,15 +2555,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2467,8 +2582,8 @@
       "status": "closed",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
       "last_seen": "2026-11-29T21:56:57.659430+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
-      "missing_checks": 23,
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
+      "missing_checks": 24,
       "review_required": false,
       "verification": "company source",
       "closed_at": "2026-12-01T15:57:19.233689+00:00"
@@ -2491,15 +2606,15 @@
           "source_url": "https://zethic.com/contact-us/",
           "evidence": "Want to join our growing team? We'd love to meet you careers@zethic.com +91 90369 10024",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T16:06:19.733704+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2520,14 +2635,14 @@
           "source_url": "https://brixi.ai/careers/founders-office-executive",
           "evidence": "How to apply Send your application to us. Email the following to careers@brixi.ai . Your resume The job title: Founder's Office Executive A brief introduction about yourself Email your application Role details Location Remote / Bengaluru Type Full-time Experience 1–5 years Reports to Founder & CEO",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2567,15 +2682,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2596,15 +2711,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2625,7 +2740,7 @@
           "source_url": "https://phoenixitventures.com/careers",
           "evidence": "Don't See Your Role? Send us your resume anyway — we're always looking for great talent. Write to us at hello@phoenixitventures.com Send Your Resume →",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         },
         {
@@ -2633,15 +2748,15 @@
           "source_url": "https://phoenixitventures.com/internship",
           "evidence": "Email Us internships@phoenixitventures.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2679,8 +2794,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2701,15 +2816,15 @@
           "source_url": "https://zethic.com/contact-us/",
           "evidence": "Want to join our growing team? We'd love to meet you careers@zethic.com +91 90369 10024",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T16:06:19.733704+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2730,14 +2845,14 @@
           "source_url": "https://brixi.ai/careers/founders-office-executive",
           "evidence": "How to apply Send your application to us. Email the following to careers@brixi.ai . Your resume The job title: Founder's Office Executive A brief introduction about yourself Email your application Role details Location Remote / Bengaluru Type Full-time Experience 1–5 years Reports to Founder & CEO",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2816,15 +2931,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2845,15 +2960,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2874,7 +2989,7 @@
           "source_url": "https://phoenixitventures.com/careers",
           "evidence": "Don't See Your Role? Send us your resume anyway — we're always looking for great talent. Write to us at hello@phoenixitventures.com Send Your Resume →",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         },
         {
@@ -2882,15 +2997,15 @@
           "source_url": "https://phoenixitventures.com/internship",
           "evidence": "Email Us internships@phoenixitventures.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2908,8 +3023,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -2952,14 +3067,14 @@
           "source_url": "https://brixi.ai/careers/founders-office-executive",
           "evidence": "How to apply Send your application to us. Email the following to careers@brixi.ai . Your resume The job title: Founder's Office Executive A brief introduction about yourself Email your application Role details Location Remote / Bengaluru Type Full-time Experience 1–5 years Reports to Founder & CEO",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -3019,15 +3134,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -3077,15 +3192,15 @@
           "source_url": "https://tekravio.com/careers",
           "evidence": "Apply directly careers@tekravio.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
       "status": "open",
       "review_required": true,
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -3113,8 +3228,8 @@
       "status": "closed",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
       "last_seen": "2026-12-02T06:09:08.780175+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
-      "missing_checks": 18,
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
+      "missing_checks": 19,
       "review_required": false,
       "verification": "company source",
       "closed_at": "2026-12-03T10:40:28.617465+00:00"
@@ -3137,14 +3252,14 @@
           "source_url": "https://www.valliio.com/careers",
           "evidence": "Don't see the right role? We're always looking for exceptional people. Reach out and tell us what you'd bring to the team. careers@valliio.com",
           "purpose": "applications",
-          "last_verified": "2026-12-05T22:00:52.297443+00:00",
+          "last_verified": "2026-12-07T12:07:57.030913+00:00",
           "first_seen": "2026-11-29T21:56:57.659430+00:00"
         }
       ],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -3162,8 +3277,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     },
     {
@@ -3182,8 +3297,8 @@
       "status": "closed",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
       "last_seen": "2026-11-29T21:56:57.659430+00:00",
-      "last_checked": "2026-12-07T02:34:10.577657+00:00",
-      "missing_checks": 23,
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
+      "missing_checks": 24,
       "review_required": false,
       "verification": "company source",
       "closed_at": "2026-12-01T15:57:19.233689+00:00"
@@ -3203,11 +3318,17 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
-      "last_checked": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_checked": "2026-12-07T12:07:57.030913+00:00",
       "missing_checks": 0
     }
   ],
-  "latest_new_ids": [],
+  "latest_new_ids": [
+    "ed5b3b645701b8ebdcba",
+    "0622a25df41817548e7c",
+    "9499e9dc9f70d991ace7",
+    "3f60713fceda1f2753a3",
+    "06d1ffe0e2514524bb8b"
+  ],
   "latest_reopened_ids": []
 }

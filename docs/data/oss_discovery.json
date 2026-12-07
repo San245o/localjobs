@@ -1,6 +1,5 @@
 {
   "pending": [
-    "eripcompany",
     "ShadoWxShinigamI",
     "wundrsight",
     "cs-robo-admin",
@@ -126,7 +125,13 @@
     "techprogeny": "2026-12-06T22:20:42.148320+00:00",
     "peptle": "2026-12-06T22:20:42.148320+00:00",
     "nija-world": "2026-12-06T22:20:42.148320+00:00",
-    "archivesatncbs": "2026-12-06T22:20:42.148320+00:00"
+    "archivesatncbs": "2026-12-06T22:20:42.148320+00:00",
+    "optexity": "2026-12-07T12:17:48.368537+00:00",
+    "amnic": "2026-12-07T12:17:48.368537+00:00",
+    "techforwildlife": "2026-12-07T12:17:48.368537+00:00",
+    "bevigil": "2026-12-07T12:17:48.368537+00:00",
+    "postmanlabs": "2026-12-07T12:17:48.368537+00:00",
+    "eripcompany": "2026-12-07T12:17:48.368537+00:00"
   },
   "finished": {},
   "query_index": 1,
@@ -135,28 +140,28 @@
     "parseablehq": {
       "login": "parseablehq",
       "evidence_url": "https://www.parseable.com/",
-      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
       "company": "Parseable",
       "website": "https://www.parseable.com/"
     },
     "practo": {
       "login": "practo",
       "evidence_url": "https://www.practo.com/providers",
-      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
       "company": "Practo",
       "website": "https://www.practo.com"
     },
     "gumlet": {
       "login": "gumlet",
       "evidence_url": "https://www.gumlet.com/schedule-demo/",
-      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
       "company": "Gumlet",
       "website": "https://www.gumlet.com/"
     },
     "scalekit-inc": {
       "login": "scalekit-inc",
       "evidence_url": "https://www.scalekit.com",
-      "last_seen": "2026-11-29T06:04:50.454363+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
       "company": "Scalekit",
       "website": "https://www.scalekit.com"
     },
@@ -177,7 +182,7 @@
     "thesysdev": {
       "login": "thesysdev",
       "evidence_url": "https://www.thesys.dev",
-      "last_seen": "2026-11-29T06:13:16.580680+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
       "company": "Thesys",
       "website": "https://www.thesys.dev"
     },
@@ -198,7 +203,7 @@
     "razorpay": {
       "login": "razorpay",
       "evidence_url": "https://razorpay.com/careers/",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
       "company": "Razorpay",
       "website": "https://razorpay.com"
     },
@@ -226,7 +231,7 @@
     "composiohq": {
       "login": "composiohq",
       "evidence_url": "https://composio.dev/contact?cta_placement=toolkit-job_search-hero-demo&subject=Demo+request%3A+Job+Search+integration",
-      "last_seen": "2026-12-05T22:00:52.297443+00:00",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
       "company": "Composio",
       "website": "https://composio.dev"
     },
@@ -285,6 +290,41 @@
       "last_seen": "2026-12-06T22:04:17.729547+00:00",
       "company": "ECLATIAN TECHNOLOGIES PRIVATE LIMITED",
       "website": "https://eclatian.com"
+    },
+    "postmanlabs": {
+      "login": "postmanlabs",
+      "evidence_url": "https://www.postman.com/jp/ai/contact-sales/",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "company": "Postman",
+      "website": "https://www.postman.com"
+    },
+    "bevigil": {
+      "login": "Bevigil",
+      "evidence_url": "https://www.cloudsek.com/pt-br/ancmt/cloudseks-ux-designer-hiring-challenge-and-the-victors",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "company": "CLOUDSEK INFORMATION SECURITY PRIVATE LIMITED",
+      "website": "https://cloudsek.com"
+    },
+    "techforwildlife": {
+      "login": "techforwildlife",
+      "evidence_url": "https://www.techforwildlife.com/contact",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "company": "TFEWC PRIVATE LIMITED",
+      "website": "https://www.techforwildlife.com"
+    },
+    "amnic": {
+      "login": "amnic",
+      "evidence_url": "https://amnic.com/blogs/cloud-engineer-job-description",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "company": "Amnic",
+      "website": "https://www.amnic.com"
+    },
+    "optexity": {
+      "login": "Optexity",
+      "evidence_url": "https://optexity.com/",
+      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "company": "Optexity",
+      "website": "https://www.optexity.com"
     }
   }
 }
