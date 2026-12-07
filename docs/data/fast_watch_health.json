@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T02:34:10.577657+00:00",
+  "checked_at": "2026-12-07T13:28:07.960710+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
@@ -28,7 +28,7 @@
       "targets": 102,
       "boards_checked": 100,
       "boards_reached": 88,
-      "accepted": 38,
+      "accepted": 37,
       "failures": [
         {
           "board": "workable:j",
@@ -71,12 +71,12 @@
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true"
         },
         {
-          "board": "lever:clevertap",
-          "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/clevertap?mode=json&limit=100&skip=0"
-        },
-        {
           "board": "lever:atlan",
           "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/atlan?mode=json&limit=100&skip=0"
+        },
+        {
+          "board": "lever:clevertap",
+          "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/clevertap?mode=json&limit=100&skip=0"
         }
       ],
       "note": "Direct board refresh, independent of the slower company website schedule. A new discovery can have an older posting date."
