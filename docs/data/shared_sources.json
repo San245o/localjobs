@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T03:49:15.974294+00:00",
+  "checked_at": "2026-12-08T04:24:59.304054+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
@@ -27,9 +27,13 @@
       "status": "ok",
       "targets": 102,
       "boards_checked": 100,
-      "boards_reached": 89,
+      "boards_reached": 88,
       "accepted": 35,
       "failures": [
+        {
+          "board": "workable:j",
+          "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j?details=true"
+        },
         {
           "board": "ashby:clarisights",
           "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/clarisights"
@@ -78,5 +82,7 @@
       "note": "Direct board refresh, independent of the slower company website schedule. A new discovery can have an older posting date."
     }
   ],
-  "errors": []
+  "errors": [],
+  "new_jobs": 0,
+  "reopened_jobs": 0
 }
