@@ -1,5 +1,5 @@
 {
-  "next_page": "https://www.peakxv.com/our-companies",
+  "next_page": "https://www.peakxv.com/our-companies?e6a89e8b_page=4",
   "profiles": {
     "https://www.peakxv.com/companies/supabase": {
       "checked_at": "2026-11-28T15:42:15.826077+00:00",
@@ -1732,8 +1732,12 @@
     "https://www.peakxv.com/companies/rivet": {
       "checked_at": "2026-12-07T12:07:57.237235+00:00",
       "matched": false
+    },
+    "https://www.peakxv.com/companies/obin-ai": {
+      "checked_at": "2026-12-09T15:30:22.798505+00:00",
+      "matched": false
     }
   },
-  "last_checked": "2026-12-08T20:52:26.439593+00:00",
-  "profiles_checked_this_run": 0
+  "last_checked": "2026-12-09T15:30:22.798505+00:00",
+  "profiles_checked_this_run": 1
 }
