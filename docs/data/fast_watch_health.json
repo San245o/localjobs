@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T18:28:33.351666+00:00",
+  "checked_at": "2026-12-09T05:47:39.392154+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
@@ -27,8 +27,8 @@
       "status": "ok",
       "targets": 102,
       "boards_checked": 100,
-      "boards_reached": 88,
-      "accepted": 35,
+      "boards_reached": 89,
+      "accepted": 36,
       "failures": [
         {
           "board": "ashby:clarisights",
@@ -73,16 +73,12 @@
         {
           "board": "lever:clevertap",
           "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/clevertap?mode=json&limit=100&skip=0"
-        },
-        {
-          "board": "lever:hevodata",
-          "error": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)"
         }
       ],
       "note": "Direct board refresh, independent of the slower company website schedule. A new discovery can have an older posting date."
     }
   ],
   "errors": [],
-  "new_jobs": 1,
+  "new_jobs": 0,
   "reopened_jobs": 0
 }
