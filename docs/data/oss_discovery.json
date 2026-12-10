@@ -1,11 +1,5 @@
 {
   "pending": [
-    "haloweave",
-    "Confidax",
-    "AANKSolutions",
-    "Rigi-club",
-    "jobbiq",
-    "Virtual-Grid",
     "AHSS-TEAM"
   ],
   "pages": {
@@ -131,7 +125,13 @@
     "technexi-india": "2026-12-09T15:33:53.930493+00:00",
     "sikecrewindustries": "2026-12-09T15:33:53.930493+00:00",
     "kazam-ev-tech": "2026-12-09T15:33:53.930493+00:00",
-    "sociolitic": "2026-12-09T15:33:53.930493+00:00"
+    "sociolitic": "2026-12-09T15:33:53.930493+00:00",
+    "haloweave": "2026-12-10T17:23:06.197280+00:00",
+    "confidax": "2026-12-10T17:23:06.197280+00:00",
+    "aanksolutions": "2026-12-10T17:23:06.197280+00:00",
+    "rigi-club": "2026-12-10T17:23:06.197280+00:00",
+    "jobbiq": "2026-12-10T17:23:06.197280+00:00",
+    "virtual-grid": "2026-12-10T17:23:06.197280+00:00"
   },
   "finished": {},
   "query_index": 1,
@@ -168,7 +168,7 @@
     "tunerlabs": {
       "login": "tunerlabs",
       "evidence_url": "https://www.tunerlabs.com/contact-us",
-      "last_seen": "2026-12-06T22:04:17.729547+00:00",
+      "last_seen": "2026-12-10T17:18:23.885804+00:00",
       "company": "TUNERLABS CONSULTING PRIVATE LIMITED",
       "website": "https://www.tunerlabs.com"
     },
@@ -210,7 +210,7 @@
     "sarvamai": {
       "login": "sarvamai",
       "evidence_url": "https://www.sarvam.ai/careers/jobs/12fddb90-b98a-44bd-b9a0-76d679391618",
-      "last_seen": "2026-12-06T22:04:17.729547+00:00",
+      "last_seen": "2026-12-10T17:18:23.885804+00:00",
       "company": "Sarvam AI",
       "website": "https://www.sarvam.ai"
     },
@@ -231,7 +231,7 @@
     "composiohq": {
       "login": "composiohq",
       "evidence_url": "https://composio.dev/contact?cta_placement=toolkit-job_search-hero-demo&subject=Demo+request%3A+Job+Search+integration",
-      "last_seen": "2026-12-08T20:52:26.061232+00:00",
+      "last_seen": "2026-12-10T17:18:23.885804+00:00",
       "company": "Composio",
       "website": "https://composio.dev"
     },
