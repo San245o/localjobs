@@ -1,7 +1,5 @@
 {
-  "pending": [
-    "AHSS-TEAM"
-  ],
+  "pending": [],
   "pages": {
     "type:org location:Bengaluru": 2
   },
@@ -131,7 +129,8 @@
     "aanksolutions": "2026-12-10T17:23:06.197280+00:00",
     "rigi-club": "2026-12-10T17:23:06.197280+00:00",
     "jobbiq": "2026-12-10T17:23:06.197280+00:00",
-    "virtual-grid": "2026-12-10T17:23:06.197280+00:00"
+    "virtual-grid": "2026-12-10T17:23:06.197280+00:00",
+    "ahss-team": "2026-12-11T18:45:52.470403+00:00"
   },
   "finished": {},
   "query_index": 1,
@@ -231,7 +230,7 @@
     "composiohq": {
       "login": "composiohq",
       "evidence_url": "https://composio.dev/contact?cta_placement=toolkit-job_search-hero-demo&subject=Demo+request%3A+Job+Search+integration",
-      "last_seen": "2026-12-10T17:18:23.885804+00:00",
+      "last_seen": "2026-12-11T18:41:36.989883+00:00",
       "company": "Composio",
       "website": "https://composio.dev"
     },
