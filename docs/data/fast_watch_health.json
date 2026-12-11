@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-11T05:53:18.587856+00:00",
+  "checked_at": "2026-12-11T23:32:44.705367+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
       "url": "https://github.com/ConorsCode/open-jobs-data",
       "license": "MIT",
       "status": "ok",
-      "snapshot_at": "2026-12-10T21:42:35.358Z",
-      "rows_scanned": 33788,
-      "accepted": 16,
+      "snapshot_at": "2026-12-11T22:43:20.760Z",
+      "rows_scanned": 33826,
+      "accepted": 15,
       "stale_local_rows": 0,
       "malformed_local_rows": 0
     },
@@ -25,10 +25,10 @@
       "url": "https://github.com/ConorsCode/open-jobs-data",
       "license": "MIT registry; live employer postings",
       "status": "ok",
-      "targets": 102,
+      "targets": 103,
       "boards_checked": 100,
-      "boards_reached": 88,
-      "accepted": 35,
+      "boards_reached": 87,
+      "accepted": 37,
       "failures": [
         {
           "board": "workable:j",
@@ -45,6 +45,10 @@
         {
           "board": "ashby:jupiter",
           "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/jupiter"
+        },
+        {
+          "board": "ashby:openai",
+          "error": "Response exceeds 15 MB"
         },
         {
           "board": "ashby:volopay",

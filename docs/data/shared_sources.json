@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-11T18:41:36.989883+00:00",
+  "checked_at": "2026-12-11T23:32:44.705367+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
       "url": "https://github.com/ConorsCode/open-jobs-data",
       "license": "MIT",
       "status": "ok",
-      "snapshot_at": "2026-12-10T21:42:35.358Z",
-      "rows_scanned": 33788,
-      "accepted": 16,
+      "snapshot_at": "2026-12-11T22:43:20.760Z",
+      "rows_scanned": 33826,
+      "accepted": 15,
       "stale_local_rows": 0,
       "malformed_local_rows": 0
     },
@@ -25,11 +25,15 @@
       "url": "https://github.com/ConorsCode/open-jobs-data",
       "license": "MIT registry; live employer postings",
       "status": "ok",
-      "targets": 102,
+      "targets": 103,
       "boards_checked": 100,
-      "boards_reached": 89,
+      "boards_reached": 87,
       "accepted": 37,
       "failures": [
+        {
+          "board": "workable:j",
+          "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j?details=true"
+        },
         {
           "board": "ashby:clarisights",
           "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/clarisights"
@@ -41,6 +45,10 @@
         {
           "board": "ashby:jupiter",
           "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/jupiter"
+        },
+        {
+          "board": "ashby:openai",
+          "error": "Response exceeds 15 MB"
         },
         {
           "board": "ashby:volopay",
@@ -78,5 +86,7 @@
       "note": "Direct board refresh, independent of the slower company website schedule. A new discovery can have an older posting date."
     }
   ],
-  "errors": []
+  "errors": [],
+  "new_jobs": 0,
+  "reopened_jobs": 0
 }
