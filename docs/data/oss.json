@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:27:15.177947+00:00",
+  "generated_at": "2026-12-13T16:46:34.620227+00:00",
   "repositories": [
     {
       "full_name": "Ceisium/simplehuman-oss",
@@ -203,10 +203,10 @@
       "license": "Apache-2.0",
       "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
       "language": "Rust",
-      "stars": 46732,
-      "last_push": "2026-12-12T14:17:50Z",
+      "stars": 46805,
+      "last_push": "2026-12-13T16:46:15Z",
       "issues_enabled": false,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "issues": [],
       "issues_checked_at": "2026-12-10T17:23:06.197280+00:00",
       "default_branch": "main"
@@ -376,7 +376,7 @@
       "issues_enabled": true,
       "checked_at": "2026-12-06T22:20:42.148320+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00",
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
       "default_branch": "main"
     },
     {
@@ -402,11 +402,11 @@
       "company_url": "https://www.practo.com",
       "company_link_evidence": "https://www.practo.com/providers",
       "issues": [],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00",
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
       "contributing_url": "https://github.com/practo/commerce-carousel/contribute",
       "last_merged_pr_at": "2018-11-09T10:17:30Z",
       "recent_merged_prs": 0,
-      "activity_checked_at": "2026-12-09T15:33:53.930493+00:00"
+      "activity_checked_at": "2026-12-13T16:46:34.620227+00:00"
     },
     {
       "full_name": "razorpay/blade",
@@ -460,22 +460,13 @@
           "beginner": false,
           "updated_at": "2026-11-24T07:44:11Z",
           "comments": 0
-        },
-        {
-          "number": 2474,
-          "title": "Checkboxes flicker when they rerender",
-          "url": "https://github.com/razorpay/blade/issues/2474",
-          "labels": [],
-          "beginner": false,
-          "updated_at": "2026-11-12T03:47:27Z",
-          "comments": 2
         }
       ],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00",
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
       "contributing_url": "https://github.com/razorpay/blade/blob/master/CONTRIBUTING.md",
-      "last_merged_pr_at": "2026-12-09T06:52:22Z",
-      "recent_merged_prs": 10,
-      "activity_checked_at": "2026-12-09T15:33:53.930493+00:00"
+      "last_merged_pr_at": "2026-12-10T12:38:34Z",
+      "recent_merged_prs": 2,
+      "activity_checked_at": "2026-12-13T16:46:34.620227+00:00"
     },
     {
       "full_name": "razorpay/razorpay-cursor-plugins",
@@ -500,11 +491,11 @@
       "company_url": "https://razorpay.com",
       "company_link_evidence": "https://razorpay.com/careers/",
       "issues": [],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00",
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
       "contributing_url": "https://github.com/razorpay/razorpay-cursor-plugins/contribute",
       "last_merged_pr_at": "2026-11-30T06:11:15Z",
       "recent_merged_prs": 1,
-      "activity_checked_at": "2026-12-09T15:33:53.930493+00:00"
+      "activity_checked_at": "2026-12-13T16:46:34.620227+00:00"
     },
     {
       "full_name": "razorpay/razorpay-woocommerce",
@@ -530,6 +521,15 @@
       "company_link_evidence": "https://razorpay.com/careers/",
       "issues": [
         {
+          "number": 691,
+          "title": "Critical: Website Downtime Due to Fatal Error in Razorpay One Click Checkout Address Sync",
+          "url": "https://github.com/razorpay/razorpay-woocommerce/issues/691",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-10T14:09:20Z",
+          "comments": 1
+        },
+        {
           "number": 692,
           "title": "WooCommerce Order Marked Failed Initially, Then Payment Confirmed Successfully After 7 Minutes",
           "url": "https://github.com/razorpay/razorpay-woocommerce/issues/692",
@@ -537,22 +537,13 @@
           "beginner": false,
           "updated_at": "2026-12-05T05:21:26Z",
           "comments": 0
-        },
-        {
-          "number": 691,
-          "title": "Critical: Website Downtime Due to Fatal Error in Razorpay One Click Checkout Address Sync",
-          "url": "https://github.com/razorpay/razorpay-woocommerce/issues/691",
-          "labels": [],
-          "beginner": false,
-          "updated_at": "2026-12-05T05:17:42Z",
-          "comments": 0
         }
       ],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00",
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
       "contributing_url": "https://github.com/razorpay/razorpay-woocommerce/contribute",
-      "last_merged_pr_at": "2026-12-09T12:01:28Z",
-      "recent_merged_prs": 4,
-      "activity_checked_at": "2026-12-09T15:33:53.930493+00:00"
+      "last_merged_pr_at": "2026-12-11T17:07:06Z",
+      "recent_merged_prs": 3,
+      "activity_checked_at": "2026-12-13T16:46:34.620227+00:00"
     },
     {
       "full_name": "Scaibu/llm-observability-platform",
@@ -589,10 +580,10 @@
       "description": "Helm charts for running SigNoz on Kubernetes",
       "language": "Go Template",
       "stars": 150,
-      "last_push": "2026-12-11T11:37:08Z",
+      "last_push": "2026-12-13T11:21:02Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
       "company_name": "SigNoz",
       "company_url": "https://signoz.io",
@@ -612,11 +603,11 @@
           "comments": 1
         }
       ],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00",
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
       "contributing_url": "https://github.com/SigNoz/charts/blob/main/CONTRIBUTING.md",
-      "last_merged_pr_at": "2026-12-04T13:16:49Z",
+      "last_merged_pr_at": "2026-12-13T06:51:21Z",
       "recent_merged_prs": 5,
-      "activity_checked_at": "2026-12-09T15:33:53.930493+00:00"
+      "activity_checked_at": "2026-12-13T16:46:34.620227+00:00"
     },
     {
       "full_name": "SilentMesh-Systems/Lure",
@@ -636,7 +627,7 @@
       "issues_enabled": true,
       "checked_at": "2026-12-06T22:20:42.148320+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00",
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
       "default_branch": "main"
     },
     {
@@ -658,7 +649,7 @@
       "issues_enabled": true,
       "checked_at": "2026-12-07T12:17:48.368537+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00"
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00"
     },
     {
       "full_name": "TRUSCOR/SOVA-Engine",
@@ -678,7 +669,7 @@
       "issues_enabled": true,
       "checked_at": "2026-12-06T22:20:42.148320+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00",
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
       "default_branch": "main"
     },
     {
@@ -747,7 +738,7 @@
           "comments": 0
         }
       ],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00",
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
       "default_branch": "main"
     },
     {
@@ -790,7 +781,7 @@
       "issues_enabled": true,
       "checked_at": "2026-12-09T15:33:53.930493+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00"
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00"
     },
     {
       "full_name": "WyroBase/wyro-mcp",
@@ -811,7 +802,7 @@
       "issues_enabled": true,
       "checked_at": "2026-12-09T15:33:53.930493+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00"
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00"
     },
     {
       "full_name": "fossunited/fossunited",
@@ -829,7 +820,7 @@
       "stars": 223,
       "last_push": "2026-12-08T06:36:35Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "issues": [
         {
           "number": 1894,
@@ -866,10 +857,10 @@
       "license": "MIT",
       "description": "Low code web framework for real world applications, in Python and Javascript",
       "language": "Python",
-      "stars": 11243,
-      "last_push": "2026-12-12T14:08:14Z",
+      "stars": 11247,
+      "last_push": "2026-12-13T16:40:52Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "issues": [
         {
           "number": 14234,
@@ -940,11 +931,11 @@
       "company_url": "https://nudgebee.com",
       "company_link_evidence": "https://nudgebee.com/contact",
       "issues": [],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00",
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
       "contributing_url": "https://github.com/nudgebee/forager/blob/main/CONTRIBUTING.md",
-      "last_merged_pr_at": "2026-12-05T11:23:58Z",
+      "last_merged_pr_at": "2026-12-11T03:45:26Z",
       "recent_merged_prs": 6,
-      "activity_checked_at": "2026-12-09T15:33:53.930493+00:00"
+      "activity_checked_at": "2026-12-13T16:46:34.620227+00:00"
     },
     {
       "full_name": "nudgebee/nova",
@@ -969,11 +960,11 @@
       "company_url": "https://nudgebee.com",
       "company_link_evidence": "https://nudgebee.com/contact",
       "issues": [],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00",
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
       "contributing_url": "https://github.com/nudgebee/nova/blob/main/CONTRIBUTING.md",
       "last_merged_pr_at": "2026-11-18T11:12:39Z",
       "recent_merged_prs": 4,
-      "activity_checked_at": "2026-12-09T15:33:53.930493+00:00"
+      "activity_checked_at": "2026-12-13T16:46:34.620227+00:00"
     },
     {
       "full_name": "nudgebee/nudgebee-docs",
@@ -998,11 +989,11 @@
       "company_url": "https://nudgebee.com",
       "company_link_evidence": "https://nudgebee.com/contact",
       "issues": [],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00",
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
       "contributing_url": "https://github.com/nudgebee/nudgebee-docs/blob/main/CONTRIBUTING.md",
-      "last_merged_pr_at": "2026-12-09T03:06:46Z",
-      "recent_merged_prs": 8,
-      "activity_checked_at": "2026-12-09T15:33:53.930493+00:00"
+      "last_merged_pr_at": "2026-12-10T06:02:14Z",
+      "recent_merged_prs": 9,
+      "activity_checked_at": "2026-12-13T16:46:34.620227+00:00"
     },
     {
       "full_name": "openlit/openlit",
@@ -1017,121 +1008,132 @@
       "license": "Apache-2.0",
       "description": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
       "language": "TypeScript",
-      "stars": 3151,
+      "stars": 3154,
       "last_push": "2026-12-11T15:53:52Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
       "company_name": "OpenLIT",
       "company_url": "https://www.openlit.io",
       "product_category": "AI observability",
       "issues": [
         {
-          "number": 2202,
-          "title": "Python SDK: Strands instrumentation fails to import (truncate_content missing from strands.utils)",
-          "url": "https://github.com/openlit/openlit/issues/2202",
+          "number": 2271,
+          "title": "Add WowRouter as a built-in provider",
+          "url": "https://github.com/openlit/openlit/issues/2271",
           "labels": [],
           "beginner": false,
-          "updated_at": "2026-12-09T14:23:36Z",
+          "updated_at": "2026-12-13T09:09:29Z",
           "comments": 0
         },
         {
-          "number": 2200,
-          "title": "Bug: CLI redaction leaves passwords in rediss://, amqps://, clickhouse:// and other connection URLs",
-          "url": "https://github.com/openlit/openlit/issues/2200",
+          "number": 2085,
+          "title": "Feature: show recovered WebRouter searches in a single OpenLIT span",
+          "url": "https://github.com/openlit/openlit/issues/2085",
           "labels": [],
           "beginner": false,
-          "updated_at": "2026-12-09T14:11:40Z",
+          "updated_at": "2026-12-12T16:01:08Z",
+          "comments": 1
+        },
+        {
+          "number": 2224,
+          "title": "[Feat]: Add Gnani AI STT, TTS and LLM instrumentation to Python and TypeScript SDKs",
+          "url": "https://github.com/openlit/openlit/issues/2224",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-12T05:10:26Z",
+          "comments": 1
+        },
+        {
+          "number": 2268,
+          "title": "Feature: Synap by Maximem memory connector",
+          "url": "https://github.com/openlit/openlit/issues/2268",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-11T11:02:45Z",
           "comments": 0
         },
         {
-          "number": 2199,
-          "title": "Bug: Python SDK agent version hash differs from server fingerprint for tool schemas with floats like 1.0",
-          "url": "https://github.com/openlit/openlit/issues/2199",
+          "number": 2247,
+          "title": "Bug: OpenAI transcription spans omit usage.seconds and report zero duration-based cost",
+          "url": "https://github.com/openlit/openlit/issues/2247",
           "labels": [],
           "beginner": false,
-          "updated_at": "2026-12-09T03:27:21Z",
+          "updated_at": "2026-12-11T02:24:22Z",
           "comments": 0
         },
         {
-          "number": 2193,
-          "title": "Letta memory connector: get/update support, metadata handling, and live-server testing",
-          "url": "https://github.com/openlit/openlit/issues/2193",
+          "number": 2114,
+          "title": "Bug: pricing.json has no Claude Fable 5.x, Opus 5, Opus 4.8 or Sonnet 5 prices, and overprices Sonnet 5.5 cache reads",
+          "url": "https://github.com/openlit/openlit/issues/2114",
           "labels": [],
           "beginner": false,
-          "updated_at": "2026-12-08T19:34:07Z",
+          "updated_at": "2026-12-11T01:25:07Z",
+          "comments": 1
+        },
+        {
+          "number": 2237,
+          "title": "Startup ClickHouse migrations for every database config block readiness and flood logs",
+          "url": "https://github.com/openlit/openlit/issues/2237",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-10T22:06:51Z",
           "comments": 0
         },
         {
-          "number": 2178,
-          "title": "Bug: TypeScript SDK Bedrock ConverseStream mid-stream failures end as OK with no error recorded",
-          "url": "https://github.com/openlit/openlit/issues/2178",
+          "number": 2235,
+          "title": "Feature: add cetra as an SDK destination in the docs",
+          "url": "https://github.com/openlit/openlit/issues/2235",
           "labels": [],
           "beginner": false,
-          "updated_at": "2026-12-08T05:51:09Z",
+          "updated_at": "2026-12-10T13:06:48Z",
           "comments": 0
         },
         {
-          "number": 2175,
-          "title": "Bug: TypeScript SDK Bedrock ConverseStream spans drop tool calls",
-          "url": "https://github.com/openlit/openlit/issues/2175",
+          "number": 2222,
+          "title": "Bug: Anthropic 1-hour cache writes are priced at the 5-minute rate",
+          "url": "https://github.com/openlit/openlit/issues/2222",
           "labels": [],
           "beginner": false,
-          "updated_at": "2026-12-08T05:21:51Z",
+          "updated_at": "2026-12-10T12:28:35Z",
+          "comments": 2
+        },
+        {
+          "number": 2229,
+          "title": "Bug: Python OpenAI input spans omit function calls from assistant history",
+          "url": "https://github.com/openlit/openlit/issues/2229",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-10T09:24:06Z",
           "comments": 0
         },
         {
-          "number": 2173,
-          "title": "Bug: TypeScript SDK streamed Anthropic messages keep only the last tool_use block",
-          "url": "https://github.com/openlit/openlit/issues/2173",
-          "labels": [],
+          "number": 2225,
+          "title": "Bug: TypeScript SDK drops tool reply IDs from Chat Completions input spans",
+          "url": "https://github.com/openlit/openlit/issues/2225",
+          "labels": [
+            "bug"
+          ],
           "beginner": false,
-          "updated_at": "2026-12-08T05:17:47Z",
+          "updated_at": "2026-12-10T08:11:25Z",
           "comments": 0
         },
         {
-          "number": 2171,
-          "title": "Bug: TypeScript SDK Together streams report the requested model as the response model",
-          "url": "https://github.com/openlit/openlit/issues/2171",
+          "number": 2223,
+          "title": "Bug: Long-context prices are not supported, so long prompts are undercharged",
+          "url": "https://github.com/openlit/openlit/issues/2223",
           "labels": [],
           "beginner": false,
-          "updated_at": "2026-12-08T05:08:58Z",
-          "comments": 0
-        },
-        {
-          "number": 2160,
-          "title": "Bug: TypeScript SDK Google AI Studio spans ignore generationConfig and systemInstruction",
-          "url": "https://github.com/openlit/openlit/issues/2160",
-          "labels": [],
-          "beginner": false,
-          "updated_at": "2026-12-07T13:49:15Z",
-          "comments": 0
-        },
-        {
-          "number": 2159,
-          "title": "Bug: TypeScript SDK Ollama spans ignore num_predict",
-          "url": "https://github.com/openlit/openlit/issues/2159",
-          "labels": [],
-          "beginner": false,
-          "updated_at": "2026-12-07T13:49:05Z",
-          "comments": 0
-        },
-        {
-          "number": 2157,
-          "title": "Bug: TypeScript SDK Together chat completions without usage fail the instrumented call",
-          "url": "https://github.com/openlit/openlit/issues/2157",
-          "labels": [],
-          "beginner": false,
-          "updated_at": "2026-12-07T13:48:18Z",
+          "updated_at": "2026-12-10T05:38:28Z",
           "comments": 0
         }
       ],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00",
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
       "contributing_url": "https://github.com/openlit/openlit/blob/main/CONTRIBUTING.md",
-      "last_merged_pr_at": "2026-12-09T14:23:27Z",
-      "recent_merged_prs": 10,
-      "activity_checked_at": "2026-12-09T15:33:53.930493+00:00"
+      "last_merged_pr_at": "2026-12-11T15:53:51Z",
+      "recent_merged_prs": 3,
+      "activity_checked_at": "2026-12-13T16:46:34.620227+00:00"
     },
     {
       "full_name": "sarvamai/n8n-sarvam-node",
@@ -1307,6 +1309,72 @@
       "activity_checked_at": "2026-12-10T17:23:06.197280+00:00"
     },
     {
+      "full_name": "0xPolygon/apps-team-packages",
+      "organization": "0xPolygon",
+      "org_name": "Polygon",
+      "location": "",
+      "india_verified": false,
+      "bengaluru": false,
+      "source": "Company website link",
+      "repo_url": "https://github.com/0xPolygon/apps-team-packages",
+      "org_url": "https://github.com/0xPolygon",
+      "license": "Apache-2.0",
+      "description": "Polygon Apps Team shared packages monorepo",
+      "language": "TypeScript",
+      "stars": 0,
+      "last_push": "2026-12-13T14:54:48Z",
+      "default_branch": "main",
+      "issues_enabled": true,
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
+      "company_linked": true,
+      "company_name": "Polygon Labs",
+      "company_url": "https://www.polygon.technology",
+      "company_link_evidence": "https://polygon.technology/get-access",
+      "issues": [
+        {
+          "number": 111,
+          "title": "logger: make SentryAdapter accept a Sentry client without a cast",
+          "url": "https://github.com/0xPolygon/apps-team-packages/issues/111",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-10T13:15:16Z",
+          "comments": 0
+        },
+        {
+          "number": 110,
+          "title": "express: auth integration test \"routes Forbidden from an auth handler to 403\" fails intermittently",
+          "url": "https://github.com/0xPolygon/apps-team-packages/issues/110",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-10T13:13:51Z",
+          "comments": 0
+        },
+        {
+          "number": 106,
+          "title": "zod-to-openapi-heyapi: type the hey-api DSL boundary and remove the lint config block for src/index.ts",
+          "url": "https://github.com/0xPolygon/apps-team-packages/issues/106",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-10T12:27:46Z",
+          "comments": 0
+        },
+        {
+          "number": 107,
+          "title": "ci: fail when the lint baseline grows against the base branch",
+          "url": "https://github.com/0xPolygon/apps-team-packages/issues/107",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-10T03:17:50Z",
+          "comments": 0
+        }
+      ],
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
+      "contributing_url": "https://github.com/0xPolygon/apps-team-packages/contribute",
+      "last_merged_pr_at": "2026-12-13T14:00:01Z",
+      "recent_merged_prs": 9,
+      "activity_checked_at": "2026-12-13T16:46:34.620227+00:00"
+    },
+    {
       "full_name": "0xPolygon/codegenie",
       "organization": "0xPolygon",
       "org_name": "Polygon",
@@ -1320,10 +1388,10 @@
       "description": "deep code review agent with configurable intelligence",
       "language": "TypeScript",
       "stars": 8,
-      "last_push": "2026-12-07T01:23:00Z",
+      "last_push": "2026-12-13T14:54:28Z",
       "default_branch": "master",
       "issues_enabled": true,
-      "checked_at": "2026-12-07T12:17:48.368537+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "company_linked": true,
       "company_name": "Polygon Labs",
       "company_url": "https://www.polygon.technology",
@@ -1479,10 +1547,10 @@
       "description": "Infrastructure for building agents on Polygon",
       "language": "TypeScript",
       "stars": 30,
-      "last_push": "2026-12-07T13:06:13Z",
+      "last_push": "2026-12-13T14:36:09Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-08T03:57:14.627074+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "company_linked": true,
       "company_name": "Polygon Labs",
       "company_url": "https://www.polygon.technology",
@@ -1517,10 +1585,10 @@
       "license": "Apache-2.0",
       "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
       "language": "TypeScript",
-      "stars": 41372,
-      "last_push": "2026-12-11T22:01:46Z",
+      "stars": 41375,
+      "last_push": "2026-12-13T12:05:38Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "issues": [
         {
           "number": 42508,
@@ -1741,11 +1809,11 @@
       "license": "BSD-3-Clause",
       "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
       "language": "TypeScript",
-      "stars": 58878,
-      "last_push": "2026-12-12T16:04:21Z",
+      "stars": 58889,
+      "last_push": "2026-12-13T16:32:20Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
       "company_name": "Appwrite",
       "company_url": "https://appwrite.io",
@@ -2004,11 +2072,11 @@
       "license": "MIT",
       "description": "Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.",
       "language": "TypeScript",
-      "stars": 31564,
-      "last_push": "2026-12-12T00:06:50Z",
+      "stars": 31583,
+      "last_push": "2026-12-13T16:32:55Z",
       "default_branch": "next",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
       "company_name": "Composio",
       "company_url": "https://composio.dev",
@@ -2225,11 +2293,11 @@
       "license": "AGPL-3.0",
       "description": "The Open Source DocuSign Alternative.",
       "language": "TypeScript",
-      "stars": 16081,
+      "stars": 16090,
       "last_push": "2026-12-11T17:34:33Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
       "company_name": "Documenso",
       "company_url": "https://documenso.com",
@@ -2398,11 +2466,11 @@
       "license": "AGPL-3.0",
       "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
       "language": "Ruby",
-      "stars": 19324,
+      "stars": 19330,
       "last_push": "2026-12-07T10:46:52Z",
       "default_branch": "master",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
       "company_name": "DocuSeal",
       "company_url": "https://www.docuseal.com",
@@ -2502,11 +2570,11 @@
       "license": "AGPL-3.0",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 219702,
-      "last_push": "2026-12-12T05:20:36Z",
+      "stars": 219991,
+      "last_push": "2026-12-13T07:31:12Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
       "company_name": "Firecrawl",
       "company_url": "https://firecrawl.dev",
@@ -2579,11 +2647,11 @@
       "license": "AGPL-3.0",
       "description": "Open Source Metering and Usage Based Billing API ⭐️ Consumption tracking, Subscription management, Pricing iterations, Payment orchestration & Revenue analytics",
       "language": "Go",
-      "stars": 10989,
+      "stars": 10990,
       "last_push": "2026-12-12T09:33:00Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
       "company_name": "Lago",
       "company_url": "https://www.getlago.com",
@@ -2636,11 +2704,11 @@
       "license": "Apache-2.0",
       "description": "Build Real-Time Knowledge Graphs for AI Agents",
       "language": "Python",
-      "stars": 33505,
+      "stars": 33521,
       "last_push": "2026-12-11T17:02:43Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
       "company_name": "Zep",
       "company_url": "https://www.getzep.com",
@@ -2853,10 +2921,10 @@
       "license": "MIT",
       "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
       "language": "TypeScript",
-      "stars": 81103,
+      "stars": 81104,
       "last_push": "2026-11-30T11:15:26Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "issues": [
         {
           "number": 4592,
@@ -2958,11 +3026,11 @@
       "license": "Apache-2.0",
       "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
       "language": "Java",
-      "stars": 30494,
-      "last_push": "2026-12-11T22:30:05Z",
+      "stars": 30498,
+      "last_push": "2026-12-12T23:09:21Z",
       "default_branch": "develop",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
       "company_name": "Kestra",
       "company_url": "https://kestra.io",
@@ -3174,49 +3242,157 @@
       "license": "AGPL-3.0",
       "description": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
       "language": "TypeScript",
-      "stars": 64161,
-      "last_push": "2026-12-12T10:20:23Z",
+      "stars": 64191,
+      "last_push": "2026-12-13T08:06:41Z",
       "default_branch": "preview",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
       "company_name": "Plane",
       "company_url": "https://plane.so",
       "product_category": "Project management",
       "issues": [
         {
-          "number": 10112,
-          "title": "[bug]: Pages with a table freeze the page editor on Android browsers when navigating back; editor inserts hundreds of empty paragraphs while hung",
-          "url": "https://github.com/makeplane/plane/issues/10112",
+          "number": 10559,
+          "title": "[bug]: Pages editor displays mixed Arabic/English paragraphs in the wrong order (no RTL / bidi support)",
+          "url": "https://github.com/makeplane/plane/issues/10559",
           "labels": [],
           "beginner": false,
-          "updated_at": "2026-12-09T14:34:22Z",
-          "comments": 2
+          "updated_at": "2026-12-13T13:58:31Z",
+          "comments": 1
         },
         {
-          "number": 10535,
-          "title": "[bug]: prime-cli upgrade resets WEB_URL to http:// on an instance behind an HTTPS reverse proxy",
-          "url": "https://github.com/makeplane/plane/issues/10535",
+          "number": 10640,
+          "title": "[bug]: On a published board, images in public comments show \"Error loading image\"",
+          "url": "https://github.com/makeplane/plane/issues/10640",
           "labels": [],
           "beginner": false,
-          "updated_at": "2026-12-09T14:29:29Z",
+          "updated_at": "2026-12-12T20:43:48Z",
           "comments": 0
         },
         {
-          "number": 10525,
-          "title": "[bug]: auto-close can move work items into another project's state, and auto-archive/close pick the wrong items",
-          "url": "https://github.com/makeplane/plane/issues/10525",
+          "number": 10641,
+          "title": "[bug]: After its parent is changed, a sub-work item is still listed under the old parent until reload",
+          "url": "https://github.com/makeplane/plane/issues/10641",
           "labels": [],
           "beginner": false,
-          "updated_at": "2026-12-08T21:54:30Z",
+          "updated_at": "2026-12-12T20:43:15Z",
+          "comments": 0
+        },
+        {
+          "number": 10642,
+          "title": "[bug]: Starring a project you have not joined fails with \"Couldn't add the project to favorites\"",
+          "url": "https://github.com/makeplane/plane/issues/10642",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-12T20:43:02Z",
+          "comments": 0
+        },
+        {
+          "number": 10643,
+          "title": "[bug]: Sub-work items: Order by \"Ascending\" does not change the order",
+          "url": "https://github.com/makeplane/plane/issues/10643",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-12T20:42:52Z",
+          "comments": 0
+        },
+        {
+          "number": 10644,
+          "title": "[bug]: Published board: clicking outside the \"Votes\" dialog also closes the open work item",
+          "url": "https://github.com/makeplane/plane/issues/10644",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-12T20:42:26Z",
+          "comments": 0
+        },
+        {
+          "number": 10639,
+          "title": "[bug]: Guests see \"Error loading image\" for images in comments on their own work items",
+          "url": "https://github.com/makeplane/plane/issues/10639",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-12T19:03:12Z",
+          "comments": 0
+        },
+        {
+          "number": 10636,
+          "title": "[feature]: Let me drop a work item above or below a card on the Kanban board",
+          "url": "https://github.com/makeplane/plane/issues/10636",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-12T18:11:31Z",
+          "comments": 0
+        },
+        {
+          "number": 10635,
+          "title": "[bug]: Title length message says \"less than 255 characters\" but 255 characters are accepted",
+          "url": "https://github.com/makeplane/plane/issues/10635",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-12T18:09:32Z",
+          "comments": 0
+        },
+        {
+          "number": 10634,
+          "title": "[bug]: Cycle with a title of only spaces closes the Create cycle dialog with a generic error",
+          "url": "https://github.com/makeplane/plane/issues/10634",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-12T18:02:15Z",
+          "comments": 0
+        },
+        {
+          "number": 10633,
+          "title": "[bug]: \"Make a copy\" on a page does not show the copy in the Pages list until reload",
+          "url": "https://github.com/makeplane/plane/issues/10633",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-12T17:59:13Z",
+          "comments": 0
+        },
+        {
+          "number": 10632,
+          "title": "[bug]: Table button in the page editor turns the current code block or heading into a plain paragraph",
+          "url": "https://github.com/makeplane/plane/issues/10632",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-12T17:58:37Z",
+          "comments": 0
+        },
+        {
+          "number": 10629,
+          "title": "[feature]: Reuse project and tab membership when searching Pages",
+          "url": "https://github.com/makeplane/plane/issues/10629",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-12T17:12:34Z",
+          "comments": 0
+        },
+        {
+          "number": 10625,
+          "title": "[feature]: Use the existing intake_id when serializing the public Intake list",
+          "url": "https://github.com/makeplane/plane/issues/10625",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-12T16:28:56Z",
+          "comments": 0
+        },
+        {
+          "number": 10624,
+          "title": "[feature]: Avoid loading document bodies in project Page and revision lists",
+          "url": "https://github.com/makeplane/plane/issues/10624",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-12T16:28:37Z",
           "comments": 0
         }
       ],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00",
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
       "contributing_url": "https://github.com/makeplane/plane/blob/preview/CONTRIBUTING.md",
-      "last_merged_pr_at": "2026-12-09T09:01:09Z",
-      "recent_merged_prs": 3,
-      "activity_checked_at": "2026-12-09T15:33:53.930493+00:00"
+      "last_merged_pr_at": "2026-12-13T08:06:38Z",
+      "recent_merged_prs": 9,
+      "activity_checked_at": "2026-12-13T16:46:34.620227+00:00"
     },
     {
       "full_name": "mem0ai/mem0",
@@ -3231,190 +3407,34 @@
       "license": "Apache-2.0",
       "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
       "language": "Python",
-      "stars": 70391,
+      "stars": 70433,
       "last_push": "2026-12-11T12:50:25Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
       "company_name": "Mem0",
       "company_url": "https://mem0.ai",
       "product_category": "AI memory",
       "issues": [
         {
-          "number": 8273,
-          "title": "bug(server): failed POST /configure mutates _current_config before Memory.from_config(), poisoning GET /configure and subsequent updates",
-          "url": "https://github.com/mem0ai/mem0/issues/8273",
-          "labels": [
-            "rest-api"
-          ],
-          "beginner": false,
-          "updated_at": "2026-12-09T15:00:36Z",
-          "comments": 1
-        },
-        {
-          "number": 8272,
-          "title": "bug(vector_stores/supabase): __init__ rebuilds index on every startup and get()/delete() pass 1-tuples to vecs",
-          "url": "https://github.com/mem0ai/mem0/issues/8272",
-          "labels": [
-            "vector-store"
-          ],
-          "beginner": false,
-          "updated_at": "2026-12-09T14:27:39Z",
-          "comments": 0
-        },
-        {
-          "number": 8266,
-          "title": "bug(cli): `init` as payload token breaks `--agent` passthrough (`mem0 add init --agent` fails)",
-          "url": "https://github.com/mem0ai/mem0/issues/8266",
-          "labels": [
-            "sdk-python"
-          ],
-          "beginner": false,
-          "updated_at": "2026-12-09T09:05:34Z",
-          "comments": 0
-        },
-        {
-          "number": 8264,
-          "title": "bug(cli): import exits 0 even when every memory fails, and per-item error details are swallowed",
-          "url": "https://github.com/mem0ai/mem0/issues/8264",
-          "labels": [
-            "sdk-python"
-          ],
-          "beginner": false,
-          "updated_at": "2026-12-09T06:30:54Z",
-          "comments": 0
-        },
-        {
-          "number": 8258,
-          "title": "Python OSS: `add(infer=True)` stores byte-identical memories when the earlier copy falls outside the top-10 retrieval window that feeds the md5 hash dedup",
-          "url": "https://github.com/mem0ai/mem0/issues/8258",
-          "labels": [
-            "sdk-python"
-          ],
-          "beginner": false,
-          "updated_at": "2026-12-09T06:19:39Z",
-          "comments": 1
-        },
-        {
-          "number": 8087,
-          "title": "bug(vector-store): Milvus keyword search inverts BM25 relevance scores under the default L2 metric (Python + TS SDKs)",
-          "url": "https://github.com/mem0ai/mem0/issues/8087",
-          "labels": [
-            "vector-store"
-          ],
-          "beginner": false,
-          "updated_at": "2026-12-09T06:19:20Z",
-          "comments": 5
-        },
-        {
-          "number": 8246,
-          "title": "bug(cli): telemetry subprocess writes config.json non-atomically — concurrent reads and interrupted writes corrupt it and every command then crashes with a raw traceback",
-          "url": "https://github.com/mem0ai/mem0/issues/8246",
-          "labels": [
-            "sdk-python",
-            "cli"
-          ],
-          "beginner": false,
-          "updated_at": "2026-12-09T06:14:19Z",
-          "comments": 0
-        },
-        {
-          "number": 8262,
-          "title": "feat: add Floo as a Postgres vector store provider",
-          "url": "https://github.com/mem0ai/mem0/issues/8262",
+          "number": 8316,
+          "title": "bug(vector_stores/chroma): a nested $and or $or in filters is translated as a metadata field, so the query fails",
+          "url": "https://github.com/mem0ai/mem0/issues/8316",
           "labels": [
             "sdk-python",
             "vector-store"
           ],
           "beginner": false,
-          "updated_at": "2026-12-09T03:45:49Z",
-          "comments": 0
-        },
-        {
-          "number": 8260,
-          "title": "bug(vector_stores/milvus): non-finite float filters render invalid expressions (nan/inf)",
-          "url": "https://github.com/mem0ai/mem0/issues/8260",
-          "labels": [
-            "vector-store"
-          ],
-          "beginner": false,
-          "updated_at": "2026-12-09T03:07:29Z",
-          "comments": 0
-        },
-        {
-          "number": 8248,
-          "title": "bug(vector_stores/milvus): boolean metadata filters are rendered as Python True/False instead of canonical lowercase literals",
-          "url": "https://github.com/mem0ai/mem0/issues/8248",
-          "labels": [
-            "bug",
-            "vector-store"
-          ],
-          "beginner": false,
-          "updated_at": "2026-12-09T03:02:39Z",
-          "comments": 0
-        },
-        {
-          "number": 7457,
-          "title": "Self-hosted server can't point LLM and embedder at independent OpenAI-compatible endpoints",
-          "url": "https://github.com/mem0ai/mem0/issues/7457",
-          "labels": [],
-          "beginner": false,
-          "updated_at": "2026-12-09T01:29:30Z",
-          "comments": 1
-        },
-        {
-          "number": 7294,
-          "title": "[mem0-ts] PGVector store has no 'error' listener on its pg Client — server-side connection termination crashes the host process, and the client never reconnects",
-          "url": "https://github.com/mem0ai/mem0/issues/7294",
-          "labels": [
-            "sdk-typescript",
-            "integrations",
-            "plugin"
-          ],
-          "beginner": false,
-          "updated_at": "2026-12-08T10:49:33Z",
-          "comments": 3
-        },
-        {
-          "number": 8254,
-          "title": "[Bug]: Memory and AsyncMemory concurrent partial updates restore stale text and lose metadata",
-          "url": "https://github.com/mem0ai/mem0/issues/8254",
-          "labels": [
-            "sdk-python"
-          ],
-          "beginner": false,
-          "updated_at": "2026-12-08T08:19:23Z",
-          "comments": 0
-        },
-        {
-          "number": 8253,
-          "title": "[Bug]: Milvus partial updates can overwrite a concurrent update with stale vectors",
-          "url": "https://github.com/mem0ai/mem0/issues/8253",
-          "labels": [
-            "vector-store"
-          ],
-          "beginner": false,
-          "updated_at": "2026-12-08T08:19:21Z",
-          "comments": 0
-        },
-        {
-          "number": 8252,
-          "title": "[Bug]: FAISS concurrent inserts swap IDs and searches can return mismatched payloads",
-          "url": "https://github.com/mem0ai/mem0/issues/8252",
-          "labels": [
-            "vector-store"
-          ],
-          "beginner": false,
-          "updated_at": "2026-12-08T08:19:21Z",
+          "updated_at": "2026-12-13T11:35:40Z",
           "comments": 0
         }
       ],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00",
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
       "contributing_url": "https://github.com/mem0ai/mem0/blob/main/CONTRIBUTING.md",
       "last_merged_pr_at": "2026-12-08T15:35:57Z",
       "recent_merged_prs": 1,
-      "activity_checked_at": "2026-12-09T15:33:53.930493+00:00"
+      "activity_checked_at": "2026-12-13T16:46:34.620227+00:00"
     },
     {
       "full_name": "onlook-dev/onlook",
@@ -3429,16 +3449,25 @@
       "license": "Apache-2.0",
       "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.",
       "language": "TypeScript",
-      "stars": 28285,
-      "last_push": "2026-12-12T16:11:58Z",
+      "stars": 28305,
+      "last_push": "2026-12-13T07:47:33Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
       "company_name": "Onlook",
       "company_url": "https://onlook.com",
       "product_category": "Design and frontend",
       "issues": [
+        {
+          "number": 3264,
+          "title": "feat: support ACP (Agent Client Protocol) backends — working Antigravity (agy acp) prototype",
+          "url": "https://github.com/onlook-dev/onlook/issues/3264",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-11T07:14:29Z",
+          "comments": 1
+        },
         {
           "number": 3300,
           "title": "Chat agent ignores the project's `.mcp.json` unless the `connectors` flag is on",
@@ -3455,15 +3484,6 @@
           "labels": [],
           "beginner": false,
           "updated_at": "2026-12-04T13:38:06Z",
-          "comments": 0
-        },
-        {
-          "number": 3264,
-          "title": "feat: support ACP (Agent Client Protocol) backends — working Antigravity (agy acp) prototype",
-          "url": "https://github.com/onlook-dev/onlook/issues/3264",
-          "labels": [],
-          "beginner": false,
-          "updated_at": "2026-12-02T12:09:36Z",
           "comments": 0
         },
         {
@@ -3548,11 +3568,11 @@
           "comments": 0
         }
       ],
-      "issues_checked_at": "2026-12-09T15:33:53.930493+00:00",
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
       "contributing_url": "https://github.com/onlook-dev/onlook/blob/main/CONTRIBUTING.md",
-      "last_merged_pr_at": "2026-12-09T00:03:59Z",
+      "last_merged_pr_at": "2026-12-12T19:52:28Z",
       "recent_merged_prs": 10,
-      "activity_checked_at": "2026-12-09T15:33:53.930493+00:00"
+      "activity_checked_at": "2026-12-13T16:46:34.620227+00:00"
     },
     {
       "full_name": "openobserve/openobserve",
@@ -3567,11 +3587,11 @@
       "license": "AGPL-3.0",
       "description": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch with 140x lower storage costs and single binary deployment.",
       "language": "TypeScript",
-      "stars": 23398,
-      "last_push": "2026-12-12T15:51:14Z",
+      "stars": 23405,
+      "last_push": "2026-12-13T16:43:37Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
       "company_name": "OpenObserve",
       "company_url": "https://openobserve.ai",
@@ -3909,7 +3929,7 @@
       "stars": 1663,
       "last_push": "2026-12-07T23:27:00Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "issues": [
         {
           "number": 50,
@@ -3959,6 +3979,35 @@
       "default_branch": "development"
     },
     {
+      "full_name": "scalekit-inc/nodejs-example-apps",
+      "organization": "scalekit-inc",
+      "org_name": "Scalekit Inc",
+      "location": "",
+      "india_verified": false,
+      "bengaluru": false,
+      "source": "Company website link",
+      "repo_url": "https://github.com/scalekit-inc/nodejs-example-apps",
+      "org_url": "https://github.com/scalekit-inc",
+      "license": "MIT",
+      "description": "Node.js authentication examples with Scalekit: Express SSO, Firebase, admin portal embed and more",
+      "language": "JavaScript",
+      "stars": 0,
+      "last_push": "2026-12-10T12:31:20Z",
+      "default_branch": "main",
+      "issues_enabled": true,
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
+      "company_linked": true,
+      "company_name": "Scalekit",
+      "company_url": "https://www.scalekit.com",
+      "company_link_evidence": "https://www.scalekit.com",
+      "issues": [],
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
+      "contributing_url": "https://github.com/scalekit-inc/nodejs-example-apps/contribute",
+      "last_merged_pr_at": "2026-12-09T08:13:26Z",
+      "recent_merged_prs": 2,
+      "activity_checked_at": "2026-12-13T16:46:34.620227+00:00"
+    },
+    {
       "full_name": "scalekit-inc/scalekit-mcp-server",
       "organization": "scalekit-inc",
       "org_name": "Scalekit Inc",
@@ -4000,11 +4049,11 @@
       "license": "MIT",
       "description": "Node.js SDK for Scalekit — auth stack for agents. SAML, OIDC, SCIM, MCP Auth, agent auth, tool-calling.",
       "language": "TypeScript",
-      "stars": 10,
-      "last_push": "2026-12-05T04:08:25Z",
+      "stars": 9,
+      "last_push": "2026-12-09T12:45:26Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-08T03:57:14.627074+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "company_linked": true,
       "company_name": "Scalekit",
       "company_url": "https://www.scalekit.com",
@@ -4039,11 +4088,11 @@
       "license": "MIT",
       "description": "Python SDK for Scalekit — auth stack for agents. SAML, OIDC, SCIM, MCP Auth, agent auth, tool-calling.",
       "language": "Python",
-      "stars": 77,
-      "last_push": "2026-12-05T04:08:18Z",
+      "stars": 78,
+      "last_push": "2026-12-09T22:55:25Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-08T03:57:14.627074+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "company_linked": true,
       "company_name": "Scalekit",
       "company_url": "https://www.scalekit.com",
@@ -4068,11 +4117,11 @@
       "license": "MIT",
       "description": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.",
       "language": "TypeScript",
-      "stars": 32180,
-      "last_push": "2026-12-12T05:02:33Z",
+      "stars": 32192,
+      "last_push": "2026-12-13T01:20:10Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
       "company_name": "Supermemory",
       "company_url": "https://supermemory.ai",
@@ -4221,6 +4270,64 @@
       "activity_checked_at": "2026-12-11T18:45:52.470403+00:00"
     },
     {
+      "full_name": "thesysdev/appless",
+      "organization": "thesysdev",
+      "org_name": "Thesys",
+      "location": "United States of America",
+      "india_verified": false,
+      "bengaluru": false,
+      "source": "Company website link",
+      "repo_url": "https://github.com/thesysdev/appless",
+      "org_url": "https://github.com/thesysdev",
+      "license": "MIT",
+      "description": "What if your phone had no apps",
+      "language": "TypeScript",
+      "stars": 580,
+      "last_push": "2026-12-11T07:33:33Z",
+      "default_branch": "main",
+      "issues_enabled": true,
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
+      "company_linked": true,
+      "company_name": "Thesys",
+      "company_url": "https://www.thesys.dev",
+      "company_link_evidence": "https://www.thesys.dev",
+      "issues": [],
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
+      "contributing_url": "https://github.com/thesysdev/appless/contribute",
+      "last_merged_pr_at": "2026-09-16T13:32:59Z",
+      "recent_merged_prs": 0,
+      "activity_checked_at": "2026-12-13T16:46:34.620227+00:00"
+    },
+    {
+      "full_name": "thesysdev/generative-ui-bench",
+      "organization": "thesysdev",
+      "org_name": "Thesys",
+      "location": "United States of America",
+      "india_verified": false,
+      "bengaluru": false,
+      "source": "Company website link",
+      "repo_url": "https://github.com/thesysdev/generative-ui-bench",
+      "org_url": "https://github.com/thesysdev",
+      "license": "MIT",
+      "description": "Generative UI benchmark ",
+      "language": "TypeScript",
+      "stars": 23,
+      "last_push": "2026-12-11T06:39:20Z",
+      "default_branch": "main",
+      "issues_enabled": true,
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
+      "company_linked": true,
+      "company_name": "Thesys",
+      "company_url": "https://www.thesys.dev",
+      "company_link_evidence": "https://www.thesys.dev",
+      "issues": [],
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
+      "contributing_url": "https://github.com/thesysdev/generative-ui-bench/contribute",
+      "last_merged_pr_at": "2026-12-11T06:39:20Z",
+      "recent_merged_prs": 2,
+      "activity_checked_at": "2026-12-13T16:46:34.620227+00:00"
+    },
+    {
       "full_name": "thesysdev/open-intelligent-ui",
       "organization": "thesysdev",
       "org_name": "Thesys",
@@ -4310,11 +4417,11 @@
       "license": "MIT",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "stars": 18668,
-      "last_push": "2026-12-06T10:48:14Z",
+      "stars": 23339,
+      "last_push": "2026-12-13T15:18:38Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-06T11:00:15.668349+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "company_linked": true,
       "company_name": "Thesys",
       "company_url": "https://www.thesys.dev",
@@ -4515,10 +4622,10 @@
       "license": "AGPL-3.0",
       "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
       "language": "HTML",
-      "stars": 41383,
+      "stars": 41386,
       "last_push": "2026-12-12T06:23:15Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "issues": [],
       "issues_checked_at": "2026-12-12T17:27:15.177947+00:00",
       "default_branch": "main",
@@ -4544,11 +4651,11 @@
       "license": "Apache-2.0",
       "description": "Trigger.dev – build and deploy durable AI agents and workflows",
       "language": "TypeScript",
-      "stars": 16947,
-      "last_push": "2026-12-12T07:26:55Z",
+      "stars": 16949,
+      "last_push": "2026-12-13T16:42:43Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
       "company_name": "Trigger.dev",
       "company_url": "https://trigger.dev",
@@ -4709,11 +4816,11 @@
       "license": "Apache-2.0",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 83603,
-      "last_push": "2026-12-12T17:26:56Z",
+      "stars": 83802,
+      "last_push": "2026-12-13T16:44:37Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
       "company_name": "Unsloth",
       "company_url": "https://unsloth.ai",
@@ -4872,10 +4979,10 @@
       "description": "Helm Values Manager is a Helm plugin designed to simplify configuration and secret management across multiple Kubernetes deployments. It provides an intuitive CLI to define, validate, and securely store configuration values for Helm-based applications.",
       "language": "Python",
       "stars": 2,
-      "last_push": "2026-11-16T19:23:17Z",
+      "last_push": "2026-12-07T20:03:57Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-06T22:20:42.148320+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "company_linked": true,
       "company_name": "Zipstack",
       "company_url": "https://unstract.com",
@@ -4894,19 +5001,19 @@
       "location": "",
       "india_verified": false,
       "bengaluru": false,
-      "source": "Curated project",
+      "source": "Company website link",
       "repo_url": "https://github.com/Zipstack/unstract",
       "org_url": "https://github.com/Zipstack",
       "license": "AGPL-3.0",
       "description": "LLM-Driven Extraction of Unstructured Data — Built for API Deployments & ETL Pipeline Workflows",
       "language": "Python",
-      "stars": 7507,
+      "stars": 7509,
       "last_push": "2026-12-12T11:18:03Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
       "startup_project": true,
-      "company_name": "Unstract",
+      "company_name": "Zipstack",
       "company_url": "https://unstract.com",
       "product_category": "Document AI",
       "issues": [
@@ -4956,9 +5063,38 @@
       "last_merged_pr_at": "2026-11-05T09:40:46Z",
       "recent_merged_prs": 0,
       "activity_checked_at": "2026-12-09T15:33:53.930493+00:00"
+    },
+    {
+      "full_name": "Zipstack/unstract-python-client",
+      "organization": "Zipstack",
+      "org_name": "Zipstack",
+      "location": "",
+      "india_verified": false,
+      "bengaluru": false,
+      "source": "Company website link",
+      "repo_url": "https://github.com/Zipstack/unstract-python-client",
+      "org_url": "https://github.com/Zipstack",
+      "license": "MIT",
+      "description": "Python client for the Unstract LLM-powered structured data extraction platform",
+      "language": "Python",
+      "stars": 6,
+      "last_push": "2026-12-10T08:59:52Z",
+      "default_branch": "main",
+      "issues_enabled": true,
+      "checked_at": "2026-12-13T16:46:34.620227+00:00",
+      "company_linked": true,
+      "company_name": "Zipstack",
+      "company_url": "https://unstract.com",
+      "company_link_evidence": "https://unstract.com/contact/",
+      "issues": [],
+      "issues_checked_at": "2026-12-13T16:46:34.620227+00:00",
+      "contributing_url": "https://github.com/Zipstack/unstract-python-client/contribute",
+      "last_merged_pr_at": "2026-09-18T10:29:07Z",
+      "recent_merged_prs": 0,
+      "activity_checked_at": "2026-12-13T16:46:34.620227+00:00"
     }
   ],
   "errors": [],
   "organizations": 58,
-  "pending_organizations": 94
+  "pending_organizations": 97
 }
