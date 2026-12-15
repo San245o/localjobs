@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-14T17:59:41.270057+00:00",
+  "checked_at": "2026-12-15T12:00:46.721906+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
       "url": "https://github.com/ConorsCode/open-jobs-data",
       "license": "MIT",
       "status": "ok",
-      "snapshot_at": "2026-12-13T20:41:32.646Z",
-      "rows_scanned": 33814,
-      "accepted": 16,
+      "snapshot_at": "2026-12-15T00:02:16.476Z",
+      "rows_scanned": 33613,
+      "accepted": 15,
       "stale_local_rows": 0,
       "malformed_local_rows": 0
     },
@@ -28,8 +28,12 @@
       "targets": 103,
       "boards_checked": 100,
       "boards_reached": 88,
-      "accepted": 36,
+      "accepted": 37,
       "failures": [
+        {
+          "board": "workable:j",
+          "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j?details=true"
+        },
         {
           "board": "ashby:clarisights",
           "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/clarisights"
@@ -51,12 +55,12 @@
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true"
         },
         {
-          "board": "greenhouse:apolloio",
-          "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/apolloio/jobs?content=true"
-        },
-        {
           "board": "greenhouse:atomicwork",
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/atomicwork/jobs?content=true"
+        },
+        {
+          "board": "greenhouse:apolloio",
+          "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/apolloio/jobs?content=true"
         },
         {
           "board": "greenhouse:phonepe",
@@ -67,20 +71,18 @@
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true"
         },
         {
-          "board": "lever:clevertap",
-          "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/clevertap?mode=json&limit=100&skip=0"
-        },
-        {
           "board": "lever:atlan",
           "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/atlan?mode=json&limit=100&skip=0"
         },
         {
-          "board": "lever:veeva",
-          "error": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)"
+          "board": "lever:clevertap",
+          "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/clevertap?mode=json&limit=100&skip=0"
         }
       ],
       "note": "Direct board refresh, independent of the slower company website schedule. A new discovery can have an older posting date."
     }
   ],
-  "errors": []
+  "errors": [],
+  "new_jobs": 2,
+  "reopened_jobs": 0
 }

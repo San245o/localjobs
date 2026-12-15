@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:59:41.270057+00:00",
+  "generated_at": "2026-12-15T12:00:46.721906+00:00",
   "companies": [
     {
       "id": "c7aa29c0742b2ca42b0d",
@@ -60758,6 +60758,15 @@
       "discovery_source": "Live board watch · employer website unresolved",
       "discovery_url": "https://github.com/ConorsCode/open-jobs-data",
       "excluded": false
+    },
+    {
+      "id": "1f797d5d5705ec00366b",
+      "name": "Toast",
+      "website": "https://boards.greenhouse.io/toast",
+      "feed_only": true,
+      "crawl_status": "board only",
+      "discovery_source": "Live board watch · employer website unresolved",
+      "discovery_url": "https://github.com/ConorsCode/open-jobs-data"
     }
   ]
 }
