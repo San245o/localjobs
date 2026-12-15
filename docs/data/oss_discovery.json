@@ -1,10 +1,5 @@
 {
   "pending": [
-    "practo",
-    "parseablehq",
-    "dezifi-ai",
-    "Build-With-Sumit",
-    "grocyb",
     "Globussoft-Technologies",
     "palarixone",
     "sa-fet",
@@ -116,8 +111,8 @@
     "manyxlabs": "2026-11-29T05:59:45.497736+00:00",
     "scalekit-inc": "2026-12-13T16:46:34.620227+00:00",
     "gumlet": "2026-12-14T18:08:39.674503+00:00",
-    "practo": "2026-11-29T06:09:30.846594+00:00",
-    "parseablehq": "2026-11-29T06:09:30.846594+00:00",
+    "practo": "2026-12-15T22:27:34.320730+00:00",
+    "parseablehq": "2026-12-15T22:27:34.320730+00:00",
     "goodmorrowtech": "2026-11-29T06:09:30.846594+00:00",
     "app-flybi-space": "2026-11-29T06:09:30.846594+00:00",
     "thesysdev": "2026-12-13T16:46:34.620227+00:00",
@@ -144,7 +139,7 @@
     "bengalurutechweek": "2026-11-30T12:24:58.644175+00:00",
     "deplexo": "2026-11-30T12:24:58.644175+00:00",
     "mithtech-bengaluru": "2026-11-30T12:24:58.644175+00:00",
-    "technobyte-in": "2026-12-01T05:09:34.261356+00:00",
+    "technobyte-in": "2026-12-15T22:27:34.320730+00:00",
     "ramsio-digital": "2026-12-01T05:09:34.261356+00:00",
     "novalabs-in": "2026-12-01T05:09:34.261356+00:00",
     "t25apps": "2026-12-01T05:09:34.261356+00:00",
@@ -234,7 +229,10 @@
     "p95labs": "2026-12-12T17:27:15.177947+00:00",
     "ceisium": "2026-12-12T17:27:15.177947+00:00",
     "midalaxy": "2026-12-12T17:27:15.177947+00:00",
-    "valtors": "2026-12-12T17:27:15.177947+00:00"
+    "valtors": "2026-12-12T17:27:15.177947+00:00",
+    "dezifi-ai": "2026-12-15T22:27:34.320730+00:00",
+    "build-with-sumit": "2026-12-15T22:27:34.320730+00:00",
+    "grocyb": "2026-12-15T22:27:34.320730+00:00"
   },
   "finished": {},
   "query_index": 2,
@@ -264,7 +262,7 @@
     "scalekit-inc": {
       "login": "scalekit-inc",
       "evidence_url": "https://www.scalekit.com",
-      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_seen": "2026-12-15T22:09:21.066457+00:00",
       "company": "Scalekit",
       "website": "https://www.scalekit.com"
     },
@@ -285,7 +283,7 @@
     "thesysdev": {
       "login": "thesysdev",
       "evidence_url": "https://www.thesys.dev",
-      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_seen": "2026-12-15T22:09:21.066457+00:00",
       "company": "Thesys",
       "website": "https://www.thesys.dev"
     },
@@ -306,7 +304,7 @@
     "razorpay": {
       "login": "razorpay",
       "evidence_url": "https://razorpay.com/careers/",
-      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_seen": "2026-12-15T22:09:21.066457+00:00",
       "company": "Razorpay",
       "website": "https://razorpay.com"
     },
@@ -334,7 +332,7 @@
     "composiohq": {
       "login": "composiohq",
       "evidence_url": "https://composio.dev/contact?cta_placement=toolkit-job_search-hero-demo&subject=Demo+request%3A+Job+Search+integration",
-      "last_seen": "2026-12-13T16:40:48.526999+00:00",
+      "last_seen": "2026-12-15T22:09:21.066457+00:00",
       "company": "Composio",
       "website": "https://composio.dev"
     },
@@ -383,7 +381,7 @@
     "bytebeamio": {
       "login": "bytebeamio",
       "evidence_url": "https://www.bytebeam.io",
-      "last_seen": "2026-12-06T22:04:17.729547+00:00",
+      "last_seen": "2026-12-15T22:09:21.066457+00:00",
       "company": "Bytebeam",
       "website": "https://www.bytebeam.io"
     },
@@ -397,7 +395,7 @@
     "postmanlabs": {
       "login": "postmanlabs",
       "evidence_url": "https://www.postman.com/jp/ai/contact-sales/",
-      "last_seen": "2026-12-07T12:07:57.030913+00:00",
+      "last_seen": "2026-12-15T22:09:21.066457+00:00",
       "company": "Postman",
       "website": "https://www.postman.com"
     },
