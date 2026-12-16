@@ -1,7 +1,34 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T22:09:21.066457+00:00",
+  "generated_at": "2026-12-16T05:57:34.593958+00:00",
   "jobs": [
+    {
+      "id": "19f44d456cd6239ea9e0",
+      "company_id": "48925bf3ac500aeb696f",
+      "company": "Glean",
+      "title": "Software Engineer - Support Tools",
+      "location": "Bangalore, India",
+      "level": "0–1 year eligible",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4536272005",
+      "source": "greenhouse:gleanwork",
+      "posted_at": "2025-03-04T03:38:01-05:00",
+      "employment_type": "",
+      "excerpt": "About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry’s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, Glean gives organizations the infrastructure to govern, scale, and customize AI across their entire business - without vendor lock-in or costly implementation cycles. At its core, Glean is redefining how enterprises find, use, and act on knowledge. Its Enterprise Graph and Personal Knowledge Graph map the relationships between people, content, and activity, delivering deeply personalized, context-aware responses for every ",
+      "emails": [],
+      "status": "open",
+      "review_required": true,
+      "verification": "community board lead",
+      "upstream_source": {
+        "name": "Community board registry",
+        "url": "https://github.com/ConorsCode/open-jobs-data",
+        "license": "MIT",
+        "note": "Community board association; confirm employer identity."
+      },
+      "first_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 0
+    },
     {
       "id": "f8e86b6b7d1752110a3e",
       "company_id": "ab4a0b88ab20cb86e8cc",
@@ -46,8 +73,8 @@
       },
       "first_seen": "2026-12-15T12:00:46.721906+00:00",
       "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 0
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 1
     },
     {
       "id": "18cc8b95c2ac4dcfbec9",
@@ -66,8 +93,8 @@
       "review_required": false,
       "verification": "company source",
       "first_seen": "2026-12-15T12:00:46.721906+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -107,8 +134,8 @@
       "review_required": false,
       "verification": "company source",
       "first_seen": "2026-12-14T14:07:15.991214+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -154,8 +181,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-13T16:40:48.526999+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -210,8 +237,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-11T18:41:36.989883+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -278,8 +305,8 @@
       },
       "first_seen": "2026-12-11T18:41:36.989883+00:00",
       "last_seen": "2026-12-13T21:38:40.463967+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 4,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 5,
       "closed_at": "2026-12-14T17:59:41.270057+00:00"
     },
     {
@@ -385,8 +412,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-10T09:40:00.036438+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -412,8 +439,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-10T09:40:00.036438+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -474,8 +501,8 @@
       "verification": "company source",
       "first_seen": "2026-12-09T15:30:22.203365+00:00",
       "last_seen": "2026-12-09T21:00:50.803099+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 13,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 14,
       "closed_at": "2026-12-11T05:53:18.587856+00:00"
     },
     {
@@ -551,8 +578,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-07T12:07:57.030913+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -578,8 +605,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-07T12:07:57.030913+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -640,8 +667,8 @@
       "verification": "company source",
       "first_seen": "2026-12-07T12:07:57.030913+00:00",
       "last_seen": "2026-12-09T05:47:39.392154+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 16,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 17,
       "closed_at": "2026-12-09T21:00:50.803099+00:00"
     },
     {
@@ -687,8 +714,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-06T20:32:22.272140+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -962,8 +989,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-04T17:26:29.748759+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -1009,8 +1036,8 @@
       },
       "first_seen": "2026-12-04T08:41:44.214611+00:00",
       "last_seen": "2026-12-13T21:38:40.463967+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 4,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 5,
       "closed_at": "2026-12-14T17:59:41.270057+00:00"
     },
     {
@@ -1060,8 +1087,8 @@
       "verification": "company source",
       "first_seen": "2026-12-03T10:40:28.617465+00:00",
       "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 23,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 24,
       "closed_at": "2026-12-07T13:28:07.960710+00:00"
     },
     {
@@ -1087,8 +1114,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-02T15:09:03.277134+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -1115,8 +1142,8 @@
       },
       "first_seen": "2026-12-02T06:09:08.780175+00:00",
       "last_seen": "2026-12-07T13:28:07.960710+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 21,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 22,
       "closed_at": "2026-12-08T04:24:59.304054+00:00"
     },
     {
@@ -1142,8 +1169,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T16:11:37.283130+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -1170,8 +1197,8 @@
       },
       "first_seen": "2026-12-01T16:11:37.283130+00:00",
       "last_seen": "2026-12-13T21:38:40.463967+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 4,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 5,
       "closed_at": "2026-12-14T17:59:41.270057+00:00"
     },
     {
@@ -1198,8 +1225,8 @@
       },
       "first_seen": "2026-12-01T16:11:37.283130+00:00",
       "last_seen": "2026-12-02T06:09:08.780175+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 41,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 42,
       "closed_at": "2026-12-03T10:40:28.617465+00:00"
     },
     {
@@ -1226,8 +1253,8 @@
       },
       "first_seen": "2026-12-01T16:11:37.283130+00:00",
       "last_seen": "2026-12-01T16:16:25.653972+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 42,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 43,
       "closed_at": "2026-12-02T15:09:03.277134+00:00"
     },
     {
@@ -1254,8 +1281,8 @@
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
       "last_seen": "2026-12-09T05:47:39.392154+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 16,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 17,
       "closed_at": "2026-12-09T21:00:50.803099+00:00"
     },
     {
@@ -1281,8 +1308,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -1308,8 +1335,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -1336,8 +1363,8 @@
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
       "last_seen": "2026-12-09T21:00:50.803099+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 14,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 15,
       "closed_at": "2026-12-10T17:18:23.885804+00:00"
     },
     {
@@ -1358,8 +1385,8 @@
       "verification": "company source",
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
       "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 23,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 24,
       "closed_at": "2026-12-07T13:28:07.960710+00:00"
     },
     {
@@ -1385,8 +1412,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -1407,8 +1434,8 @@
       "verification": "company source",
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
       "last_seen": "2026-12-02T06:09:08.780175+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 41,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 42,
       "closed_at": "2026-12-03T10:40:28.617465+00:00"
     },
     {
@@ -1434,8 +1461,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -1461,8 +1488,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -1488,8 +1515,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -1515,8 +1542,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-12-01T15:57:19.233689+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -1545,8 +1572,8 @@
       "review_required": false,
       "verification": "company source",
       "first_seen": "2026-11-29T10:59:14.468311+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -1749,8 +1776,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -1808,8 +1835,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -1828,18 +1855,18 @@
       "status": "open",
       "review_required": true,
       "verification": "community snapshot",
-      "observed_at": "2026-12-15T00:01:40.617Z",
+      "observed_at": "2026-12-16T01:46:36.175Z",
       "upstream_source": {
         "name": "ConorsCode/open-jobs-data",
         "url": "https://github.com/ConorsCode/open-jobs-data",
         "license": "MIT",
         "platform": "greenhouse",
         "job_id": "8281055",
-        "observed_at": "2026-12-15T00:01:40.617Z"
+        "observed_at": "2026-12-16T01:46:36.175Z"
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -1897,8 +1924,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -1924,8 +1951,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -1976,8 +2003,8 @@
       "verification": "company source",
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
       "last_seen": "2026-12-07T02:34:10.577657+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 23,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 24,
       "closed_at": "2026-12-07T13:28:07.960710+00:00"
     },
     {
@@ -2004,8 +2031,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -2032,8 +2059,8 @@
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
       "last_seen": "2026-12-14T17:59:41.270057+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 2,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 3,
       "closed_at": "2026-12-15T22:09:21.066457+00:00"
     },
     {
@@ -2060,8 +2087,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -2087,8 +2114,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -2115,8 +2142,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -2143,8 +2170,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -2170,8 +2197,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -2230,8 +2257,8 @@
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
       "last_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 46,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 47,
       "closed_at": "2026-12-01T15:57:19.233689+00:00"
     },
     {
@@ -2290,8 +2317,8 @@
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
       "last_seen": "2026-12-03T17:19:37.195201+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 38,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 39,
       "closed_at": "2026-12-04T09:41:32.253334+00:00"
     },
     {
@@ -2317,8 +2344,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0,
       "closed_at": "2026-12-08T04:24:59.304054+00:00",
       "reopened_at": "2026-12-11T18:41:36.989883+00:00"
@@ -2347,8 +2374,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -2375,8 +2402,8 @@
         "note": "Community board association; confirm employer identity."
       },
       "first_seen": "2026-11-29T06:00:04.551566+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0
     },
     {
@@ -2530,8 +2557,8 @@
       ],
       "status": "open",
       "first_seen": "2026-11-29T05:05:55.129792+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0,
       "review_required": false,
       "verification": "company source"
@@ -2934,8 +2961,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:42:15.655479+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0,
       "review_required": false,
       "verification": "company source"
@@ -2955,8 +2982,8 @@
       "emails": [],
       "status": "open",
       "first_seen": "2026-11-28T15:42:15.655479+00:00",
-      "last_seen": "2026-12-15T22:09:21.066457+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
+      "last_seen": "2026-12-16T05:57:34.593958+00:00",
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
       "missing_checks": 0,
       "review_required": false,
       "verification": "company source"
@@ -3122,8 +3149,8 @@
       "status": "closed",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
       "last_seen": "2026-11-29T21:56:57.659430+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 46,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 47,
       "review_required": false,
       "verification": "company source",
       "closed_at": "2026-12-01T15:57:19.233689+00:00"
@@ -3768,8 +3795,8 @@
       "status": "closed",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
       "last_seen": "2026-12-02T06:09:08.780175+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 41,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 42,
       "review_required": false,
       "verification": "company source",
       "closed_at": "2026-12-03T10:40:28.617465+00:00"
@@ -3837,8 +3864,8 @@
       "status": "closed",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
       "last_seen": "2026-11-29T21:56:57.659430+00:00",
-      "last_checked": "2026-12-15T22:09:21.066457+00:00",
-      "missing_checks": 46,
+      "last_checked": "2026-12-16T05:57:34.593958+00:00",
+      "missing_checks": 47,
       "review_required": false,
       "verification": "company source",
       "closed_at": "2026-12-01T15:57:19.233689+00:00"
@@ -3864,7 +3891,7 @@
     }
   ],
   "latest_new_ids": [
-    "f8e86b6b7d1752110a3e"
+    "19f44d456cd6239ea9e0"
   ],
   "latest_reopened_ids": []
 }
