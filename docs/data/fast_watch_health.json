@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T17:15:07.966170+00:00",
+  "checked_at": "2026-12-17T00:05:38.756565+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
@@ -27,8 +27,8 @@
       "status": "ok",
       "targets": 103,
       "boards_checked": 100,
-      "boards_reached": 86,
-      "accepted": 36,
+      "boards_reached": 87,
+      "accepted": 33,
       "failures": [
         {
           "board": "workable:j",
@@ -45,10 +45,6 @@
         {
           "board": "ashby:jupiter",
           "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/jupiter"
-        },
-        {
-          "board": "ashby:openai",
-          "error": "Response exceeds 15 MB"
         },
         {
           "board": "ashby:volopay",
@@ -83,7 +79,7 @@
           "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/clevertap?mode=json&limit=100&skip=0"
         },
         {
-          "board": "lever:veeva",
+          "board": "lever:cred",
           "error": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)"
         }
       ],
