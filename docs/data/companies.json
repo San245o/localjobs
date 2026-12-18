@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:36:30.479832+00:00",
+  "generated_at": "2026-12-18T08:46:50.577093+00:00",
   "companies": [
     {
       "id": "c7aa29c0742b2ca42b0d",
@@ -2790,14 +2790,14 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.sarvam.ai",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "emails": [
         {
           "address": "careers@sarvam.ai",
           "source_url": "https://jobs.ashbyhq.com/sarvam/9f15eec1-96c9-440f-8baf-dcb8b3d55568",
           "evidence": "careers@sarvam.ai · sarvam.ai",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -2816,9 +2816,9 @@
         }
       ],
       "pages_checked": 11,
-      "board_roles": 46,
+      "board_roles": 45,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00",
+      "last_success": "2026-12-18T08:46:50.577093+00:00",
       "excluded": false,
       "browser_gain": {
         "pages": 0,
@@ -2830,10 +2830,10 @@
         {
           "login": "sarvamai",
           "evidence_url": "https://www.sarvam.ai/careers/jobs/15f54391-eff9-4775-9846-76449ec615b4",
-          "last_seen": "2026-12-14T17:59:41.270057+00:00"
+          "last_seen": "2026-12-18T08:46:50.577093+00:00"
         }
       ],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00"
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "name": "Scapia",
@@ -14141,7 +14141,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-28T16:42:48.925821+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -14154,7 +14154,7 @@
           "source_url": "https://thinkingforks.com/careers-work-with-us/",
           "evidence": "Apply now",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-12-06T22:04:17.729547+00:00"
         }
       ],
@@ -14172,9 +14172,9 @@
       "pages_checked": 4,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00",
+      "last_success": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00"
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "f194924a2baebe7a68f4",
@@ -31526,7 +31526,7 @@
       "location": "India · role location checked separately",
       "excluded": false,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
       "browser_gain": {
         "pages": 1,
@@ -31540,7 +31540,7 @@
           "source_url": "https://aukerajewellery.com/pages/careers",
           "evidence": "If you don’t see a role that fits just yet, write to us at careers@aukerajewellery.com . Sometimes the right people show up before the role does. Resume and portfolio in the case of design & innovation candidates to be sent to careers@aukerajewellery.com",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T06:13:16.580680+00:00"
         }
       ],
@@ -31562,8 +31562,8 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00",
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "c9bdf3702caeea9e6b73",
@@ -31776,7 +31776,7 @@
       "location": "India · role location checked separately",
       "excluded": false,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
       "browser_gain": {
         "pages": 1,
@@ -31790,7 +31790,7 @@
           "source_url": "https://mokobara.com/",
           "evidence": "Join our team! - careers@mokobara.com",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T06:13:16.580680+00:00"
         }
       ],
@@ -31808,8 +31808,8 @@
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00",
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "9a89fa2693091370a057",
@@ -31971,7 +31971,7 @@
       "location": "India · role location checked separately",
       "excluded": false,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
       "browser_gain": {
         "pages": 1,
@@ -31985,7 +31985,7 @@
           "source_url": "https://www.scaler.com/careers/entrepreneur-in-residence-eir-gtm",
           "evidence": "Short note explaining your background, why this role, why now with Resume to: Hiring Manager : manmeet@scaler.com People Team : tanya.pandey@scaler.com",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T06:13:16.580680+00:00"
         },
         {
@@ -31993,7 +31993,7 @@
           "source_url": "https://www.scaler.com/careers/entrepreneur-in-residence-eir-gtm",
           "evidence": "Short note explaining your background, why this role, why now with Resume to: Hiring Manager : manmeet@scaler.com People Team : tanya.pandey@scaler.com",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T06:13:16.580680+00:00"
         }
       ],
@@ -32002,8 +32002,8 @@
       "pages_checked": 11,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-12-14T17:59:41.270057+00:00",
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "54251d8d0abd353cba14",
@@ -32620,9 +32620,9 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_success_url": "https://capswipe.com/",
       "browser_gain": {
         "pages": 1,
@@ -32636,7 +32636,7 @@
           "source_url": "https://capswipe.com/",
           "evidence": "We’re hiring Business Analysts! Email your resume to hr@capswipe.com !",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T06:13:16.580680+00:00"
         }
       ],
@@ -32662,7 +32662,7 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "e0945c6beed59e181054",
@@ -32976,9 +32976,9 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -32991,7 +32991,7 @@
           "source_url": "https://neridio.com/careers/",
           "evidence": "jobs@neridio.com",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T06:13:16.580680+00:00"
         }
       ],
@@ -33013,7 +33013,7 @@
       "pages_checked": 4,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "dddf7f70acfed9300fa0",
@@ -34627,10 +34627,10 @@
       "location": "Vijayapura, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
       "browser_gain": {
-        "pages": 1,
+        "pages": 0,
         "jobs": 0,
         "contacts": 0,
         "boards": 0
@@ -34648,13 +34648,13 @@
       "boards": [],
       "errors": [
         {
-          "url": "http://triwits.com/sitemap.xml",
-          "error": "DTD/entity declaration not allowed"
+          "url": "http://triwits.com",
+          "error": "HTTPSConnectionPool(host='www.triwits.com', port=443): Read timed out. (read timeout=15)"
         }
       ],
-      "pages_checked": 6,
+      "pages_checked": 0,
       "board_roles": 0,
-      "crawl_status": "partial",
+      "crawl_status": "failed",
       "last_success": "2026-12-14T17:59:41.270057+00:00",
       "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00"
     },
@@ -35108,9 +35108,9 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -35123,7 +35123,7 @@
           "source_url": "https://www.ceyis.com/career.html",
           "evidence": "Send your resume to info@ceyis.com",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T06:13:16.580680+00:00"
         }
       ],
@@ -35149,7 +35149,7 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "63684a9c27c024cc689d",
@@ -35403,12 +35403,12 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [
         {
           "login": "tunerlabs",
           "evidence_url": "https://www.tunerlabs.com/contact-us",
-          "last_seen": "2026-12-14T17:59:41.270057+00:00"
+          "last_seen": "2026-12-18T08:46:50.577093+00:00"
         }
       ],
       "browser_gain": {
@@ -35423,7 +35423,7 @@
           "source_url": "https://www.tunerlabs.com/work-with-us",
           "evidence": "Send Your CV Book a Chat With Us",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T06:13:16.580680+00:00"
         }
       ],
@@ -35445,8 +35445,8 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00",
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "7879f205032a6fff9013",
@@ -35643,9 +35643,9 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -35658,7 +35658,7 @@
           "source_url": "https://acrobee.com/",
           "evidence": "Escalations email: hr_manager@acrobee.com",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T06:13:16.580680+00:00"
         }
       ],
@@ -35680,7 +35680,7 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "fa20174493bce8a8e948",
@@ -35832,9 +35832,9 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -35847,7 +35847,7 @@
           "source_url": "https://www.jenudigitech.com/Careers.html",
           "evidence": "Position Application Submit Application 1 Details 2 Resume 3 Review Full Name * Email Address * Phone Number * 🇮🇳 +91 Continue to Resume Drag & drop your CV here Supported file types: PDF, Word (.doc, .docx) filename.pdf 0 KB Remove Back Review Submission Applied Role - Full Name - Email - Phone - Attached CV - Back Submit Application",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T06:13:16.580680+00:00"
         }
       ],
@@ -35877,7 +35877,7 @@
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "ee62666182e22130eed7",
@@ -37444,7 +37444,7 @@
       "location": "",
       "excluded": false,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
       "browser_gain": {
         "pages": 0,
@@ -37458,7 +37458,7 @@
           "source_url": "https://hiverhq.com/careers",
           "evidence": "Send in your resume to jobs@hiverhq.com",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T06:13:16.580680+00:00"
         }
       ],
@@ -37474,7 +37474,7 @@
       "pages_checked": 2,
       "board_roles": 8,
       "crawl_status": "ok",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "8bf311b93580eefc7244",
@@ -37656,7 +37656,7 @@
       "location": "",
       "excluded": false,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
       "browser_gain": {
         "pages": 1,
@@ -37670,7 +37670,7 @@
           "source_url": "https://www.securden.com/careers/talent-acquisition-specialist.html",
           "evidence": "If interested, send your profile to careers@securden.com.",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T06:13:16.580680+00:00"
         }
       ],
@@ -37679,8 +37679,8 @@
       "pages_checked": 11,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-12-14T17:59:41.270057+00:00",
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_success": "2026-12-18T08:46:50.577093+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_career_url": "https://www.securden.com/careers/talent-acquisition-specialist.html"
     },
     {
@@ -37937,9 +37937,9 @@
       "location": "India · role location checked separately",
       "excluded": false,
       "first_seen": "2026-11-29T10:59:14.468311+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -37952,7 +37952,7 @@
           "source_url": "https://etherealmachines.com/careers",
           "evidence": "✉ hr@etherealmachines.com",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T10:59:14.468311+00:00"
         }
       ],
@@ -37970,7 +37970,7 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "5512373126a9675224e8",
@@ -38117,9 +38117,9 @@
       "location": "India · role location checked separately",
       "excluded": false,
       "first_seen": "2026-11-29T10:59:14.468311+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -38132,7 +38132,7 @@
           "source_url": "https://www.newtrace.io/",
           "evidence": "Send Your CV",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T10:59:14.468311+00:00"
         }
       ],
@@ -38154,7 +38154,7 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "fecb171bdcbbceaf424e",
@@ -38526,11 +38526,11 @@
       "location": "India · role location checked separately",
       "excluded": false,
       "first_seen": "2026-11-29T10:59:14.468311+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
-        "pages": 0,
+        "pages": 1,
         "jobs": 0,
         "contacts": 0,
         "boards": 0
@@ -38541,7 +38541,7 @@
           "source_url": "https://www.knowlarity.com/careers",
           "evidence": "Not Matched any profile EMAIL US YOUR RESUME",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T10:59:14.468311+00:00"
         }
       ],
@@ -38554,16 +38554,12 @@
         {
           "url": "https://www.knowlarity.com/join-us",
           "error": "404 Client Error: Not Found for url: https://www.knowlarity.com/join-us"
-        },
-        {
-          "url": "https://www.knowlarity.com/careers",
-          "error": "Browser fallback: BrowserContext.route: \"APIResponse.dispose: Target page, context or browser has been closed\" while running route callback.\nConsider awaiting `await pa"
         }
       ],
       "pages_checked": 9,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "9a395c4957bb78cf5a1b",
@@ -38597,9 +38593,9 @@
       "location": "India · role location checked separately",
       "excluded": false,
       "first_seen": "2026-11-29T10:59:14.468311+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -38612,7 +38608,7 @@
           "source_url": "https://www.mu-sigma.com/career",
           "evidence": "If you’re a student / recent grad, share your resume at DSRecruitment@mu-sigma.com .",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T10:59:14.468311+00:00"
         },
         {
@@ -38620,7 +38616,7 @@
           "source_url": "https://www.mu-sigma.com/career",
           "evidence": "Currently, we do not run any Internship Program but please drop us your resume at DSRecruitment@mu-sigma.com and we will consider applications based on business requirements.",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T10:59:14.468311+00:00"
         }
       ],
@@ -38629,7 +38625,7 @@
       "pages_checked": 7,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "09256b4e571d20c62276",
@@ -38773,9 +38769,9 @@
       "location": "India · role location checked separately",
       "excluded": false,
       "first_seen": "2026-11-29T10:59:14.468311+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -38788,7 +38784,7 @@
           "source_url": "https://wobot.ai/careers",
           "evidence": "Couldn't find the role you're looking for? Share your resume with us on hiring@wobot.ai",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T10:59:14.468311+00:00"
         }
       ],
@@ -38806,7 +38802,7 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "3f8ce191e3d30d4ac29f",
@@ -38915,11 +38911,11 @@
       "location": "",
       "excluded": false,
       "first_seen": "2026-11-29T10:59:14.468311+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
-        "pages": 0,
+        "pages": 1,
         "jobs": 0,
         "contacts": 0,
         "boards": 0
@@ -38930,7 +38926,7 @@
           "source_url": "https://www.matters.ai/careers",
           "evidence": "Email Our Team LinkedIn",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T10:59:14.468311+00:00"
         }
       ],
@@ -38943,16 +38939,12 @@
         {
           "url": "https://www.matters.ai/join-us",
           "error": "404 Client Error: Not Found for url: https://www.matters.ai/join-us"
-        },
-        {
-          "url": "https://www.matters.ai/careers",
-          "error": "Browser fallback: \"APIResponse.dispose: Target page, context or browser has been closed\" while running route callback.\nConsider awaiting `await page.unroute_all(behavio"
         }
       ],
       "pages_checked": 4,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "5e3e7e3c7b4fbe6403ab",
@@ -39074,7 +39066,7 @@
         }
       ],
       "first_seen": "2026-11-29T10:59:14.468311+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
       "browser_gain": {
         "pages": 0,
@@ -39088,15 +39080,15 @@
           "source_url": "https://wisprflow.ai/careers",
           "evidence": "Don’t see a role that fits? Email us your resume at careers@wisprflow.ai and we'll keep you in mind for future opportunities.",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T10:59:14.468311+00:00"
         }
       ],
       "errors": [],
       "pages_checked": 2,
-      "board_roles": 32,
+      "board_roles": 30,
       "crawl_status": "ok",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "af25f0b4c0cfd842b3b7",
@@ -39372,9 +39364,9 @@
       "location": "India · role location checked separately",
       "excluded": false,
       "first_seen": "2026-11-29T21:56:57.659430+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -39387,7 +39379,7 @@
           "source_url": "https://fintellix.com/contact/",
           "evidence": "hr@fintellix.com",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T21:56:57.659430+00:00"
         }
       ],
@@ -39409,7 +39401,7 @@
       "pages_checked": 4,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "4e3afe866249a8d7ace4",
@@ -39510,9 +39502,9 @@
       "location": "India · role location checked separately",
       "excluded": false,
       "first_seen": "2026-11-29T21:56:57.659430+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -39525,7 +39517,7 @@
           "source_url": "https://www.myhubble.money/careers",
           "evidence": "There are no open roles right now. To be considered for future roles, write to apply@myhubble.money . Hubble on LinkedIn",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T21:56:57.659430+00:00"
         }
       ],
@@ -39543,7 +39535,7 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "121407402dc44eeff0ca",
@@ -39643,9 +39635,9 @@
       "location": "India · role location checked separately",
       "excluded": false,
       "first_seen": "2026-11-29T21:56:57.659430+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_career_url": "https://payglocal.in/careers/manager-senior-manager-global-infrastructure-partnerships",
       "browser_gain": {
         "pages": 1,
@@ -39659,7 +39651,7 @@
           "source_url": "https://payglocal.in/careers/manager-senior-manager-global-infrastructure-partnerships",
           "evidence": "Apply",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T21:56:57.659430+00:00"
         }
       ],
@@ -39668,7 +39660,7 @@
       "pages_checked": 11,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "2df0eead08bdb8a59ade",
@@ -39822,11 +39814,11 @@
       "location": "",
       "excluded": false,
       "first_seen": "2026-11-29T21:56:57.659430+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
-        "pages": 0,
+        "pages": 1,
         "jobs": 0,
         "contacts": 0,
         "boards": 0
@@ -39837,7 +39829,7 @@
           "source_url": "https://www.modulushousing.com/careers",
           "evidence": "To apply for this role, email your resume along with your details to talent@modulushousing.com .",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-11-29T21:56:57.659430+00:00"
         }
       ],
@@ -39854,16 +39846,12 @@
         {
           "url": "https://www.modulushousing.com/join-us",
           "error": "404 Client Error: Not Found for url: https://www.modulushousing.com/join-us"
-        },
-        {
-          "url": "https://www.modulushousing.com/careers",
-          "error": "Browser fallback: \"APIResponse.dispose: Target page, context or browser has been closed\" while running route callback.\nConsider awaiting `await page.unroute_all(behavio"
         }
       ],
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "686f3b6a0accefbeb963",
@@ -39996,7 +39984,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -40008,7 +39996,7 @@
       "errors": [
         {
           "url": "https://www.shyenatech.com",
-          "error": "[Errno -2] Name or service not known"
+          "error": "HTTPSConnectionPool(host='www.shyenatech.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILE"
         }
       ],
       "pages_checked": 0,
@@ -40716,7 +40704,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -41410,7 +41398,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -41482,7 +41470,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -41510,7 +41498,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -41522,7 +41510,7 @@
       "errors": [
         {
           "url": "https://www.swamy.tech",
-          "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+          "error": "HTTPSConnectionPool(host='www.swamy.tech', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurre"
         }
       ],
       "pages_checked": 0,
@@ -41876,7 +41864,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -42893,7 +42881,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -43366,7 +43354,7 @@
       "location": "Hubli-Dharwad, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -43394,7 +43382,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -43728,7 +43716,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -45069,7 +45057,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -45474,7 +45462,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -46460,7 +46448,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -47059,7 +47047,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -47700,7 +47688,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -48586,7 +48574,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -48873,7 +48861,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -48885,7 +48873,7 @@
       "errors": [
         {
           "url": "https://www.revos.in",
-          "error": "robots.txt unavailable; skipped"
+          "error": "[Errno -5] No address associated with hostname"
         }
       ],
       "pages_checked": 0,
@@ -49218,7 +49206,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -49909,7 +49897,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -50337,7 +50325,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -50346,15 +50334,12 @@
       },
       "emails": [],
       "boards": [],
-      "errors": [
-        {
-          "url": "https://www.prudentbio.com",
-          "error": "403 Client Error: Forbidden for url: https://domains.atom.com/lpd/name/prudentbio.com"
-        }
-      ],
-      "pages_checked": 0,
+      "errors": [],
+      "pages_checked": 4,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "ok",
+      "github_org_candidates": [],
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "c1d4b72cfd6603d73f5e",
@@ -50416,7 +50401,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-01T05:06:08.287114+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -51043,9 +51028,9 @@
       "location": "",
       "excluded": false,
       "first_seen": "2026-12-02T06:09:08.780175+00:00",
-      "last_attempt": "2026-12-09T15:30:22.203365+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-09T15:30:22.203365+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -51067,7 +51052,7 @@
       "pages_checked": 9,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-09T15:30:22.203365+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "f41f72bd31bd542f24ee",
@@ -51078,9 +51063,9 @@
       "location": "",
       "excluded": false,
       "first_seen": "2026-12-02T06:09:08.780175+00:00",
-      "last_attempt": "2026-12-09T15:30:22.203365+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-09T15:30:22.203365+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -51102,7 +51087,7 @@
       "pages_checked": 4,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-09T15:30:22.203365+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "eb502cbc2ebbaf0dc512",
@@ -51157,9 +51142,9 @@
       "location": "",
       "excluded": false,
       "first_seen": "2026-12-02T06:09:08.780175+00:00",
-      "last_attempt": "2026-12-09T15:30:22.203365+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-09T15:30:22.203365+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -51189,7 +51174,7 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-09T15:30:22.203365+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "50becc3a285d49a66420",
@@ -51252,9 +51237,9 @@
       "location": "",
       "excluded": false,
       "first_seen": "2026-12-02T06:09:08.780175+00:00",
-      "last_attempt": "2026-12-09T15:30:22.203365+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-09T15:30:22.203365+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -51280,7 +51265,7 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-09T15:30:22.203365+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "1df405458324acacf2b5",
@@ -51292,9 +51277,9 @@
       "location": "Bengaluru, KA, India",
       "excluded": false,
       "first_seen": "2026-12-03T10:40:28.617465+00:00",
-      "last_attempt": "2026-12-10T17:18:23.885804+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-10T17:18:23.885804+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -51320,7 +51305,7 @@
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-10T17:18:23.885804+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "0e2ba110d646e47f7d80",
@@ -51332,9 +51317,9 @@
       "location": "Bengaluru, KA, India",
       "excluded": false,
       "first_seen": "2026-12-03T10:40:28.617465+00:00",
-      "last_attempt": "2026-12-10T17:18:23.885804+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-10T17:18:23.885804+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -51356,7 +51341,7 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-10T17:18:23.885804+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "5f07ccb55a1e222eeaac",
@@ -51367,9 +51352,9 @@
       "location": "",
       "excluded": false,
       "first_seen": "2026-12-03T10:40:28.617465+00:00",
-      "last_attempt": "2026-12-10T17:18:23.885804+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-10T17:18:23.885804+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -51395,7 +51380,7 @@
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-10T17:18:23.885804+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "766f737bce6044da4a93",
@@ -51406,7 +51391,7 @@
       "location": "",
       "excluded": false,
       "first_seen": "2026-12-03T10:40:28.617465+00:00",
-      "last_attempt": "2026-12-03T10:40:28.617465+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -51418,7 +51403,7 @@
       "errors": [
         {
           "url": "https://www.werize.com",
-          "error": "HTTPSConnectionPool(host='www.werize.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.werize.com', port=443) at"
+          "error": "404 Client Error: Not Found for url: https://www.werize.com/"
         }
       ],
       "pages_checked": 0,
@@ -51434,7 +51419,7 @@
       "location": "",
       "excluded": false,
       "first_seen": "2026-12-03T10:40:28.617465+00:00",
-      "last_attempt": "2026-12-03T10:40:28.617465+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -51445,13 +51430,16 @@
       "boards": [],
       "errors": [
         {
-          "url": "https://yourstory.com",
-          "error": "403 Client Error: Forbidden for url: https://yourstory.com/"
+          "url": "https://yourstory.com/jobs",
+          "error": "Browser fallback: Page.goto: Timeout 12000ms exceeded.\nCall log:\n  - navigating to \"https://yourstory.com/jobs\", waiting until \"domcontentloaded\"\n"
         }
       ],
-      "pages_checked": 0,
+      "pages_checked": 5,
       "board_roles": 0,
-      "crawl_status": "failed"
+      "crawl_status": "partial",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "3d834399eea5419035d3",
@@ -51462,9 +51450,9 @@
       "location": "",
       "excluded": false,
       "first_seen": "2026-12-03T10:40:28.617465+00:00",
-      "last_attempt": "2026-12-10T17:18:23.885804+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-10T17:18:23.885804+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -51477,7 +51465,7 @@
       "pages_checked": 11,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-12-10T17:18:23.885804+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "a054526edd36297801dc",
@@ -51488,9 +51476,9 @@
       "location": "",
       "excluded": false,
       "first_seen": "2026-12-03T10:40:28.617465+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -51503,7 +51491,7 @@
           "source_url": "https://www.zocket.com/careers",
           "evidence": "View Open Roles Send Your Resume",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-12-03T10:40:28.617465+00:00"
         }
       ],
@@ -51521,7 +51509,7 @@
       "pages_checked": 2,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "2625a87084cf7be5b48d",
@@ -58418,9 +58406,9 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-06T22:04:17.729547+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_career_url": "https://sutantraa.com/jobs/full-stack-developer",
       "browser_gain": {
         "pages": 1,
@@ -58434,7 +58422,7 @@
           "source_url": "https://sutantraa.com/careers/",
           "evidence": "hr@sutantraa.com",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-12-06T22:04:17.729547+00:00"
         },
         {
@@ -58442,7 +58430,7 @@
           "source_url": "https://sutantraa.com/careers/",
           "evidence": "careers@sutantraa.com",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-12-06T22:04:17.729547+00:00"
         }
       ],
@@ -58451,7 +58439,7 @@
       "pages_checked": 11,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "f15b9f07eec758ec32ba",
@@ -59805,9 +59793,9 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-06T22:04:17.729547+00:00",
-      "last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-14T17:59:41.270057+00:00",
+      "browser_last_attempt": "2026-12-18T08:46:50.577093+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -59820,7 +59808,7 @@
           "source_url": "https://www.yantralive.com/careers/",
           "evidence": "careers@yantralive.com",
           "purpose": "applications",
-          "last_verified": "2026-12-14T17:59:41.270057+00:00",
+          "last_verified": "2026-12-18T08:46:50.577093+00:00",
           "first_seen": "2026-12-06T22:04:17.729547+00:00"
         }
       ],
@@ -59834,7 +59822,7 @@
       "pages_checked": 11,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-14T17:59:41.270057+00:00"
+      "last_success": "2026-12-18T08:46:50.577093+00:00"
     },
     {
       "id": "da0fb493df414143ca3d",
