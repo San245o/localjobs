@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-18T09:37:50.689896+00:00",
+  "checked_at": "2026-12-18T17:43:17.547654+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
       "url": "https://github.com/ConorsCode/open-jobs-data",
       "license": "MIT",
       "status": "ok",
-      "snapshot_at": "2026-12-17T12:09:51.528Z",
-      "rows_scanned": 33487,
+      "snapshot_at": "2026-12-18T11:49:59.155Z",
+      "rows_scanned": 33355,
       "accepted": 13,
       "stale_local_rows": 0,
       "malformed_local_rows": 0
@@ -27,7 +27,7 @@
       "status": "ok",
       "targets": 103,
       "boards_checked": 100,
-      "boards_reached": 86,
+      "boards_reached": 88,
       "accepted": 35,
       "failures": [
         {
@@ -71,20 +71,12 @@
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true"
         },
         {
-          "board": "lever:clevertap",
-          "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/clevertap?mode=json&limit=100&skip=0"
-        },
-        {
           "board": "lever:atlan",
           "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/atlan?mode=json&limit=100&skip=0"
         },
         {
-          "board": "lever:hevodata",
-          "error": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)"
-        },
-        {
-          "board": "lever:veeva",
-          "error": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)"
+          "board": "lever:clevertap",
+          "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/clevertap?mode=json&limit=100&skip=0"
         }
       ],
       "note": "Direct board refresh, independent of the slower company website schedule. A new discovery can have an older posting date."
@@ -92,5 +84,5 @@
   ],
   "errors": [],
   "new_jobs": 0,
-  "reopened_jobs": 0
+  "reopened_jobs": 1
 }
