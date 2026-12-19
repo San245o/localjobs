@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-19T05:14:32.435542+00:00",
+  "checked_at": "2026-12-19T12:09:27.267092+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
       "url": "https://github.com/ConorsCode/open-jobs-data",
       "license": "MIT",
       "status": "ok",
-      "snapshot_at": "2026-12-18T11:49:59.155Z",
-      "rows_scanned": 33355,
-      "accepted": 13,
+      "snapshot_at": "2026-12-19T11:18:00.379Z",
+      "rows_scanned": 33313,
+      "accepted": 14,
       "stale_local_rows": 0,
       "malformed_local_rows": 0
     },
@@ -55,12 +55,12 @@
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true"
         },
         {
-          "board": "greenhouse:apolloio",
-          "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/apolloio/jobs?content=true"
-        },
-        {
           "board": "greenhouse:atomicwork",
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/atomicwork/jobs?content=true"
+        },
+        {
+          "board": "greenhouse:apolloio",
+          "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/apolloio/jobs?content=true"
         },
         {
           "board": "greenhouse:phonepe",
@@ -71,12 +71,12 @@
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true"
         },
         {
-          "board": "lever:atlan",
-          "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/atlan?mode=json&limit=100&skip=0"
-        },
-        {
           "board": "lever:clevertap",
           "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/clevertap?mode=json&limit=100&skip=0"
+        },
+        {
+          "board": "lever:atlan",
+          "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/atlan?mode=json&limit=100&skip=0"
         }
       ],
       "note": "Direct board refresh, independent of the slower company website schedule. A new discovery can have an older posting date."
