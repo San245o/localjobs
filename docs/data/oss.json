@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:44:41.235258+00:00",
+  "generated_at": "2026-12-19T18:53:41.022703+00:00",
   "repositories": [
     {
       "full_name": "Ceisium/simplehuman-oss",
@@ -18,9 +18,9 @@
       "last_push": "2026-11-29T10:35:12Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-18T08:51:11.928696+00:00"
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "Demetrix-Infotech/IndiaAI_De-Duplication",
@@ -187,7 +187,7 @@
       "issues_enabled": true,
       "checked_at": "2026-12-16T13:52:41.762475+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-18T08:51:11.928696+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "default_branch": "main"
     },
     {
@@ -209,7 +209,7 @@
       "issues_enabled": true,
       "checked_at": "2026-12-16T13:52:41.762475+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-18T08:51:11.928696+00:00"
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "hopit-ai/continual-learning-kit",
@@ -245,10 +245,10 @@
       "license": "Apache-2.0",
       "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
       "language": "Rust",
-      "stars": 47056,
-      "last_push": "2026-12-19T14:31:33Z",
+      "stars": 47066,
+      "last_push": "2026-12-19T18:50:37Z",
       "issues_enabled": false,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "issues": [],
       "issues_checked_at": "2026-12-19T08:39:20.221230+00:00",
       "default_branch": "main"
@@ -313,7 +313,7 @@
       "issues_enabled": true,
       "checked_at": "2026-12-16T13:52:41.762475+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-18T08:51:11.928696+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "default_branch": "main"
     },
     {
@@ -334,7 +334,7 @@
       "issues_enabled": true,
       "checked_at": "2026-12-16T13:52:41.762475+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-18T08:51:11.928696+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "default_branch": "main"
     },
     {
@@ -354,9 +354,9 @@
       "last_push": "2026-11-23T20:38:17Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-12T17:27:15.177947+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-18T08:51:11.928696+00:00"
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "OpenGittr/ogtr",
@@ -664,7 +664,7 @@
       "last_push": "2026-12-18T06:49:22Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "SigNoz",
       "company_url": "https://signoz.io",
@@ -902,16 +902,34 @@
       "stars": 223,
       "last_push": "2026-12-18T17:31:00Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "issues": [
         {
-          "number": 1959,
-          "title": "Proper identification of roles in \"Our Team\" page",
-          "url": "https://github.com/fossunited/fossunited/issues/1959",
+          "number": 1967,
+          "title": "Add markdown and HTML as email campaign content option",
+          "url": "https://github.com/fossunited/fossunited/issues/1967",
           "labels": [],
           "beginner": false,
-          "updated_at": "2026-12-17T08:52:47Z",
-          "comments": 1
+          "updated_at": "2026-12-18T07:34:48Z",
+          "comments": 0
+        },
+        {
+          "number": 1966,
+          "title": "Allow organiser to control proposal's generic email",
+          "url": "https://github.com/fossunited/fossunited/issues/1966",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-18T06:53:28Z",
+          "comments": 0
+        },
+        {
+          "number": 1965,
+          "title": "Allow organisers to create email groups and send custom emails",
+          "url": "https://github.com/fossunited/fossunited/issues/1965",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-18T06:49:34Z",
+          "comments": 0
         },
         {
           "number": 1958,
@@ -941,7 +959,7 @@
           "comments": 4
         }
       ],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "default_branch": "develop"
     },
     {
@@ -957,10 +975,10 @@
       "license": "MIT",
       "description": "Low code web framework for real world applications, in Python and Javascript",
       "language": "Python",
-      "stars": 11271,
-      "last_push": "2026-12-19T13:50:15Z",
+      "stars": 11273,
+      "last_push": "2026-12-19T17:27:29Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "issues": [
         {
           "number": 14234,
@@ -974,29 +992,9 @@
           "beginner": true,
           "updated_at": "2026-12-02T22:08:21Z",
           "comments": 3
-        },
-        {
-          "number": 48059,
-          "title": "Desk: punctuation keyboard shortcuts do not work on non-US layouts",
-          "url": "https://github.com/frappe/frappe/issues/48059",
-          "labels": [],
-          "beginner": false,
-          "updated_at": "2026-12-17T10:17:42Z",
-          "comments": 0
-        },
-        {
-          "number": 43754,
-          "title": "Sales Order Items CSV Upload Bypasses Field-Level Permissions and Updates Restricted Pricing Fields",
-          "url": "https://github.com/frappe/frappe/issues/43754",
-          "labels": [
-            "bug"
-          ],
-          "beginner": false,
-          "updated_at": "2026-12-17T07:22:53Z",
-          "comments": 1
         }
       ],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "default_branch": "develop"
     },
     {
@@ -1087,11 +1085,11 @@
           "comments": 0
         }
       ],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "contributing_url": "https://github.com/nudgebee/k8s-agent/blob/main/CONTRIBUTING.md",
       "last_merged_pr_at": "2026-12-17T10:06:01Z",
       "recent_merged_prs": 7,
-      "activity_checked_at": "2026-12-17T19:25:02.488253+00:00"
+      "activity_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "nudgebee/node-agent",
@@ -1116,11 +1114,11 @@
       "company_url": "https://nudgebee.com",
       "company_link_evidence": "https://nudgebee.com/contact",
       "issues": [],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "contributing_url": "https://github.com/nudgebee/node-agent/blob/main/CONTRIBUTING.md",
       "last_merged_pr_at": "2026-12-15T15:40:46Z",
       "recent_merged_prs": 9,
-      "activity_checked_at": "2026-12-17T19:25:02.488253+00:00"
+      "activity_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "nudgebee/nova",
@@ -1197,7 +1195,7 @@
       "last_push": "2026-12-16T13:26:02Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "OpenLIT",
       "company_url": "https://www.openlit.io",
@@ -1400,65 +1398,20 @@
       "company_link_evidence": "https://www.sarvam.ai/careers/jobs/15f54391-eff9-4775-9846-76449ec615b4",
       "issues": [
         {
-          "number": 305,
-          "title": "Voice coding assistant: mic input skips Saaras and only understands English, and JavaScript prompts generate Java",
-          "url": "https://github.com/sarvamai/sarvam-ai-cookbook/issues/305",
+          "number": 308,
+          "title": "AI Presentation Architect: the README promises narrated slides, but the app never calls text-to-speech",
+          "url": "https://github.com/sarvamai/sarvam-ai-cookbook/issues/308",
           "labels": [],
           "beginner": false,
-          "updated_at": "2026-12-17T18:57:03Z",
+          "updated_at": "2026-12-18T19:14:08Z",
           "comments": 0
-        },
-        {
-          "number": 255,
-          "title": "[Recipe proposal] Kannada voice Q&A: STT → sarvam-105b → TTS with long-answer chunking",
-          "url": "https://github.com/sarvamai/sarvam-ai-cookbook/issues/255",
-          "labels": [],
-          "beginner": false,
-          "updated_at": "2026-11-29T13:51:28Z",
-          "comments": 0
-        },
-        {
-          "number": 229,
-          "title": "[Security]: GET /api/cleanup-audio exposes active job metadata without authentication",
-          "url": "https://github.com/sarvamai/sarvam-ai-cookbook/issues/229",
-          "labels": [],
-          "beginner": false,
-          "updated_at": "2026-11-19T18:18:09Z",
-          "comments": 2
-        },
-        {
-          "number": 232,
-          "title": "[Bug]: sarvam-podcast-generator job-store uses process-local Map despite @upstash/redis dependency",
-          "url": "https://github.com/sarvamai/sarvam-ai-cookbook/issues/232",
-          "labels": [],
-          "beginner": false,
-          "updated_at": "2026-11-19T18:18:02Z",
-          "comments": 2
-        },
-        {
-          "number": 234,
-          "title": "[Bug]: Relative template/context paths break when running FastAPI/Flask examples from repository root",
-          "url": "https://github.com/sarvamai/sarvam-ai-cookbook/issues/234",
-          "labels": [],
-          "beginner": false,
-          "updated_at": "2026-11-19T18:17:54Z",
-          "comments": 2
-        },
-        {
-          "number": 213,
-          "title": "[Bug]: validate_recipe.py auto_fix() omits encoding=\"utf-8\" and fails on non-ASCII files on Windows",
-          "url": "https://github.com/sarvamai/sarvam-ai-cookbook/issues/213",
-          "labels": [],
-          "beginner": false,
-          "updated_at": "2026-11-19T18:17:45Z",
-          "comments": 2
         }
       ],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "contributing_url": "https://github.com/sarvamai/sarvam-ai-cookbook/blob/main/CONTRIBUTING.MD",
-      "last_merged_pr_at": "2026-12-17T11:17:29Z",
-      "recent_merged_prs": 5,
-      "activity_checked_at": "2026-12-17T19:25:02.488253+00:00"
+      "last_merged_pr_at": "2026-12-18T08:01:22Z",
+      "recent_merged_prs": 7,
+      "activity_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "sarvamai/sarvam-mcp",
@@ -2047,11 +2000,11 @@
       "company_url": "https://www.polygon.technology",
       "company_link_evidence": "https://polygon.technology/get-access",
       "issues": [],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "contributing_url": "https://github.com/0xPolygon/matic.js/blob/master/CONTRIBUTING.md",
       "last_merged_pr_at": "2026-12-17T02:57:57Z",
       "recent_merged_prs": 7,
-      "activity_checked_at": "2026-12-17T19:25:02.488253+00:00"
+      "activity_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "0xPolygon/polygon-agent-cli",
@@ -2086,11 +2039,11 @@
           "comments": 0
         }
       ],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "contributing_url": "https://github.com/0xPolygon/polygon-agent-cli/contribute",
       "last_merged_pr_at": "2026-12-17T15:38:12Z",
       "recent_merged_prs": 10,
-      "activity_checked_at": "2026-12-17T19:25:02.488253+00:00"
+      "activity_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "appsmithorg/appsmith",
@@ -2105,19 +2058,19 @@
       "license": "Apache-2.0",
       "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
       "language": "TypeScript",
-      "stars": 41389,
-      "last_push": "2026-12-19T10:50:43Z",
+      "stars": 41388,
+      "last_push": "2026-12-19T15:50:19Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "issues": [
         {
-          "number": 42789,
-          "title": "[Bug]: Table CSV download shifts column headers when a column title is empty",
-          "url": "https://github.com/appsmithorg/appsmith/issues/42789",
+          "number": 42801,
+          "title": "[Bug]: Table (v1) \"Download as Excel\" writes 0 for text values in Number columns",
+          "url": "https://github.com/appsmithorg/appsmith/issues/42801",
           "labels": [],
           "beginner": false,
-          "updated_at": "2026-12-17T06:43:01Z",
-          "comments": 2
+          "updated_at": "2026-12-19T11:46:58Z",
+          "comments": 1
         },
         {
           "number": 42790,
@@ -2125,8 +2078,17 @@
           "url": "https://github.com/appsmithorg/appsmith/issues/42790",
           "labels": [],
           "beginner": false,
-          "updated_at": "2026-12-17T03:31:07Z",
-          "comments": 1
+          "updated_at": "2026-12-18T18:56:16Z",
+          "comments": 2
+        },
+        {
+          "number": 42747,
+          "title": "[Feature]: Cypress: sign in with Google and GitHub SSO end to end against a mock provider",
+          "url": "https://github.com/appsmithorg/appsmith/issues/42747",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-18T16:03:23Z",
+          "comments": 2
         },
         {
           "number": 42788,
@@ -2134,8 +2096,17 @@
           "url": "https://github.com/appsmithorg/appsmith/issues/42788",
           "labels": [],
           "beginner": false,
-          "updated_at": "2026-12-17T01:50:15Z",
-          "comments": 1
+          "updated_at": "2026-12-18T15:27:55Z",
+          "comments": 2
+        },
+        {
+          "number": 42789,
+          "title": "[Bug]: Table CSV download shifts column headers when a column title is empty",
+          "url": "https://github.com/appsmithorg/appsmith/issues/42789",
+          "labels": [],
+          "beginner": false,
+          "updated_at": "2026-12-18T15:24:19Z",
+          "comments": 2
         },
         {
           "number": 42764,
@@ -2195,15 +2166,6 @@
           "comments": 3
         },
         {
-          "number": 42747,
-          "title": "[Feature]: Cypress: sign in with Google and GitHub SSO end to end against a mock provider",
-          "url": "https://github.com/appsmithorg/appsmith/issues/42747",
-          "labels": [],
-          "beginner": false,
-          "updated_at": "2026-12-09T05:58:51Z",
-          "comments": 1
-        },
-        {
           "number": 34887,
           "title": "[Bug]: Snowflake key pair auth - user gets logged out on trying to save snowflake datasource credentials in the attached application",
           "url": "https://github.com/appsmithorg/appsmith/issues/34887",
@@ -2255,53 +2217,18 @@
           "beginner": false,
           "updated_at": "2026-12-05T21:26:46Z",
           "comments": 1
-        },
-        {
-          "number": 36858,
-          "title": "[Bug]: Automatically set focus when adding a new row to a table widget",
-          "url": "https://github.com/appsmithorg/appsmith/issues/36858",
-          "labels": [
-            "Bug",
-            "Widgets Product",
-            "Low",
-            "Production",
-            "Community Reported",
-            "Needs Triaging",
-            "Table Inline Edit",
-            "Inviting Contribution",
-            "Query Widgets & IDE Pod",
-            "Contributor Expressed Interest"
-          ],
-          "beginner": false,
-          "updated_at": "2026-12-01T05:58:10Z",
-          "comments": 21
-        },
-        {
-          "number": 8870,
-          "title": "[Feature]: Add AWS Signature to REST API authentication methods",
-          "url": "https://github.com/appsmithorg/appsmith/issues/8870",
-          "labels": [
-            "Enhancement",
-            "New Datasource",
-            "Integrations Product",
-            "Query Widgets & IDE Pod",
-            "oss-maintenance-queued"
-          ],
-          "beginner": false,
-          "updated_at": "2026-11-30T17:36:07Z",
-          "comments": 3
         }
       ],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "default_branch": "release",
       "startup_project": true,
       "company_name": "Appsmith",
       "company_url": "https://www.appsmith.com",
       "product_category": "Internal tools",
       "contributing_url": "https://github.com/appsmithorg/appsmith/blob/release/CONTRIBUTING.md",
-      "last_merged_pr_at": "2026-12-17T16:17:59Z",
-      "recent_merged_prs": 9,
-      "activity_checked_at": "2026-12-17T19:25:02.488253+00:00"
+      "last_merged_pr_at": "2026-12-19T10:45:43Z",
+      "recent_merged_prs": 10,
+      "activity_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "appwrite/appwrite",
@@ -2316,11 +2243,11 @@
       "license": "BSD-3-Clause",
       "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
       "language": "TypeScript",
-      "stars": 59083,
-      "last_push": "2026-12-19T14:40:24Z",
+      "stars": 59088,
+      "last_push": "2026-12-19T18:47:43Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "Appwrite",
       "company_url": "https://appwrite.io",
@@ -2627,11 +2554,11 @@
       "license": "MIT",
       "description": "Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.",
       "language": "TypeScript",
-      "stars": 31657,
+      "stars": 31661,
       "last_push": "2026-12-19T05:06:44Z",
       "default_branch": "next",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "Composio",
       "company_url": "https://composio.dev",
@@ -2805,11 +2732,11 @@
           "comments": 0
         }
       ],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "contributing_url": "https://github.com/ComposioHQ/helm-charts/contribute",
       "last_merged_pr_at": "2026-12-16T15:14:35Z",
       "recent_merged_prs": 8,
-      "activity_checked_at": "2026-12-17T19:25:02.488253+00:00"
+      "activity_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "ComposioHQ/logo-cdn",
@@ -2842,15 +2769,15 @@
             "Wiz-remediation"
           ],
           "beginner": false,
-          "updated_at": "2026-12-17T11:24:39Z",
+          "updated_at": "2026-12-18T10:33:21Z",
           "comments": 0
         }
       ],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "contributing_url": "https://github.com/ComposioHQ/logo-cdn/contribute",
-      "last_merged_pr_at": "2026-12-17T12:33:17Z",
+      "last_merged_pr_at": "2026-12-18T05:48:44Z",
       "recent_merged_prs": 10,
-      "activity_checked_at": "2026-12-17T19:25:02.488253+00:00"
+      "activity_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "documenso/documenso",
@@ -2865,11 +2792,11 @@
       "license": "AGPL-3.0",
       "description": "The Open Source DocuSign Alternative.",
       "language": "TypeScript",
-      "stars": 16146,
+      "stars": 16150,
       "last_push": "2026-12-18T12:24:02Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "Documenso",
       "company_url": "https://documenso.com",
@@ -3052,11 +2979,11 @@
       "license": "AGPL-3.0",
       "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
       "language": "Ruby",
-      "stars": 19368,
+      "stars": 19369,
       "last_push": "2026-12-14T09:12:15Z",
       "default_branch": "master",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "DocuSeal",
       "company_url": "https://www.docuseal.com",
@@ -3138,11 +3065,11 @@
       "license": "AGPL-3.0",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 221885,
+      "stars": 221942,
       "last_push": "2026-12-18T23:07:23Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "Firecrawl",
       "company_url": "https://firecrawl.dev",
@@ -3181,7 +3108,7 @@
       "last_push": "2026-12-19T08:47:04Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "Lago",
       "company_url": "https://www.getlago.com",
@@ -3234,11 +3161,11 @@
       "license": "Apache-2.0",
       "description": "Build Real-Time Knowledge Graphs for AI Agents",
       "language": "Python",
-      "stars": 33680,
+      "stars": 33682,
       "last_push": "2026-12-18T02:17:41Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "Zep",
       "company_url": "https://www.getzep.com",
@@ -3441,11 +3368,11 @@
       "company_url": "https://www.gumlet.com/",
       "company_link_evidence": "https://www.gumlet.com/schedule-demo/",
       "issues": [],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "contributing_url": "https://github.com/gumlet/cli/contribute",
       "last_merged_pr_at": "2026-12-02T09:20:13Z",
-      "recent_merged_prs": 4,
-      "activity_checked_at": "2026-12-17T19:25:02.488253+00:00"
+      "recent_merged_prs": 1,
+      "activity_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "gumlet/golang-sdk",
@@ -3557,11 +3484,11 @@
       "company_url": "https://www.gumlet.com/",
       "company_link_evidence": "https://www.gumlet.com/schedule-demo/",
       "issues": [],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "contributing_url": "https://github.com/gumlet/sanityio/contribute",
       "last_merged_pr_at": null,
       "recent_merged_prs": 0,
-      "activity_checked_at": "2026-12-17T19:25:02.488253+00:00"
+      "activity_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "gumlet/wordpress-plugin",
@@ -3586,11 +3513,11 @@
       "company_url": "https://www.gumlet.com/",
       "company_link_evidence": "https://www.gumlet.com/schedule-demo/",
       "issues": [],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "contributing_url": "https://github.com/gumlet/wordpress-plugin/contribute",
       "last_merged_pr_at": "2026-12-15T03:33:32Z",
       "recent_merged_prs": 2,
-      "activity_checked_at": "2026-12-17T19:25:02.488253+00:00"
+      "activity_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "hoppscotch/hoppscotch",
@@ -3605,10 +3532,10 @@
       "license": "MIT",
       "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
       "language": "TypeScript",
-      "stars": 81153,
+      "stars": 81157,
       "last_push": "2026-12-14T13:53:22Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "issues": [
         {
           "number": 6918,
@@ -3773,11 +3700,11 @@
       "license": "Apache-2.0",
       "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
       "language": "Java",
-      "stars": 30552,
-      "last_push": "2026-12-18T19:20:11Z",
+      "stars": 30553,
+      "last_push": "2026-12-19T18:27:45Z",
       "default_branch": "develop",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "Kestra",
       "company_url": "https://kestra.io",
@@ -3985,11 +3912,11 @@
       "license": "AGPL-3.0",
       "description": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
       "language": "TypeScript",
-      "stars": 64426,
+      "stars": 64431,
       "last_push": "2026-12-19T14:02:45Z",
       "default_branch": "preview",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "Plane",
       "company_url": "https://plane.so",
@@ -4143,11 +4070,11 @@
       "license": "Apache-2.0",
       "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
       "language": "Python",
-      "stars": 70722,
+      "stars": 70728,
       "last_push": "2026-12-16T11:30:24Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "Mem0",
       "company_url": "https://mem0.ai",
@@ -4345,11 +4272,11 @@
       "license": "Apache-2.0",
       "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.",
       "language": "TypeScript",
-      "stars": 28393,
-      "last_push": "2026-12-19T01:23:30Z",
+      "stars": 28392,
+      "last_push": "2026-12-19T18:40:56Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "Onlook",
       "company_url": "https://onlook.com",
@@ -4475,20 +4402,20 @@
       "description": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch with 140x lower storage costs and single binary deployment.",
       "language": "TypeScript",
       "stars": 23459,
-      "last_push": "2026-12-19T13:29:28Z",
+      "last_push": "2026-12-19T17:16:14Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "OpenObserve",
       "company_url": "https://openobserve.ai",
       "product_category": "Observability",
       "issues": [],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "contributing_url": "https://github.com/openobserve/openobserve/blob/main/CONTRIBUTING.md",
-      "last_merged_pr_at": "2026-12-17T19:13:00Z",
+      "last_merged_pr_at": "2026-12-19T17:14:41Z",
       "recent_merged_prs": 9,
-      "activity_checked_at": "2026-12-17T19:25:02.488253+00:00"
+      "activity_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "Optexity/optexity",
@@ -4513,11 +4440,11 @@
       "company_url": "https://www.optexity.com",
       "company_link_evidence": "https://optexity.com/",
       "issues": [],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "contributing_url": "https://github.com/Optexity/optexity/contribute",
-      "last_merged_pr_at": "2026-12-05T10:30:18Z",
-      "recent_merged_prs": 5,
-      "activity_checked_at": "2026-12-17T19:25:02.488253+00:00"
+      "last_merged_pr_at": "2026-12-19T08:30:07Z",
+      "recent_merged_prs": 6,
+      "activity_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "parseablehq/helm-charts",
@@ -4552,11 +4479,11 @@
           "comments": 2
         }
       ],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "contributing_url": "https://github.com/parseablehq/helm-charts/contribute",
       "last_merged_pr_at": "2026-11-30T07:24:50Z",
-      "recent_merged_prs": 6,
-      "activity_checked_at": "2026-12-17T19:25:02.488253+00:00"
+      "recent_merged_prs": 5,
+      "activity_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "parseablehq/logs-benchmark",
@@ -4842,10 +4769,10 @@
       "license": "Apache-2.0",
       "description": "The open LLM inference engine for AWS Trainium: NKI megakernels, 1M-token context, OpenAI-compatible API. By RunAnywhere.",
       "language": "Python",
-      "stars": 1664,
+      "stars": 1662,
       "last_push": "2026-12-07T23:27:00Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "issues": [
         {
           "number": 49,
@@ -5024,11 +4951,11 @@
       "license": "MIT",
       "description": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.",
       "language": "TypeScript",
-      "stars": 32251,
+      "stars": 32253,
       "last_push": "2026-12-18T19:09:34Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "Supermemory",
       "company_url": "https://supermemory.ai",
@@ -5532,10 +5459,10 @@
       "license": "AGPL-3.0",
       "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
       "language": "HTML",
-      "stars": 41396,
+      "stars": 41397,
       "last_push": "2026-12-19T06:32:14Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "issues": [
         {
           "number": 19579,
@@ -5618,11 +5545,11 @@
       "license": "Apache-2.0",
       "description": "Trigger.dev – build and deploy durable AI agents and workflows",
       "language": "TypeScript",
-      "stars": 16984,
+      "stars": 16985,
       "last_push": "2026-12-18T11:03:12Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "Trigger.dev",
       "company_url": "https://trigger.dev",
@@ -5783,11 +5710,11 @@
       "license": "Apache-2.0",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 84686,
-      "last_push": "2026-12-19T14:31:42Z",
+      "stars": 84707,
+      "last_push": "2026-12-19T17:43:45Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "Unsloth",
       "company_url": "https://unsloth.ai",
@@ -5878,11 +5805,11 @@
       "company_url": "https://unstract.com",
       "company_link_evidence": "https://unstract.com/contact/",
       "issues": [],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "contributing_url": "https://github.com/Zipstack/deprecated-helm-values-manager/blob/main/CONTRIBUTING.md",
       "last_merged_pr_at": "2025-03-02T14:03:40Z",
       "recent_merged_prs": 0,
-      "activity_checked_at": "2026-12-17T19:25:02.488253+00:00"
+      "activity_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "Zipstack/unstract",
@@ -5901,7 +5828,7 @@
       "last_push": "2026-12-19T08:52:55Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-19T14:44:41.235258+00:00",
+      "checked_at": "2026-12-19T18:53:41.022703+00:00",
       "startup_project": true,
       "company_name": "Unstract",
       "company_url": "https://unstract.com",
@@ -5957,11 +5884,11 @@
       "company_url": "https://unstract.com",
       "company_link_evidence": "https://unstract.com/contact/",
       "issues": [],
-      "issues_checked_at": "2026-12-17T19:25:02.488253+00:00",
+      "issues_checked_at": "2026-12-19T18:53:41.022703+00:00",
       "contributing_url": "https://github.com/Zipstack/unstract-cli/contribute",
       "last_merged_pr_at": "2026-11-05T09:40:46Z",
       "recent_merged_prs": 0,
-      "activity_checked_at": "2026-12-17T19:25:02.488253+00:00"
+      "activity_checked_at": "2026-12-19T18:53:41.022703+00:00"
     },
     {
       "full_name": "Zipstack/unstract-python-client",
@@ -5995,5 +5922,5 @@
   ],
   "errors": [],
   "organizations": 59,
-  "pending_organizations": 44
+  "pending_organizations": 38
 }
