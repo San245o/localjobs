@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T19:20:17.331583+00:00",
+  "checked_at": "2026-12-21T00:24:06.164966+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
@@ -27,9 +27,13 @@
       "status": "ok",
       "targets": 103,
       "boards_checked": 100,
-      "boards_reached": 89,
+      "boards_reached": 88,
       "accepted": 35,
       "failures": [
+        {
+          "board": "workable:j",
+          "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j?details=true"
+        },
         {
           "board": "ashby:clarisights",
           "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/clarisights"
@@ -59,12 +63,12 @@
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/atomicwork/jobs?content=true"
         },
         {
-          "board": "greenhouse:postman",
-          "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true"
-        },
-        {
           "board": "greenhouse:phonepe",
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/phonepe/jobs?content=true"
+        },
+        {
+          "board": "greenhouse:postman",
+          "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true"
         },
         {
           "board": "lever:clevertap",
