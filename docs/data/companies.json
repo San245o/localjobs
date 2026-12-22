@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:41:00.356079+00:00",
+  "generated_at": "2026-12-22T09:33:31.699608+00:00",
   "companies": [
     {
       "id": "c7aa29c0742b2ca42b0d",
@@ -10147,7 +10147,7 @@
       "location": "India · role location checked separately",
       "excluded": false,
       "first_seen": "2026-11-29T05:05:55.129792+00:00",
-      "last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -10160,7 +10160,7 @@
           "source_url": "https://www.prayaancapital.com/careers",
           "evidence": "Interested in working with us? Drop us an email with your latest resume. We'd love to hear from you. careers@prayaancapital.com",
           "purpose": "applications",
-          "last_verified": "2026-12-19T08:35:48.207200+00:00",
+          "last_verified": "2026-12-22T09:33:31.699608+00:00",
           "first_seen": "2026-12-15T22:09:21.066457+00:00"
         }
       ],
@@ -10169,9 +10169,9 @@
       "pages_checked": 4,
       "board_roles": 0,
       "crawl_status": "ok",
-      "last_success": "2026-12-19T08:35:48.207200+00:00",
+      "last_success": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "browser_last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "browser_success_url": "https://www.prayaancapital.com/careers"
     },
     {
@@ -31873,7 +31873,7 @@
       "location": "India · role location checked separately",
       "excluded": false,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_attempt": "2026-12-08T03:49:15.974294+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
       "browser_gain": {
         "pages": 0,
@@ -34412,7 +34412,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_attempt": "2026-12-08T03:49:15.974294+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
       "browser_gain": {
         "pages": 0,
@@ -36627,11 +36627,11 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-29T06:13:16.580680+00:00",
-      "last_attempt": "2026-12-08T03:49:15.974294+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-11-29T06:13:16.580680+00:00",
+      "browser_last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "browser_gain": {
-        "pages": 0,
+        "pages": 1,
         "jobs": 0,
         "contacts": 0,
         "boards": 0
@@ -36640,14 +36640,22 @@
       "boards": [],
       "errors": [
         {
-          "url": "https://www.kumera.in",
-          "error": "robots.txt unavailable; skipped"
+          "url": "https://www.kumera.in/careers",
+          "error": "404 Client Error: Not Found for url: https://kumera.in/careers"
+        },
+        {
+          "url": "https://www.kumera.in/jobs",
+          "error": "404 Client Error: Not Found for url: https://kumera.in/jobs"
+        },
+        {
+          "url": "https://www.kumera.in/join-us",
+          "error": "404 Client Error: Not Found for url: https://kumera.in/join-us"
         }
       ],
-      "pages_checked": 0,
+      "pages_checked": 2,
       "board_roles": 0,
-      "crawl_status": "failed",
-      "last_success": "2026-11-29T06:13:16.580680+00:00"
+      "crawl_status": "partial",
+      "last_success": "2026-12-22T09:33:31.699608+00:00"
     },
     {
       "id": "db77f7b25c296b2588d5",
@@ -38700,7 +38708,7 @@
       "location": "India · role location checked separately",
       "excluded": false,
       "first_seen": "2026-11-29T10:59:14.468311+00:00",
-      "last_attempt": "2026-12-08T03:49:15.974294+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
       "browser_last_attempt": "2026-11-29T10:59:14.468311+00:00",
       "browser_gain": {
@@ -40437,7 +40445,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-30T12:20:48.979482+00:00",
-      "last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
       "browser_gain": {
         "pages": 1,
@@ -40451,7 +40459,7 @@
           "source_url": "https://managemylawsuits.com/career/senior-customer-service-executive/",
           "evidence": "Description Apply for this job We are seeking a dedicated Senior Customer Service Executive to join our team. This role involves managing customer inquiries, resolving issues, and ensuring a seamless onboarding experience for our clients. The ideal candidate will have strong problem-solving skills, a customer-first mindset, and a proactive approach to enhancing customer satisfaction and engagement",
           "purpose": "applications",
-          "last_verified": "2026-12-19T08:35:48.207200+00:00",
+          "last_verified": "2026-12-22T09:33:31.699608+00:00",
           "first_seen": "2026-11-30T12:20:48.979482+00:00"
         }
       ],
@@ -40473,8 +40481,8 @@
       "pages_checked": 9,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-19T08:35:48.207200+00:00",
-      "browser_last_attempt": "2026-12-19T08:35:48.207200+00:00"
+      "last_success": "2026-12-22T09:33:31.699608+00:00",
+      "browser_last_attempt": "2026-12-22T09:33:31.699608+00:00"
     },
     {
       "id": "c9680c32d0251a6bdeac",
@@ -41155,7 +41163,7 @@
       "location": "Belagavi, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
       "browser_gain": {
         "pages": 0,
@@ -41177,7 +41185,7 @@
       "errors": [
         {
           "url": "https://www.vayavyalabs.com",
-          "error": "HTTPSConnectionPool(host='vayavyalabs.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='vayavyalabs.com', port=443) at 0x7f9c1"
+          "error": "HTTPSConnectionPool(host='vayavyalabs.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='vayavyalabs.com', port=443) at 0x7f3ce"
         }
       ],
       "pages_checked": 0,
@@ -41408,9 +41416,9 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "browser_last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -41423,7 +41431,7 @@
           "source_url": "https://www.waltr.in/careers",
           "evidence": "we want to hear from you! Send your resume to our HR at hr@waltr.in",
           "purpose": "applications",
-          "last_verified": "2026-12-19T08:35:48.207200+00:00",
+          "last_verified": "2026-12-22T09:33:31.699608+00:00",
           "first_seen": "2026-12-01T05:06:08.287114+00:00"
         }
       ],
@@ -41441,7 +41449,7 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-19T08:35:48.207200+00:00"
+      "last_success": "2026-12-22T09:33:31.699608+00:00"
     },
     {
       "id": "f165d8d342e347afe9c5",
@@ -41821,7 +41829,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-30T12:20:48.979482+00:00",
-      "last_attempt": "2026-12-08T03:49:15.974294+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
       "browser_gain": {
         "pages": 0,
@@ -42752,7 +42760,7 @@
       "location": "Dharwad, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
       "browser_gain": {
         "pages": 1,
@@ -42766,7 +42774,7 @@
           "source_url": "https://docketrun.com/contact/",
           "evidence": "careers@docketrun.com",
           "purpose": "applications",
-          "last_verified": "2026-12-19T08:35:48.207200+00:00",
+          "last_verified": "2026-12-22T09:33:31.699608+00:00",
           "first_seen": "2026-12-01T05:06:08.287114+00:00"
         }
       ],
@@ -42780,8 +42788,8 @@
       "pages_checked": 8,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-19T08:35:48.207200+00:00",
-      "browser_last_attempt": "2026-12-19T08:35:48.207200+00:00"
+      "last_success": "2026-12-22T09:33:31.699608+00:00",
+      "browser_last_attempt": "2026-12-22T09:33:31.699608+00:00"
     },
     {
       "id": "5cd4c343f04083359c71",
@@ -42891,9 +42899,9 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "browser_last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -42906,7 +42914,7 @@
           "source_url": "https://reconnectenergy.com/career",
           "evidence": "careers@reconnectenergy.com",
           "purpose": "applications",
-          "last_verified": "2026-12-19T08:35:48.207200+00:00",
+          "last_verified": "2026-12-22T09:33:31.699608+00:00",
           "first_seen": "2026-12-01T05:06:08.287114+00:00"
         }
       ],
@@ -42924,7 +42932,7 @@
       "pages_checked": 9,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-19T08:35:48.207200+00:00"
+      "last_success": "2026-12-22T09:33:31.699608+00:00"
     },
     {
       "id": "fc6fbef32c9aabcaebdd",
@@ -43555,9 +43563,9 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-30T12:20:48.979482+00:00",
-      "last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "browser_last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -43570,7 +43578,7 @@
           "source_url": "https://avohi.com/careers/",
           "evidence": "Get in touch with us at careers@avohi.com and build your dream career! or Apply!",
           "purpose": "applications",
-          "last_verified": "2026-12-19T08:35:48.207200+00:00",
+          "last_verified": "2026-12-22T09:33:31.699608+00:00",
           "first_seen": "2026-11-30T12:20:48.979482+00:00"
         }
       ],
@@ -43592,7 +43600,7 @@
       "pages_checked": 4,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-19T08:35:48.207200+00:00"
+      "last_success": "2026-12-22T09:33:31.699608+00:00"
     },
     {
       "id": "b9b9b1080d055e83c104",
@@ -44125,9 +44133,9 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-30T12:20:48.979482+00:00",
-      "last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "browser_last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -44140,7 +44148,7 @@
           "source_url": "https://bdb.ai/careers",
           "evidence": "Eligible Candidates can apply at careers@bdb.ai",
           "purpose": "applications",
-          "last_verified": "2026-12-19T08:35:48.207200+00:00",
+          "last_verified": "2026-12-22T09:33:31.699608+00:00",
           "first_seen": "2026-11-30T12:20:48.979482+00:00"
         }
       ],
@@ -44158,7 +44166,7 @@
       "pages_checked": 3,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-19T08:35:48.207200+00:00"
+      "last_success": "2026-12-22T09:33:31.699608+00:00"
     },
     {
       "id": "c8de5903bc7616eb00b2",
@@ -44528,9 +44536,9 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "browser_last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -44543,7 +44551,7 @@
           "source_url": "https://yappes.com/careers",
           "evidence": "If you’re genuinely interested in joining us, write to us at careers@yappes.com",
           "purpose": "applications",
-          "last_verified": "2026-12-19T08:35:48.207200+00:00",
+          "last_verified": "2026-12-22T09:33:31.699608+00:00",
           "first_seen": "2026-12-01T05:06:08.287114+00:00"
         }
       ],
@@ -44561,7 +44569,7 @@
       "pages_checked": 5,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-19T08:35:48.207200+00:00"
+      "last_success": "2026-12-22T09:33:31.699608+00:00"
     },
     {
       "id": "a765f34663ecc33879df",
@@ -45067,9 +45075,9 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-30T12:20:48.979482+00:00",
-      "last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "browser_last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -45082,7 +45090,7 @@
           "source_url": "https://symetricsystems.com/careers-page/",
           "evidence": "Contact Info : careers@symetricsystems.com",
           "purpose": "applications",
-          "last_verified": "2026-12-19T08:35:48.207200+00:00",
+          "last_verified": "2026-12-22T09:33:31.699608+00:00",
           "first_seen": "2026-11-30T12:20:48.979482+00:00"
         }
       ],
@@ -45100,7 +45108,7 @@
       "pages_checked": 10,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-19T08:35:48.207200+00:00"
+      "last_success": "2026-12-22T09:33:31.699608+00:00"
     },
     {
       "id": "b6075bc2fa68f65df304",
@@ -46106,7 +46114,7 @@
       "location": "Puttur, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
       "browser_gain": {
         "pages": 1,
@@ -46120,7 +46128,7 @@
           "source_url": "https://thewebpeople.in/careers/",
           "evidence": "Send your resume to careers@thewebpeople.in",
           "purpose": "applications",
-          "last_verified": "2026-12-19T08:35:48.207200+00:00",
+          "last_verified": "2026-12-22T09:33:31.699608+00:00",
           "first_seen": "2026-12-01T05:06:08.287114+00:00"
         }
       ],
@@ -46138,8 +46146,8 @@
       "pages_checked": 6,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-19T08:35:48.207200+00:00",
-      "browser_last_attempt": "2026-12-19T08:35:48.207200+00:00"
+      "last_success": "2026-12-22T09:33:31.699608+00:00",
+      "browser_last_attempt": "2026-12-22T09:33:31.699608+00:00"
     },
     {
       "id": "ebeca58691c1e6a02261",
@@ -47534,10 +47542,10 @@
       "location": "Dakshina Kannada, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
       "browser_gain": {
-        "pages": 1,
+        "pages": 0,
         "jobs": 0,
         "contacts": 0,
         "boards": 0
@@ -47545,10 +47553,10 @@
       "emails": [
         {
           "address": "info@bellaregisindia.co.in",
-          "source_url": "https://www.bellaregisindia.co.in/",
+          "source_url": "https://www.bellaregisindia.co.in",
           "evidence": "Applications must be forwarded by Head of Department enclosing CV of candidate, stating duration of Internship and recommendation of Head of Department in a single pdf file to info@bellaregisindia.co.in stating from, start and end dates for Internship.",
           "purpose": "applications",
-          "last_verified": "2026-12-19T08:35:48.207200+00:00",
+          "last_verified": "2026-12-22T09:33:31.699608+00:00",
           "first_seen": "2026-12-01T05:06:08.287114+00:00"
         }
       ],
@@ -47569,13 +47577,17 @@
         {
           "url": "https://www.bellaregisindia.co.in/join-us",
           "error": "500 Server Error: Internal Server Error for url: https://www.bellaregisindia.co.in/join-us"
+        },
+        {
+          "url": "https://www.bellaregisindia.co.in",
+          "error": "Browser fallback: Page.goto: net::ERR_FAILED at https://www.bellaregisindia.co.in/\nCall log:\n  - navigating to \"https://www.bellaregisindia.co.in/\", waiting until \"domc"
         }
       ],
       "pages_checked": 1,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-19T08:35:48.207200+00:00",
-      "browser_last_attempt": "2026-12-19T08:35:48.207200+00:00"
+      "last_success": "2026-12-22T09:33:31.699608+00:00",
+      "browser_last_attempt": "2026-12-22T09:33:31.699608+00:00"
     },
     {
       "id": "736a7c0c2122ed5b8b03",
@@ -48424,9 +48436,9 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-30T12:20:48.979482+00:00",
-      "last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "browser_last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
@@ -48439,7 +48451,7 @@
           "source_url": "https://danamojo.org/careers/",
           "evidence": "to apply for the below mentioned positions send an email to careers@danamojo.org with the position in the subject line. e.g. “Job Application for Dy. Manager, NGO Relationships”.",
           "purpose": "applications",
-          "last_verified": "2026-12-19T08:35:48.207200+00:00",
+          "last_verified": "2026-12-22T09:33:31.699608+00:00",
           "first_seen": "2026-11-30T12:20:48.979482+00:00"
         }
       ],
@@ -48461,7 +48473,7 @@
       "pages_checked": 4,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-19T08:35:48.207200+00:00"
+      "last_success": "2026-12-22T09:33:31.699608+00:00"
     },
     {
       "id": "6b1f0096f78c947ea0d1",
@@ -48871,9 +48883,9 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
-      "browser_last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "browser_last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "browser_gain": {
         "pages": 1,
         "jobs": 0,
@@ -48904,7 +48916,7 @@
       "pages_checked": 4,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-19T08:35:48.207200+00:00"
+      "last_success": "2026-12-22T09:33:31.699608+00:00"
     },
     {
       "id": "22b1f9e8c4367e9edc44",
@@ -49032,7 +49044,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-30T12:20:48.979482+00:00",
-      "last_attempt": "2026-12-08T03:49:15.974294+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
       "browser_gain": {
         "pages": 0,
@@ -49045,7 +49057,7 @@
       "errors": [
         {
           "url": "https://www.mkagenciesblr.com",
-          "error": "[Errno -3] Temporary failure in name resolution"
+          "error": "HTTPSConnectionPool(host='www.mkagenciesblr.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.mkagenciesblr.com', port=443"
         }
       ],
       "pages_checked": 0,
@@ -50825,7 +50837,7 @@
       "location": "",
       "excluded": false,
       "first_seen": "2026-12-01T05:06:08.287114+00:00",
-      "last_attempt": "2026-12-19T08:35:48.207200+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
       "github_org_candidates": [],
       "browser_gain": {
         "pages": 1,
@@ -50839,7 +50851,7 @@
           "source_url": "https://www.shopalyst.com/careers/",
           "evidence": "Excited to work with us but don't see your position listed? Send your resume to careers@shopalyst.com",
           "purpose": "applications",
-          "last_verified": "2026-12-19T08:35:48.207200+00:00",
+          "last_verified": "2026-12-22T09:33:31.699608+00:00",
           "first_seen": "2026-12-01T05:06:08.287114+00:00"
         }
       ],
@@ -50857,8 +50869,8 @@
       "pages_checked": 4,
       "board_roles": 0,
       "crawl_status": "partial",
-      "last_success": "2026-12-19T08:35:48.207200+00:00",
-      "browser_last_attempt": "2026-12-19T08:35:48.207200+00:00"
+      "last_success": "2026-12-22T09:33:31.699608+00:00",
+      "browser_last_attempt": "2026-12-22T09:33:31.699608+00:00"
     },
     {
       "id": "c3ebba267936512aed58",
@@ -60505,6 +60517,42 @@
       "board_roles": 0,
       "crawl_status": "partial",
       "last_success": "2026-12-16T13:45:11.628363+00:00"
+    },
+    {
+      "id": "54350c2dba488753d480",
+      "name": "Lexi",
+      "website": "https://getlexi.io/",
+      "discovery_source": "YC India candidate",
+      "discovery_url": "https://www.ycombinator.com/companies/lexi",
+      "description": "AI Operating System for Legal Teams",
+      "location": "New Delhi, DL, India",
+      "excluded": false,
+      "first_seen": "2026-12-22T09:33:31.699608+00:00",
+      "last_attempt": "2026-12-22T09:33:31.699608+00:00",
+      "github_org_candidates": [],
+      "browser_last_attempt": "2026-12-22T09:33:31.699608+00:00",
+      "browser_gain": {
+        "pages": 1,
+        "jobs": 0,
+        "contacts": 0,
+        "boards": 0
+      },
+      "emails": [
+        {
+          "address": "careers@getlexi.io",
+          "source_url": "https://www.getlexi.io/careers",
+          "evidence": "Don’t see a fit? Write to us at careers@getlexi.io .",
+          "purpose": "applications",
+          "last_verified": "2026-12-22T09:33:31.699608+00:00",
+          "first_seen": "2026-12-22T09:33:31.699608+00:00"
+        }
+      ],
+      "boards": [],
+      "errors": [],
+      "pages_checked": 11,
+      "board_roles": 0,
+      "crawl_status": "ok",
+      "last_success": "2026-12-22T09:33:31.699608+00:00"
     }
   ]
 }
