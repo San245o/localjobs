@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T02:41:00.356079+00:00",
+  "checked_at": "2026-12-22T10:15:12.557991+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
@@ -27,8 +27,8 @@
       "status": "ok",
       "targets": 103,
       "boards_checked": 100,
-      "boards_reached": 88,
-      "accepted": 35,
+      "boards_reached": 89,
+      "accepted": 32,
       "failures": [
         {
           "board": "ashby:clarisights",
@@ -51,12 +51,12 @@
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true"
         },
         {
-          "board": "greenhouse:atomicwork",
-          "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/atomicwork/jobs?content=true"
-        },
-        {
           "board": "greenhouse:apolloio",
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/apolloio/jobs?content=true"
+        },
+        {
+          "board": "greenhouse:atomicwork",
+          "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/atomicwork/jobs?content=true"
         },
         {
           "board": "greenhouse:phonepe",
@@ -67,16 +67,12 @@
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true"
         },
         {
-          "board": "lever:clevertap",
-          "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/clevertap?mode=json&limit=100&skip=0"
-        },
-        {
           "board": "lever:atlan",
           "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/atlan?mode=json&limit=100&skip=0"
         },
         {
-          "board": "lever:veeva",
-          "error": "HTTPSConnectionPool(host='api.lever.co', port=443): Read timed out. (read timeout=15)"
+          "board": "lever:clevertap",
+          "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/clevertap?mode=json&limit=100&skip=0"
         }
       ],
       "note": "Direct board refresh, independent of the slower company website schedule. A new discovery can have an older posting date."
