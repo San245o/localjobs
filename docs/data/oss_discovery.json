@@ -1,11 +1,5 @@
 {
   "pending": [
-    "sastry-labs",
-    "true-beacon",
-    "Magicspell-Pre-School",
-    "newtabsoftware-dev",
-    "pesu-mi",
-    "Bhashini-TTS-Datasets",
     "RaGaVeRa-Neural-TTS-Experiments"
   ],
   "pages": {
@@ -232,7 +226,13 @@
     "audzi-music": "2026-12-23T09:24:04.312191+00:00",
     "msk-web-development": "2026-12-23T09:24:04.312191+00:00",
     "colour-crayon-it-solutions": "2026-12-23T09:24:04.312191+00:00",
-    "glassidly": "2026-12-23T09:24:04.312191+00:00"
+    "glassidly": "2026-12-23T09:24:04.312191+00:00",
+    "sastry-labs": "2026-12-23T20:18:15.955236+00:00",
+    "true-beacon": "2026-12-23T20:18:15.955236+00:00",
+    "magicspell-pre-school": "2026-12-23T20:18:15.955236+00:00",
+    "newtabsoftware-dev": "2026-12-23T20:18:15.955236+00:00",
+    "pesu-mi": "2026-12-23T20:18:15.955236+00:00",
+    "bhashini-tts-datasets": "2026-12-23T20:18:15.955236+00:00"
   },
   "finished": {},
   "query_index": 2,
@@ -241,21 +241,21 @@
     "parseablehq": {
       "login": "parseablehq",
       "evidence_url": "https://www.parseable.com/",
-      "last_seen": "2026-12-16T13:45:11.628363+00:00",
+      "last_seen": "2026-12-23T20:12:16.621028+00:00",
       "company": "Parseable",
       "website": "https://www.parseable.com/"
     },
     "practo": {
       "login": "practo",
       "evidence_url": "https://www.practo.com/providers",
-      "last_seen": "2026-12-16T13:45:11.628363+00:00",
+      "last_seen": "2026-12-23T20:12:16.621028+00:00",
       "company": "Practo",
       "website": "https://www.practo.com"
     },
     "gumlet": {
       "login": "gumlet",
       "evidence_url": "https://www.gumlet.com/contact/",
-      "last_seen": "2026-12-16T13:45:11.628363+00:00",
+      "last_seen": "2026-12-23T20:12:16.621028+00:00",
       "company": "Gumlet",
       "website": "https://www.gumlet.com/"
     },
@@ -332,7 +332,7 @@
     "composiohq": {
       "login": "composiohq",
       "evidence_url": "https://composio.dev/contact?cta_placement=toolkit-job_search-hero-demo&subject=Demo+request%3A+Job+Search+integration",
-      "last_seen": "2026-12-20T14:52:18.429174+00:00",
+      "last_seen": "2026-12-23T20:12:16.621028+00:00",
       "company": "Composio",
       "website": "https://composio.dev"
     },
@@ -401,29 +401,29 @@
     },
     "bevigil": {
       "login": "Bevigil",
-      "evidence_url": "https://www.cloudsek.com/ar/ancmt/cloudseks-ux-designer-hiring-challenge-and-the-victors",
-      "last_seen": "2026-12-16T13:45:11.628363+00:00",
+      "evidence_url": "https://www.cloudsek.com/jp/ancmt/cloudseks-ux-designer-hiring-challenge-and-the-victors",
+      "last_seen": "2026-12-23T20:12:16.621028+00:00",
       "company": "CLOUDSEK INFORMATION SECURITY PRIVATE LIMITED",
       "website": "https://cloudsek.com"
     },
     "techforwildlife": {
       "login": "techforwildlife",
       "evidence_url": "https://www.techforwildlife.com/contact",
-      "last_seen": "2026-12-16T13:45:11.628363+00:00",
+      "last_seen": "2026-12-23T20:12:16.621028+00:00",
       "company": "TFEWC PRIVATE LIMITED",
       "website": "https://www.techforwildlife.com"
     },
     "amnic": {
       "login": "amnic",
       "evidence_url": "https://amnic.com/blogs/cloud-engineer-job-description",
-      "last_seen": "2026-12-16T13:45:11.628363+00:00",
+      "last_seen": "2026-12-23T20:12:16.621028+00:00",
       "company": "Amnic",
       "website": "https://www.amnic.com"
     },
     "optexity": {
       "login": "Optexity",
       "evidence_url": "https://optexity.com/",
-      "last_seen": "2026-12-16T13:45:11.628363+00:00",
+      "last_seen": "2026-12-23T20:12:16.621028+00:00",
       "company": "Optexity",
       "website": "https://www.optexity.com"
     }
