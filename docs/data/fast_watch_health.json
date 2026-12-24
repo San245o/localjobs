@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-24T10:24:48.716040+00:00",
+  "checked_at": "2026-12-24T18:44:50.310143+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
       "url": "https://github.com/ConorsCode/open-jobs-data",
       "license": "MIT",
       "status": "ok",
-      "snapshot_at": "2026-12-23T12:56:32.133Z",
-      "rows_scanned": 33143,
-      "accepted": 14,
+      "snapshot_at": "2026-12-24T13:00:27.788Z",
+      "rows_scanned": 33113,
+      "accepted": 15,
       "stale_local_rows": 0,
       "malformed_local_rows": 0
     },
@@ -27,9 +27,13 @@
       "status": "ok",
       "targets": 104,
       "boards_checked": 100,
-      "boards_reached": 89,
-      "accepted": 33,
+      "boards_reached": 88,
+      "accepted": 34,
       "failures": [
+        {
+          "board": "workable:j",
+          "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j?details=true"
+        },
         {
           "board": "ashby:clarisights",
           "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/clarisights"
