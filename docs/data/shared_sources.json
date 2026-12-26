@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-26T10:00:06.410053+00:00",
+  "checked_at": "2026-12-26T17:40:47.600922+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
       "url": "https://github.com/ConorsCode/open-jobs-data",
       "license": "MIT",
       "status": "ok",
-      "snapshot_at": "2026-12-25T12:53:41.987Z",
-      "rows_scanned": 33424,
+      "snapshot_at": "2026-12-26T12:12:09.112Z",
+      "rows_scanned": 33079,
       "accepted": 15,
       "stale_local_rows": 0,
       "malformed_local_rows": 0
@@ -27,9 +27,13 @@
       "status": "ok",
       "targets": 104,
       "boards_checked": 100,
-      "boards_reached": 88,
-      "accepted": 33,
+      "boards_reached": 87,
+      "accepted": 34,
       "failures": [
+        {
+          "board": "workable:j",
+          "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j?details=true"
+        },
         {
           "board": "ashby:clarisights",
           "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/clarisights"
@@ -51,12 +55,12 @@
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true"
         },
         {
-          "board": "greenhouse:atomicwork",
-          "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/atomicwork/jobs?content=true"
-        },
-        {
           "board": "greenhouse:apolloio",
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/apolloio/jobs?content=true"
+        },
+        {
+          "board": "greenhouse:atomicwork",
+          "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/atomicwork/jobs?content=true"
         },
         {
           "board": "greenhouse:phonepe",
@@ -67,12 +71,12 @@
           "error": "404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true"
         },
         {
-          "board": "lever:atlan",
-          "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/atlan?mode=json&limit=100&skip=0"
-        },
-        {
           "board": "lever:clevertap",
           "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/clevertap?mode=json&limit=100&skip=0"
+        },
+        {
+          "board": "lever:atlan",
+          "error": "404 Client Error: Not Found for url: https://api.lever.co/v0/postings/atlan?mode=json&limit=100&skip=0"
         },
         {
           "board": "lever:veeva",
