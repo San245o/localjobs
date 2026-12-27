@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-27T05:46:40.691701+00:00",
+  "checked_at": "2026-12-27T13:18:50.463505+00:00",
   "sources": [
     {
       "name": "ConorsCode/open-jobs-data",
       "url": "https://github.com/ConorsCode/open-jobs-data",
       "license": "MIT",
       "status": "ok",
-      "snapshot_at": "2026-12-26T12:12:09.112Z",
-      "rows_scanned": 33079,
-      "accepted": 15,
+      "snapshot_at": "2026-12-27T12:25:59.190Z",
+      "rows_scanned": 33083,
+      "accepted": 16,
       "stale_local_rows": 0,
       "malformed_local_rows": 0
     },
