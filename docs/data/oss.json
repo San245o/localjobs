@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:13:38.734940+00:00",
+  "generated_at": "2026-12-28T10:31:41.771555+00:00",
   "repositories": [
     {
       "full_name": "Ceisium/simplehuman-oss",
@@ -107,27 +107,6 @@
       "issues_checked_at": "2026-12-26T19:10:42.976431+00:00"
     },
     {
-      "full_name": "EmpCloud/emp-payroll",
-      "organization": "EmpCloud",
-      "org_name": "EmpCloud",
-      "location": "Bangalore, India",
-      "india_verified": true,
-      "bengaluru": true,
-      "source": "GitHub organization search",
-      "repo_url": "https://github.com/EmpCloud/emp-payroll",
-      "org_url": "https://github.com/EmpCloud",
-      "license": "AGPL-3.0",
-      "description": "Payroll Processing with multi-country tax, benefits enrollment, GL accounting, pay equity analysis, and earned wage access.",
-      "language": "TypeScript",
-      "stars": 0,
-      "last_push": "2026-12-24T12:03:44Z",
-      "default_branch": "main",
-      "issues_enabled": true,
-      "checked_at": "2026-12-25T20:11:04.333535+00:00",
-      "issues": [],
-      "issues_checked_at": "2026-12-25T20:11:04.333535+00:00"
-    },
-    {
       "full_name": "EmpCloud/emp-rewards",
       "organization": "EmpCloud",
       "org_name": "EmpCloud",
@@ -224,10 +203,10 @@
       "license": "Apache-2.0",
       "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
       "language": "Rust",
-      "stars": 47098,
-      "last_push": "2026-12-26T06:18:19Z",
+      "stars": 47101,
+      "last_push": "2026-12-28T10:23:05Z",
       "issues_enabled": false,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "issues": [],
       "issues_checked_at": "2026-12-26T09:10:09.516289+00:00",
       "default_branch": "main"
@@ -375,9 +354,9 @@
       "last_push": "2026-12-15T08:51:58Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-20T14:55:54.979073+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-25T20:11:04.333535+00:00"
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "pacewisdomhq/TutorLoom",
@@ -397,7 +376,7 @@
       "issues_enabled": true,
       "checked_at": "2026-12-25T20:11:04.333535+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-25T20:11:04.333535+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "default_branch": "main"
     },
     {
@@ -423,11 +402,11 @@
       "company_url": "https://www.practo.com",
       "company_link_evidence": "https://www.practo.com/providers",
       "issues": [],
-      "issues_checked_at": "2026-12-25T20:11:04.333535+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "contributing_url": "https://github.com/practo/commerce-carousel/contribute",
       "last_merged_pr_at": "2018-11-09T10:17:30Z",
       "recent_merged_prs": 0,
-      "activity_checked_at": "2026-12-25T20:11:04.333535+00:00"
+      "activity_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "razorpay/blade",
@@ -483,11 +462,11 @@
           "comments": 0
         }
       ],
-      "issues_checked_at": "2026-12-25T20:11:04.333535+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "contributing_url": "https://github.com/razorpay/blade/blob/master/CONTRIBUTING.md",
-      "last_merged_pr_at": "2026-12-24T05:08:14Z",
+      "last_merged_pr_at": "2026-12-28T09:48:34Z",
       "recent_merged_prs": 8,
-      "activity_checked_at": "2026-12-25T20:11:04.333535+00:00"
+      "activity_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "razorpay/razorpay-cursor-plugins",
@@ -512,11 +491,11 @@
       "company_url": "https://razorpay.com",
       "company_link_evidence": "https://razorpay.com/careers/",
       "issues": [],
-      "issues_checked_at": "2026-12-25T20:11:04.333535+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "contributing_url": "https://github.com/razorpay/razorpay-cursor-plugins/contribute",
       "last_merged_pr_at": "2026-11-30T06:11:15Z",
       "recent_merged_prs": 1,
-      "activity_checked_at": "2026-12-25T20:11:04.333535+00:00"
+      "activity_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "razorpay/razorpay-python",
@@ -626,11 +605,11 @@
           "comments": 1
         }
       ],
-      "issues_checked_at": "2026-12-25T20:11:04.333535+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "contributing_url": "https://github.com/razorpay/razorpay-woocommerce/contribute",
       "last_merged_pr_at": "2026-12-21T14:22:17Z",
       "recent_merged_prs": 9,
-      "activity_checked_at": "2026-12-25T20:11:04.333535+00:00"
+      "activity_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "sastry-labs/sastry-labs-serial-monitor",
@@ -672,7 +651,7 @@
       "issues_enabled": true,
       "checked_at": "2026-12-25T20:11:04.333535+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-25T20:11:04.333535+00:00"
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "SigNoz/charts",
@@ -691,17 +670,17 @@
       "last_push": "2026-12-23T16:10:08Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
       "company_name": "SigNoz",
       "company_url": "https://signoz.io",
       "product_category": "Observability infrastructure",
       "issues": [],
-      "issues_checked_at": "2026-12-25T20:11:04.333535+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "contributing_url": "https://github.com/SigNoz/charts/blob/main/CONTRIBUTING.md",
       "last_merged_pr_at": "2026-12-23T16:10:06Z",
       "recent_merged_prs": 5,
-      "activity_checked_at": "2026-12-25T20:11:04.333535+00:00"
+      "activity_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "SilentMesh-Systems/Lure",
@@ -846,9 +825,9 @@
       "last_push": "2026-12-19T03:11:59Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-20T14:55:54.979073+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-25T20:11:04.333535+00:00"
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "WyroBase/wyro-check-action",
@@ -948,9 +927,9 @@
       "description": " Growing India's FOSS Ecosystem | IndiaFOSS | FOSS Hack",
       "language": "Python",
       "stars": 224,
-      "last_push": "2026-12-24T13:56:15Z",
+      "last_push": "2026-12-28T10:22:39Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "issues": [
         {
           "number": 1880,
@@ -1032,10 +1011,10 @@
       "license": "MIT",
       "description": "Low code web framework for real world applications, in Python and Javascript",
       "language": "Python",
-      "stars": 11311,
+      "stars": 11317,
       "last_push": "2026-12-27T14:10:43Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "issues": [
         {
           "number": 14234,
@@ -1260,11 +1239,11 @@
       "license": "Apache-2.0",
       "description": "Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",
       "language": "TypeScript",
-      "stars": 3187,
-      "last_push": "2026-12-27T07:46:05Z",
+      "stars": 3188,
+      "last_push": "2026-12-28T09:10:22Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
       "company_name": "OpenLIT",
       "company_url": "https://www.openlit.io",
@@ -1435,7 +1414,7 @@
       "issues_enabled": true,
       "checked_at": "2026-12-25T09:33:43.366307+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-25T09:33:43.366307+00:00"
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "pranai-analytics/assayer",
@@ -1456,7 +1435,7 @@
       "issues_enabled": true,
       "checked_at": "2026-12-25T09:33:43.366307+00:00",
       "issues": [],
-      "issues_checked_at": "2026-12-25T09:33:43.366307+00:00"
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "Quarkova/brahmastra",
@@ -2316,10 +2295,10 @@
       "license": "Apache-2.0",
       "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
       "language": "TypeScript",
-      "stars": 41426,
-      "last_push": "2026-12-26T16:42:23Z",
+      "stars": 41429,
+      "last_push": "2026-12-28T06:22:48Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "issues": [
         {
           "number": 39502,
@@ -2503,11 +2482,11 @@
       "license": "BSD-3-Clause",
       "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
       "language": "TypeScript",
-      "stars": 59501,
-      "last_push": "2026-12-27T19:01:34Z",
+      "stars": 59521,
+      "last_push": "2026-12-28T10:31:08Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
       "company_name": "Appwrite",
       "company_url": "https://appwrite.io",
@@ -2853,11 +2832,11 @@
       "license": "MIT",
       "description": "The integration layer for AI agents, with 2,500+ toolkits, managed authentication, tool search, and sandboxed execution.",
       "language": "TypeScript",
-      "stars": 31771,
-      "last_push": "2026-12-26T15:06:40Z",
+      "stars": 31782,
+      "last_push": "2026-12-28T06:23:37Z",
       "default_branch": "next",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
       "company_name": "Composio",
       "company_url": "https://composio.dev",
@@ -3151,11 +3130,11 @@
       "license": "AGPL-3.0",
       "description": "The Open Source DocuSign Alternative.",
       "language": "TypeScript",
-      "stars": 16205,
+      "stars": 16210,
       "last_push": "2026-12-24T14:36:43Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
       "company_name": "Documenso",
       "company_url": "https://documenso.com",
@@ -3345,11 +3324,11 @@
       "license": "AGPL-3.0",
       "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
       "language": "Ruby",
-      "stars": 19416,
+      "stars": 19422,
       "last_push": "2026-12-21T11:09:38Z",
       "default_branch": "master",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
       "company_name": "DocuSeal",
       "company_url": "https://www.docuseal.com",
@@ -3438,11 +3417,11 @@
       "license": "AGPL-3.0",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 224553,
-      "last_push": "2026-12-27T10:57:52Z",
+      "stars": 224755,
+      "last_push": "2026-12-28T07:02:16Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
       "company_name": "Firecrawl",
       "company_url": "https://firecrawl.dev",
@@ -3558,11 +3537,11 @@
       "license": "AGPL-3.0",
       "description": "Billing and monetization for AI and software companies. Real-time metering, pricing, billing and invoicing on Lago Cloud, for human and AI agent customers.",
       "language": "Go",
-      "stars": 11037,
+      "stars": 11038,
       "last_push": "2026-12-26T11:02:10Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
       "company_name": "Lago",
       "company_url": "https://www.getlago.com",
@@ -3624,11 +3603,11 @@
       "license": "Apache-2.0",
       "description": "Build Real-Time Knowledge Graphs for AI Agents",
       "language": "Python",
-      "stars": 33967,
-      "last_push": "2026-12-25T07:22:16Z",
+      "stars": 33988,
+      "last_push": "2026-12-28T07:31:17Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
       "company_name": "Zep",
       "company_url": "https://www.getzep.com",
@@ -3991,10 +3970,10 @@
       "license": "MIT",
       "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
       "language": "TypeScript",
-      "stars": 81226,
-      "last_push": "2026-12-14T13:53:22Z",
+      "stars": 81232,
+      "last_push": "2026-12-28T08:14:51Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "issues": [
         {
           "number": 6949,
@@ -4177,11 +4156,11 @@
       "license": "Apache-2.0",
       "description": "Orchestrate everything, everywhere. The open-source control plane for workflows across data, infrastructure, business processes and AI agents. Declarative YAML, event-driven, any language, Git-versioned, scalable to millions of executions.",
       "language": "Java",
-      "stars": 30623,
-      "last_push": "2026-12-27T05:25:33Z",
+      "stars": 30622,
+      "last_push": "2026-12-28T10:27:53Z",
       "default_branch": "develop",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
       "company_name": "Kestra",
       "company_url": "https://kestra.io",
@@ -4391,11 +4370,11 @@
       "license": "AGPL-3.0",
       "description": "🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, and triage.",
       "language": "TypeScript",
-      "stars": 64734,
+      "stars": 64759,
       "last_push": "2026-12-27T12:01:40Z",
       "default_branch": "preview",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
       "company_name": "Plane",
       "company_url": "https://plane.so",
@@ -4475,11 +4454,11 @@
       "license": "Apache-2.0",
       "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
       "language": "Python",
-      "stars": 71040,
+      "stars": 71073,
       "last_push": "2026-12-16T11:30:24Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
       "company_name": "Mem0",
       "company_url": "https://mem0.ai",
@@ -4680,11 +4659,11 @@
       "license": "Apache-2.0",
       "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.",
       "language": "TypeScript",
-      "stars": 28741,
+      "stars": 28758,
       "last_push": "2026-12-27T01:07:08Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
       "company_name": "Onlook",
       "company_url": "https://onlook.com",
@@ -4820,11 +4799,11 @@
       "license": "AGPL-3.0",
       "description": "Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session replay, pipelines, SLO and LLM observability. A sophisticated, simple and highly performant alternative to Datadog, Splunk, and Elasticsearch with 140x lower storage costs and single binary deployment.",
       "language": "TypeScript",
-      "stars": 23521,
-      "last_push": "2026-12-27T19:00:00Z",
+      "stars": 23525,
+      "last_push": "2026-12-28T10:31:37Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
       "company_name": "OpenObserve",
       "company_url": "https://openobserve.ai",
@@ -4997,11 +4976,11 @@
       "company_url": "https://www.parseable.com/",
       "company_link_evidence": "https://www.parseable.com/",
       "issues": [],
-      "issues_checked_at": "2026-12-25T09:33:43.366307+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "contributing_url": "https://github.com/parseablehq/parseable-datasource/contribute",
       "last_merged_pr_at": "2026-12-18T16:59:29Z",
       "recent_merged_prs": 6,
-      "activity_checked_at": "2026-12-25T09:33:43.366307+00:00"
+      "activity_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "postmanlabs/observability-shared-libs",
@@ -5112,11 +5091,11 @@
       "company_url": "https://www.postman.com",
       "company_link_evidence": "https://www.postman.com/jp/ai/contact-sales/",
       "issues": [],
-      "issues_checked_at": "2026-12-25T09:33:43.366307+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "contributing_url": "https://github.com/postmanlabs/passport-skills/contribute",
       "last_merged_pr_at": "2026-12-17T06:35:15Z",
-      "recent_merged_prs": 9,
-      "activity_checked_at": "2026-12-25T09:33:43.366307+00:00"
+      "recent_merged_prs": 8,
+      "activity_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "postmanlabs/postman-insights-agent",
@@ -5141,11 +5120,11 @@
       "company_url": "https://www.postman.com",
       "company_link_evidence": "https://www.postman.com/jp/ai/contact-sales/",
       "issues": [],
-      "issues_checked_at": "2026-12-25T09:33:43.366307+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "contributing_url": "https://github.com/postmanlabs/postman-insights-agent/blob/main/CONTRIBUTING.md",
       "last_merged_pr_at": "2026-12-24T19:11:40Z",
       "recent_merged_prs": 8,
-      "activity_checked_at": "2026-12-25T09:33:43.366307+00:00"
+      "activity_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "postmanlabs/postman-plugin",
@@ -5170,11 +5149,11 @@
       "company_url": "https://www.postman.com",
       "company_link_evidence": "https://www.postman.com/jp/ai/contact-sales/",
       "issues": [],
-      "issues_checked_at": "2026-12-25T09:33:43.366307+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "contributing_url": "https://github.com/postmanlabs/postman-plugin/blob/main/CONTRIBUTING.md",
       "last_merged_pr_at": "2026-12-15T10:38:38Z",
       "recent_merged_prs": 9,
-      "activity_checked_at": "2026-12-25T09:33:43.366307+00:00"
+      "activity_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "postmanlabs/postman-zendesk-support-theme",
@@ -5222,7 +5201,7 @@
       "last_push": "2026-12-16T17:03:05Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-20T08:48:11.719915+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "company_linked": true,
       "company_name": "Reclaim Protocol",
       "company_url": "https://reclaimprotocol.org",
@@ -5238,11 +5217,11 @@
           "comments": 1
         }
       ],
-      "issues_checked_at": "2026-12-25T09:33:43.366307+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "contributing_url": "https://github.com/reclaimprotocol/.github/blob/main/Contributing.md",
       "last_merged_pr_at": "2026-12-16T10:47:13Z",
       "recent_merged_prs": 3,
-      "activity_checked_at": "2026-12-25T09:33:43.366307+00:00"
+      "activity_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "reclaimprotocol/developer-tools",
@@ -5258,20 +5237,20 @@
       "description": "Reclaim Protocol MCP and agent skills for integrating user-authorized verification from online accounts.",
       "language": "TypeScript",
       "stars": 1,
-      "last_push": "2026-12-18T11:03:44Z",
+      "last_push": "2026-12-28T08:37:42Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-20T08:48:11.719915+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "company_linked": true,
       "company_name": "Reclaim Protocol",
       "company_url": "https://reclaimprotocol.org",
       "company_link_evidence": "https://www.reclaimprotocol.org/solutions/hiring?vertical=hiring",
       "issues": [],
-      "issues_checked_at": "2026-12-25T09:33:43.366307+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "contributing_url": "https://github.com/reclaimprotocol/developer-tools/blob/main/CONTRIBUTING.md",
-      "last_merged_pr_at": "2026-12-22T05:25:27Z",
-      "recent_merged_prs": 9,
-      "activity_checked_at": "2026-12-25T09:33:43.366307+00:00"
+      "last_merged_pr_at": "2026-12-28T08:37:36Z",
+      "recent_merged_prs": 10,
+      "activity_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "reclaimprotocol/popcorn-oss",
@@ -5287,20 +5266,20 @@
       "description": "Self-hostable browser runtime infrastructure for agents.",
       "language": "JavaScript",
       "stars": 10,
-      "last_push": "2026-12-16T16:53:07Z",
+      "last_push": "2026-12-25T08:35:07Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-20T08:48:11.719915+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "company_linked": true,
       "company_name": "Reclaim Protocol",
       "company_url": "https://reclaimprotocol.org",
       "company_link_evidence": "https://www.reclaimprotocol.org/solutions/hiring?vertical=hiring",
       "issues": [],
-      "issues_checked_at": "2026-12-25T09:33:43.366307+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "contributing_url": "https://github.com/reclaimprotocol/popcorn-oss/blob/main/CONTRIBUTING.md",
       "last_merged_pr_at": "2026-12-12T09:38:47Z",
       "recent_merged_prs": 1,
-      "activity_checked_at": "2026-12-25T09:33:43.366307+00:00"
+      "activity_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "reclaimprotocol/reclaim-extension",
@@ -5325,11 +5304,11 @@
       "company_url": "https://reclaimprotocol.org",
       "company_link_evidence": "https://www.reclaimprotocol.org/solutions/hiring?vertical=hiring",
       "issues": [],
-      "issues_checked_at": "2026-12-25T20:11:04.333535+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "contributing_url": "https://github.com/reclaimprotocol/.github/blob/main/Contributing.md",
       "last_merged_pr_at": "2026-11-25T04:22:06Z",
       "recent_merged_prs": 0,
-      "activity_checked_at": "2026-12-25T20:11:04.333535+00:00"
+      "activity_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "reclaimprotocol/reclaim-inapp-android-sdk",
@@ -5354,11 +5333,11 @@
       "company_url": "https://reclaimprotocol.org",
       "company_link_evidence": "https://www.reclaimprotocol.org/solutions/hiring?vertical=hiring",
       "issues": [],
-      "issues_checked_at": "2026-12-25T20:11:04.333535+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "contributing_url": "https://github.com/reclaimprotocol/.github/blob/main/Contributing.md",
       "last_merged_pr_at": "2026-12-06T09:50:32Z",
       "recent_merged_prs": 2,
-      "activity_checked_at": "2026-12-25T20:11:04.333535+00:00"
+      "activity_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "reclaimprotocol/reclaim-inapp-ios-sdk",
@@ -5383,11 +5362,11 @@
       "company_url": "https://reclaimprotocol.org",
       "company_link_evidence": "https://www.reclaimprotocol.org/solutions/hiring?vertical=hiring",
       "issues": [],
-      "issues_checked_at": "2026-12-25T20:11:04.333535+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "contributing_url": "https://github.com/reclaimprotocol/.github/blob/main/Contributing.md",
       "last_merged_pr_at": "2026-12-15T09:10:40Z",
       "recent_merged_prs": 3,
-      "activity_checked_at": "2026-12-25T20:11:04.333535+00:00"
+      "activity_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "RunanywhereAI/trnrt",
@@ -5402,10 +5381,10 @@
       "license": "Apache-2.0",
       "description": "The open LLM inference engine for AWS Trainium: NKI megakernels, 1M-token context, OpenAI-compatible API. By RunAnywhere.",
       "language": "Python",
-      "stars": 1657,
+      "stars": 1656,
       "last_push": "2026-12-23T09:44:23Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "issues": [
         {
           "number": 49,
@@ -5631,11 +5610,11 @@
       "license": "MIT",
       "description": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.",
       "language": "TypeScript",
-      "stars": 32326,
+      "stars": 32331,
       "last_push": "2026-12-27T00:47:07Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
       "company_name": "Supermemory",
       "company_url": "https://supermemory.ai",
@@ -6134,10 +6113,10 @@
       "license": "AGPL-3.0",
       "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
       "language": "HTML",
-      "stars": 41425,
-      "last_push": "2026-12-25T12:36:09Z",
+      "stars": 41429,
+      "last_push": "2026-12-28T10:05:29Z",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "issues": [
         {
           "number": 17903,
@@ -6231,11 +6210,11 @@
       "license": "Apache-2.0",
       "description": "Trigger.dev – build and deploy durable AI agents and workflows",
       "language": "TypeScript",
-      "stars": 17024,
+      "stars": 17029,
       "last_push": "2026-12-23T12:13:03Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
       "company_name": "Trigger.dev",
       "company_url": "https://trigger.dev",
@@ -6396,11 +6375,11 @@
       "license": "Apache-2.0",
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
-      "stars": 85442,
-      "last_push": "2026-12-27T19:12:39Z",
+      "stars": 85516,
+      "last_push": "2026-12-28T10:31:03Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
       "company_name": "Unsloth",
       "company_url": "https://unsloth.ai",
@@ -6435,11 +6414,11 @@
       "company_url": "https://unstract.com",
       "company_link_evidence": "https://unstract.com/contact/",
       "issues": [],
-      "issues_checked_at": "2026-12-25T09:33:43.366307+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "contributing_url": "https://github.com/Zipstack/deprecated-helm-values-manager/blob/main/CONTRIBUTING.md",
       "last_merged_pr_at": "2025-03-02T14:03:40Z",
       "recent_merged_prs": 0,
-      "activity_checked_at": "2026-12-25T09:33:43.366307+00:00"
+      "activity_checked_at": "2026-12-28T10:31:41.771555+00:00"
     },
     {
       "full_name": "Zipstack/llm-whisperer-python-client",
@@ -6477,19 +6456,19 @@
       "location": "",
       "india_verified": false,
       "bengaluru": false,
-      "source": "Company website link",
+      "source": "Curated project",
       "repo_url": "https://github.com/Zipstack/unstract",
       "org_url": "https://github.com/Zipstack",
       "license": "AGPL-3.0",
       "description": "LLM-Driven Extraction of Unstructured Data — Built for API Deployments & ETL Pipeline Workflows",
       "language": "Python",
       "stars": 7526,
-      "last_push": "2026-12-27T10:53:06Z",
+      "last_push": "2026-12-28T10:11:25Z",
       "default_branch": "main",
       "issues_enabled": true,
-      "checked_at": "2026-12-27T19:13:38.734940+00:00",
+      "checked_at": "2026-12-28T10:31:41.771555+00:00",
       "startup_project": true,
-      "company_name": "Zipstack",
+      "company_name": "Unstract",
       "company_url": "https://unstract.com",
       "product_category": "Document AI",
       "issues": [
@@ -6534,14 +6513,17 @@
       "company_url": "https://unstract.com",
       "company_link_evidence": "https://unstract.com/contact/",
       "issues": [],
-      "issues_checked_at": "2026-12-25T09:33:43.366307+00:00",
+      "issues_checked_at": "2026-12-28T10:31:41.771555+00:00",
       "contributing_url": "https://github.com/Zipstack/unstract-python-client/contribute",
       "last_merged_pr_at": "2026-12-18T06:03:44Z",
       "recent_merged_prs": 1,
-      "activity_checked_at": "2026-12-25T09:33:43.366307+00:00"
+      "activity_checked_at": "2026-12-28T10:31:41.771555+00:00"
     }
   ],
-  "errors": [],
+  "errors": [
+    "sovereignslmlabs: GitHub API status 404",
+    "EmpCloud/emp-payroll: GitHub API status 404"
+  ],
   "organizations": 63,
-  "pending_organizations": 64
+  "pending_organizations": 58
 }
