@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:16:30.429770+00:00",
+  "generated_at": "2026-12-29T21:34:19.109474+00:00",
   "companies": [
     {
       "id": "c7aa29c0742b2ca42b0d",
@@ -2803,14 +2803,14 @@
       "discovery_source": "curated",
       "discovery_url": "https://www.sarvam.ai",
       "first_seen": "2026-11-28T15:33:09.584238+00:00",
-      "last_attempt": "2026-12-28T10:23:34.752448+00:00",
+      "last_attempt": "2026-12-29T21:34:19.109474+00:00",
       "emails": [
         {
           "address": "careers@sarvam.ai",
           "source_url": "https://jobs.ashbyhq.com/sarvam/9f15eec1-96c9-440f-8baf-dcb8b3d55568",
           "evidence": "careers@sarvam.ai · sarvam.ai",
           "purpose": "applications",
-          "last_verified": "2026-12-28T10:23:34.752448+00:00",
+          "last_verified": "2026-12-29T21:34:19.109474+00:00",
           "first_seen": "2026-11-28T15:33:09.584238+00:00"
         }
       ],
@@ -2822,16 +2822,11 @@
           "url": "https://jobs.ashbyhq.com/sarvam"
         }
       ],
-      "errors": [
-        {
-          "url": "https://www.sarvam.ai/careers/jobs/032660c9-26bc-4889-baa1-9bbcee1c23fc",
-          "error": "Browser fallback: Page.goto: Timeout 12000ms exceeded.\nCall log:\n  - navigating to \"https://www.sarvam.ai/careers/jobs/032660c9-26bc-4889-baa1-9bbcee1c23fc\", waiting un"
-        }
-      ],
+      "errors": [],
       "pages_checked": 11,
-      "board_roles": 48,
-      "crawl_status": "partial",
-      "last_success": "2026-12-28T10:23:34.752448+00:00",
+      "board_roles": 47,
+      "crawl_status": "ok",
+      "last_success": "2026-12-29T21:34:19.109474+00:00",
       "excluded": false,
       "browser_gain": {
         "pages": 0,
@@ -2843,7 +2838,7 @@
         {
           "login": "sarvamai",
           "evidence_url": "https://www.sarvam.ai/careers/jobs/1226ba7f-50ec-4eb9-914e-dc034af52070",
-          "last_seen": "2026-12-28T10:23:34.752448+00:00"
+          "last_seen": "2026-12-29T21:34:19.109474+00:00"
         }
       ],
       "browser_last_attempt": "2026-12-28T10:23:34.752448+00:00"
@@ -24238,7 +24233,7 @@
       "location": "Bengaluru, Karnataka",
       "excluded": false,
       "first_seen": "2026-11-29T05:05:55.129792+00:00",
-      "last_attempt": "2026-12-26T19:06:28.021332+00:00",
+      "last_attempt": "2026-12-29T21:34:19.109474+00:00",
       "browser_gain": {
         "pages": 0,
         "jobs": 0,
