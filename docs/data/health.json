@@ -23,7 +23,7 @@
   },
   "new_company_attempts": 0,
   "shared_sources": {
-    "checked_at": "2026-12-29T23:39:37.427589+00:00",
+    "checked_at": "2026-12-30T06:29:29.848509+00:00",
     "sources": [
       {
         "name": "ConorsCode/open-jobs-data",
@@ -51,9 +51,13 @@
         "status": "ok",
         "targets": 105,
         "boards_checked": 100,
-        "boards_reached": 89,
+        "boards_reached": 88,
         "accepted": 33,
         "failures": [
+          {
+            "board": "workable:j",
+            "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j?details=true"
+          },
           {
             "board": "ashby:clarisights",
             "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/clarisights"
@@ -170,9 +174,9 @@
       "boards": 0
     }
   },
-  "job_refresh_at": "2026-12-29T23:39:37.427589+00:00",
+  "job_refresh_at": "2026-12-30T06:29:29.848509+00:00",
   "fast_watch": {
-    "checked_at": "2026-12-29T23:39:37.427589+00:00",
+    "checked_at": "2026-12-30T06:29:29.848509+00:00",
     "sources": [
       {
         "name": "ConorsCode/open-jobs-data",
@@ -200,9 +204,13 @@
         "status": "ok",
         "targets": 105,
         "boards_checked": 100,
-        "boards_reached": 89,
+        "boards_reached": 88,
         "accepted": 33,
         "failures": [
+          {
+            "board": "workable:j",
+            "error": "404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/j?details=true"
+          },
           {
             "board": "ashby:clarisights",
             "error": "404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/clarisights"
