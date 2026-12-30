@@ -1,8 +1,5 @@
 {
   "pending": [
-    "Elevon-Research",
-    "Nacrescent-Studio",
-    "brightseam-in",
     "wesimplifai",
     "Thinketh-Labs",
     "kanaad00",
@@ -67,8 +64,8 @@
     "manyxlabs": "2026-11-29T05:59:45.497736+00:00",
     "scalekit-inc": "2026-12-27T19:13:38.734940+00:00",
     "gumlet": "2026-12-29T00:06:34.722081+00:00",
-    "practo": "2026-12-15T22:27:34.320730+00:00",
-    "parseablehq": "2026-12-15T22:27:34.320730+00:00",
+    "practo": "2026-12-30T10:12:21.474545+00:00",
+    "parseablehq": "2026-12-30T10:12:21.474545+00:00",
     "goodmorrowtech": "2026-11-29T06:09:30.846594+00:00",
     "app-flybi-space": "2026-11-29T06:09:30.846594+00:00",
     "thesysdev": "2026-12-27T19:13:38.734940+00:00",
@@ -95,7 +92,7 @@
     "bengalurutechweek": "2026-11-30T12:24:58.644175+00:00",
     "deplexo": "2026-11-30T12:24:58.644175+00:00",
     "mithtech-bengaluru": "2026-11-30T12:24:58.644175+00:00",
-    "technobyte-in": "2026-12-15T22:27:34.320730+00:00",
+    "technobyte-in": "2026-12-30T10:12:21.474545+00:00",
     "ramsio-digital": "2026-12-01T05:09:34.261356+00:00",
     "novalabs-in": "2026-12-01T05:09:34.261356+00:00",
     "t25apps": "2026-12-01T05:09:34.261356+00:00",
@@ -333,7 +330,10 @@
     "pulsereader": "2026-12-29T21:37:36.209470+00:00",
     "defnaro-official": "2026-12-29T21:37:36.209470+00:00",
     "warytechsite": "2026-12-29T21:37:36.209470+00:00",
-    "ronmediagroup": "2026-12-29T21:37:36.209470+00:00"
+    "ronmediagroup": "2026-12-29T21:37:36.209470+00:00",
+    "elevon-research": "2026-12-30T10:12:21.474545+00:00",
+    "nacrescent-studio": "2026-12-30T10:12:21.474545+00:00",
+    "brightseam-in": "2026-12-30T10:12:21.474545+00:00"
   },
   "finished": {},
   "query_index": 0,
@@ -362,8 +362,8 @@
     },
     "scalekit-inc": {
       "login": "scalekit-inc",
-      "evidence_url": "https://www.scalekit.com",
-      "last_seen": "2026-12-23T09:06:22.344892+00:00",
+      "evidence_url": "https://www.scalekit.com/tool-packs",
+      "last_seen": "2026-12-30T09:53:33.986670+00:00",
       "company": "Scalekit",
       "website": "https://www.scalekit.com"
     },
@@ -384,7 +384,7 @@
     "thesysdev": {
       "login": "thesysdev",
       "evidence_url": "https://www.thesys.dev",
-      "last_seen": "2026-12-23T09:06:22.344892+00:00",
+      "last_seen": "2026-12-30T09:53:33.986670+00:00",
       "company": "Thesys",
       "website": "https://www.thesys.dev"
     },
@@ -405,7 +405,7 @@
     "razorpay": {
       "login": "razorpay",
       "evidence_url": "https://razorpay.com/careers/",
-      "last_seen": "2026-12-28T23:57:46.529320+00:00",
+      "last_seen": "2026-12-30T09:53:33.986670+00:00",
       "company": "Razorpay",
       "website": "https://razorpay.com"
     },
@@ -433,7 +433,7 @@
     "composiohq": {
       "login": "composiohq",
       "evidence_url": "https://composio.dev/contact?cta_placement=toolkit-job_search-hero-demo&subject=Demo+request%3A+Job+Search+integration",
-      "last_seen": "2026-12-27T09:26:54.473783+00:00",
+      "last_seen": "2026-12-30T09:53:33.986670+00:00",
       "company": "Composio",
       "website": "https://composio.dev"
     },
@@ -482,7 +482,7 @@
     "bytebeamio": {
       "login": "bytebeamio",
       "evidence_url": "https://www.bytebeam.io",
-      "last_seen": "2026-12-23T09:06:22.344892+00:00",
+      "last_seen": "2026-12-30T09:53:33.986670+00:00",
       "company": "Bytebeam",
       "website": "https://www.bytebeam.io"
     },
@@ -496,7 +496,7 @@
     "postmanlabs": {
       "login": "postmanlabs",
       "evidence_url": "https://www.postman.com/jp/ai/contact-sales/",
-      "last_seen": "2026-12-23T09:06:22.344892+00:00",
+      "last_seen": "2026-12-30T09:53:33.986670+00:00",
       "company": "Postman",
       "website": "https://www.postman.com"
     },
